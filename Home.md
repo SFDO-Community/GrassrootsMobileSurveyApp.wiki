@@ -1,7 +1,7 @@
 Welcome to the Grass Roots Survey Mobile App wiki. This wiki is primarily for people who are developing or contributing to the app but does also contain some end-user documentation and references.
 
 * [About this project](./About)
-* Architecture Overview
+* [Architecture Overview](./Architecture-Overview)
 
 ## For administrators
 
