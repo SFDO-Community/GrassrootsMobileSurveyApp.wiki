@@ -14,4 +14,5 @@ To sync the offline survey data to your org with limited Salesforce licenses, th
 
 ## 3. Salesforce
 - [@SFDO-Community-Sprints/GrassRootsSurveySalesforcePackage](https://github.com/SFDO-Community-Sprints/GrassRootsSurveySalesforcePackage)
-- Unlocked package to manage the survey, mobile app users and localization.
+- Object settings used in the mobile app can be installed as Salesforce package.
+- Survey fields and layouts, and localization settings are customizable.
