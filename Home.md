@@ -6,7 +6,7 @@ Welcome to the Grass Roots Survey Mobile App wiki. This wiki is primarily for pe
 
 ## For administrators
 
-* Configuration
+* [Configuration](./Configuration)
 * Build and Distribution Instruction
 
 ## For developers
