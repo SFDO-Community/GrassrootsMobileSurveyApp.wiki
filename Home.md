@@ -2,7 +2,7 @@ Welcome to the Grass Roots Survey Mobile App wiki. This wiki is primarily for pe
 
 * [About this project](./About)
 * [Architecture Overview](./Architecture-Overview)
-* [Environment Setup](./Environment-Setup)
+* [Mobile Environment Setup](./Mobile-Environment-Setup)
 
 ## For administrators
 
