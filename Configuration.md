@@ -10,7 +10,7 @@
 Don't rename the files or move files.
 
 ## Configuration
-Survey record types are synced to [Survey Type Picker] screen and survey page layouts are synced to [Survey Editor] screen. These metadata are refreshed after login, or by `Reload Metadata` button on 'Settings' screen.
+Survey record types are synced to [Survey Type Picker] screen and survey page layouts are synced to [Survey Editor] screen. These metadata are refreshed after login, or by `Reload Metadata` button on [Settings] screen.
 
 <img src="https://user-images.githubusercontent.com/1404346/94515240-15bfba00-025e-11eb-8459-20b4e01ccf1e.png" width="250"/>
 
