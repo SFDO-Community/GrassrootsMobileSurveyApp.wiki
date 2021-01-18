@@ -33,4 +33,4 @@ The mobile app access to Salesforce with single integration user so the each mob
 
 <img src="https://user-images.githubusercontent.com/1404346/94517581-3a6a6080-0263-11eb-8416-a7efa9822451.png" width="80%" >
 
-For app embedded localization, see [src/config/locale/](https://github.com/SFDO-Community-Sprints/GrassRootsSurveyMobileApp/master/src/config/locale) folder.
+For app embedded localization, see [src/config/locale/](https://github.com/SFDO-Community-Sprints/GrassRootsSurveyMobileApp/tree/master/src/config/locale) folder.
