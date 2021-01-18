@@ -7,6 +7,7 @@
 ## App Images
 * To change app icon, replace your own square icon with existing `assets/images/icon.png`
 * To change app loading screen, replace your splash image with existing `assets/images/splash.png`
+
 Don't rename the files or move files.
 
 ## Configuration
