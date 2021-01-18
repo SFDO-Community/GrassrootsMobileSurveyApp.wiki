@@ -16,7 +16,7 @@ Install the following package. This package contains metadata like custom fields
 
 <img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/104867262-d4c1f180-5983-11eb-9ef8-b30dc9c393ea.png">
 
-Select 'Install for All Users'.
+On the package installation page, elect 'Install for All Users' and then click 'Install' button.
 
 ## Create Mobile App User Contact
 The package has `Login Email (GRSM_LoginEmail__c)` field and `Survey User (GRSM_User)` record type on standard Contact object. To login the mobile app, at least one contact record with this field and record type is needed.
