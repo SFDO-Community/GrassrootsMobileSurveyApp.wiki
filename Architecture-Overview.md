@@ -5,7 +5,7 @@ To sync the offline survey data to your org with limited Salesforce licenses, th
 ## 1. Mobile app
 - Generate survey screens based on your Salesforce settings. 
 - Survey records locally stored on your device are uploaded to your Salesforce org.
-- Built on expo platform. 
+- Built on [expo platform](https://expo.io/). 
 
 ## 2. Heroku Login API app with Auth0 add-on
 - [@SFDO-Community-Sprints/GrassRootsSurveyHerokuAuth0LoginApi](https://github.com/SFDO-Community-Sprints/GrassRootsSurveyHerokuAuth0LoginApi) 
