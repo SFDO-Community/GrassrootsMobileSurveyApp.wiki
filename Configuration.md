@@ -23,7 +23,7 @@ Active record types are displayed in [Survey Type Picker] screen. Currently, the
 ## Page Layout
 Survey form is generated based on the page layout assigned to the record type selected on the type picker screen and to the profile of the integration user. 
 * Read-only field and lookup to other than contact are ignored.
-* Only sections visible in edit page are displayed on the screen. For below example, [Information] section is not displayed in the mobile app because it's not visible in edit page.
+* Only sections visible in edit page are displayed on the screen. For below example, [Information] section is not displayed on the mobile app because it's not visible in edit page.
 
 <img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="85%" />
 
