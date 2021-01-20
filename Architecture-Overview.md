@@ -1,4 +1,4 @@
-To sync the offline survey data to your org with limited Salesforce licenses, this mobile app utilizes Heroku and auth0 app as login API endpoint. The mobile app will authenticate users in auth0 app, and then retrieve an access token to the org, to download the metadata upload the record. To manage the survey and mobile app users in your org, configurable Salesforce package is provided.
+This mobile app utilizes Heroku and auth0 app as login API endpoint to sync the offline survey data to your org with limited Salesforce licenses. The mobile app will authenticate users in auth0 app, and then retrieve an access token to the org, to download the metadata upload the record. Configurable Salesforce package is provided to manage the survey and mobile app users in your org, 
 
 <img width="911" alt="Architecture Overview" src="https://user-images.githubusercontent.com/1404346/104813000-9d4f2a00-5849-11eb-8476-40e1adcef1f6.png">
 
