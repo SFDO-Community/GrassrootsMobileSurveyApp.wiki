@@ -6,6 +6,10 @@ Click the below button to deploy the Login API app.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/SFDO-Community-Sprints/GrassRootsSurveyHerokuAuth0LoginApi)
 
+Enter app name (you can also leave as blank) and config vars, and then Click [Deploy app] button on the bottom of the page.
+
+![Deploy Button](https://user-images.githubusercontent.com/1404346/105129737-0d4f0000-5b29-11eb-8ccb-184e3d253687.png)
+
 ## Auth0 Setup
 ### Application Settings
 After deploy the heroku app, open Auth0 app on Resources tab.
@@ -26,8 +30,3 @@ Select [Users & Roles] > [Users] on the left sidebar menu and then click [+ CREA
 Enter the email and the password of the user. Notice that the email must be the same as `Login Email` field value on your [Survey User Contact record](./Salesforce-Initial-Setup#create-mobile-app-user-contact).
 
 <img width="400" alt="Add user" src="https://user-images.githubusercontent.com/1404346/104869948-9c71e180-598a-11eb-92ab-d6bb9f26fa74.png">
-
-## Setup Salesforce Integration User
-Back to the Heroku setup and Open [Settings] tab. Click [Reveal Config Vars] and enter the credential of your Salesforce integration user.
-
-<img width="450" alt="Heroku Config Vars" src="https://user-images.githubusercontent.com/1404346/104870193-43567d80-598b-11eb-9962-e396482f4012.png">
