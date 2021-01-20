@@ -19,12 +19,12 @@ Install the following package. This package contains metadata like custom fields
 On the package installation page, select 'Install for All Users' and then click 'Install' button.
 
 ## Create Mobile App User Contact
-The package has `Login Email (GRSM_LoginEmail__c)` field and `Survey User (GRSM_User)` record type on standard Contact object. To login the mobile app, at least one contact record with this field and record type is needed.
+The package has `Login Email (GRMS_LoginEmail__c)` field and `Survey User (GRMS_User)` record type on standard Contact object. To login the mobile app, at least one contact record with this field and record type is needed.
 
 * Add `Login Email` field to Contact page layout (or a new page layout) and assign the page layout to `Survey User` record type.
 * Create a contact with `Login Email` field value.
 
 ## Setup Survey Object
-At least one record type is needed on `Field Survey (GRSM_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and layouts. The mobile app fetches those settings to generate survey screens.
+At least one record type is needed on `Field Survey (GRMS_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and layouts. The mobile app fetches those settings to generate survey screens.
 
 For further instructions, see [Configuration](./Configuration) page.
