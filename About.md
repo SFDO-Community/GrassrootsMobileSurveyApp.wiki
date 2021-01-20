@@ -10,7 +10,7 @@ What We've Been Up To (It's been a long long road!)
 
 * 2015 - Pilot project for social service charity Hayden Hall was begun with health workers filling out paper forms and those forms being manually entered into Salesforce.
 * 2017 - Salesforce developer Luis Campos-Guajardo created a proof of concept for the project
-* 2018 - MBX, a Salesforce consulting company in India, made the Hayden Hall project its Corporate Social Responsibility project for the year and developed the first prototype.
+* 2018 - MTX, a Salesforce consulting company in India, made the Hayden Hall project its Corporate Social Responsibility project for the year and developed the first prototype.
 * 2019 - The first twelve mobile phones with the app installed were distributed to beta testers across the Himalayan region near Darjeeling
 * 2020 - The team began work on the next phase of the project with the goal of making it available across the nonprofit Salesforce sector. 
 
