@@ -10,9 +10,9 @@
 Install the following package. This package contains metadata like custom fields and custom objects used in the mobile app. 
 
 * Trailhead Playground
-  * Use package Id `04t5G000004J2lxQAC`
-* [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2lxQAC)
-* [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2lxQAC)
+  * Use package Id `04t5G000004J2nUQAS`
+* [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2nUQAS)
+* [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2nUQAS)
 
 <img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/104867262-d4c1f180-5983-11eb-9ef8-b30dc9c393ea.png">
 
