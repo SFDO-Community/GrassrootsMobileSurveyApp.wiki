@@ -18,10 +18,6 @@ What We've Been Up To (It's been a long long road!)
 
 Join our group discussion in the [Power of Us Hub group](https://powerofus.force.com/s/group/0F91E000000LnyySAC/nonprofit-offline-mobile-app)
 
-## Project Resources
-
-* Wiki pages coming soon
-
 ## Current Project Team
 
 ### Core Members:
