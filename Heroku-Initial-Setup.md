@@ -6,7 +6,7 @@ Click the below button to deploy the Login API app.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/SFDO-Community-Sprints/GrassRootsSurveyHerokuAuth0LoginApi)
 
-Enter app name (you can also leave as blank) and config vars, and then Click [Deploy app] button on the bottom of the page. After successfully  the app is deployed, Click [Manage App] to open the settings page.
+Enter app name (you can also leave as blank) and enter config vars, and then Click [Deploy app] button on the bottom of the page. After successfully  the app is deployed, Click [Manage App] to open the settings page.
 
 ![Deploy Button](https://user-images.githubusercontent.com/1404346/105129737-0d4f0000-5b29-11eb-8ccb-184e3d253687.png)
 
