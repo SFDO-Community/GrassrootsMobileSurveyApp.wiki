@@ -16,7 +16,7 @@ Survey record types are synced to [Survey Type Picker] screen and survey page la
 <img src="https://user-images.githubusercontent.com/1404346/94515240-15bfba00-025e-11eb-8459-20b4e01ccf1e.png" width="250"/>
 
 ## Record Type
-Active record types are displayed in [Survey Type Picker] screen. Currently, the mobile app doesn't support `Master` record type. Make sure your **survey object has at least one custom record type**.
+Active record types on `Field Survey (GRMS_Survey__c)` are displayed in [Survey Type Picker] screen. Currently, the mobile app doesn't support `Master` record type. Make sure your **survey object has at least one custom record type**.
 
 <img src="https://user-images.githubusercontent.com/1404346/94515195-ff196300-025d-11eb-94a9-931424fd4172.png" width="80%" />
 
@@ -29,7 +29,7 @@ Survey form is generated based on the page layout assigned to the record type se
 
 
 ## Localization
-The mobile app access to Salesforce with single integration user so the each mobile app user cannot utilize Salesforce standard translation mechanism. `GRSM_Localization__mdt` custom metadata records are used to display localized labels for record types, section labels and field labels.
+The mobile app access to Salesforce with single integration user so the each mobile app user cannot utilize Salesforce standard translation mechanism. `GRMS_Localization__mdt` custom metadata records are used to display localized labels for record types, section labels and field labels.
 
 <img src="https://user-images.githubusercontent.com/1404346/94517581-3a6a6080-0263-11eb-8416-a7efa9822451.png" width="80%" >
 
