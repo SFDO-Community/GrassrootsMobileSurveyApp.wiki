@@ -25,6 +25,6 @@ The package has `Login Email (GRMS_LoginEmail__c)` field and `Survey User (GRMS_
 * Create a contact with `Login Email` field value.
 
 ## Setup Survey Object
-The mobile app fetches survey object settings to generate survey screens dynamically. At least one record type, custom field, and page layout section are needed on `Field Survey (GRMS_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and put them on page layouts. Read-only fields and lookup to non-Contact fields are ignored on the mobile app. `Survey Date (GRMS_SurveyDate__c)` field doesn't show too, but this field value is automatically set by the date when you create the survey locally. 
+The mobile app fetches survey object settings to generate survey screens dynamically. **At least one record type, custom field, and page layout section are needed** on `Field Survey (GRMS_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and put them on page layouts. Read-only fields and lookup to non-Contact fields are ignored on the mobile app. `Survey Date (GRMS_SurveyDate__c)` field doesn't show too, but this field value is automatically set by the date when you create the survey locally. 
 
 For further instructions, see [Configuration](./Configuration) page.
