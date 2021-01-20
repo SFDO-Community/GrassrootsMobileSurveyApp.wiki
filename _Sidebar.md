@@ -2,6 +2,7 @@
 
 - [Home](./)
 - [About this project](./About)
+- [Architecture Overview](.Architecture-Overview)
 - Setup
   - [Salesforce Initial Setup](./Salesforce-Initial-Setup)
   - [Heroku Initial Setup](./Heroku-Initial-Setup)
