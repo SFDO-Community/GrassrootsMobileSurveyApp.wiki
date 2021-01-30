@@ -2,6 +2,7 @@
 * [Configuration](#configuration)
   * [Record Type](#record-type)
   * [Page Layout](#page-layout)
+  * Compact Layout
   * [Localization](#localization)
 
 ## App Images
