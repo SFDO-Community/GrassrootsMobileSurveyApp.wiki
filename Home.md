@@ -3,6 +3,7 @@ Welcome to the Grass Roots Mobile Survey App wiki. This wiki is primarily for pe
 * [About this project](./About)
 * [Architecture Overview](./Architecture-Overview)
 
+## Getting Started
 To use the mobile app, follow the instructions below.
 * [Salesforce Initial Setup](./Salesforce-Initial-Setup)
 * [Heroku Initial Setup](./Heroku-Initial-Setup)
