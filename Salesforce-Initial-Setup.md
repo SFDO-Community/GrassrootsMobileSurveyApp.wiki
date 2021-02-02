@@ -21,11 +21,9 @@ On the package installation page, select 'Install for All Users' and then click 
 ## Create Mobile App User Contact
 First, assign contact record types, `Survey User (GRMS_User)` and `GRMS Client (GRMS_Client)` to your profile and integration users's profile. Or you can use `Grass Roots Survey` permission set. 
 
-And then add `Login Email (GRMS_LoginEmail__c)` field to contact page layout. Create a contact record with `Survey User` and `Login Email (GRMS_LoginEmail__c)`. The value of Login Email field is used later in Heroku/Auth0 setting.
+And then add `Login Email (GRMS_LoginEmail__c)` field to contact page layout. Next, create a contact record with `Survey User` and `Login Email (GRMS_LoginEmail__c)`. The value of Login Email field will be used later in Heroku/Auth0 setting.
 
 ## Setup Survey Object
-The mobile app fetches survey object settings to generate survey screens dynamically. **At least one record type, custom field, and page layout section (edit view) are needed** on `Field Survey (GRMS_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and put them on page layouts. Read-only fields and lookup to non-Contact fields are ignored on the mobile app. `Survey Date (GRMS_SurveyDate__c)` field doesn't show too, but this field value is automatically set by the date when you create the survey locally. 
+The mobile app fetches survey object settings to generate survey screens dynamically. **At least one record type, custom field, and page layout section (edit view) are needed** on `Field Survey (GRMS_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and put them on page layouts. Read-only fields and lookup to non-Contact fields are ignored on the mobile app. `Survey Date (GRMS_SurveyDate__c)` field doesn't show too, but this field value is automatically set by the date when you create the survey locally. For further instructions, see [Configuration](./Configuration) page.
 
 Now your Salesforce org is ready to use the mobile app!
-
-For further instructions, see [Configuration](./Configuration) page.
