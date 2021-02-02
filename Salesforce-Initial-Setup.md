@@ -10,16 +10,16 @@
 Install the following package. This package contains metadata like custom fields and custom objects used in the mobile app. 
 
 * Trailhead Playground
-  * Use package Id `04t5G000004J2nZQAS`
-* [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2nZQAS)
-* [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2nZQAS)
+  * Use package Id `04t5G000004J2r2QAC`
+* [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2r2QAC)
+* [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2r2QAC)
 
 <img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/104867262-d4c1f180-5983-11eb-9ef8-b30dc9c393ea.png">
 
 On the package installation page, select 'Install for All Users' and then click 'Install' button. Now you can see `Grass Roots Survey` application in application launcher.
 
 ## Create Mobile App User Contact
-First, assign contact record types, `Survey User (GRMS_User)` and `GRMS Client (GRMS_Client)`, to your profile. And then add `Login Email (GRMS_LoginEmail__c)` field to contact page layout. Create a contact record with `Survey User` and `Login Email (GRMS_LoginEmail__c)`. The value of Login Email field is used later in Heroku/Auth0 setting.
+First, assign contact record types, `Survey User (GRMS_User)` and `GRMS Client (GRMS_Client)` (or you can use `Grass Roots Survey` permission set), to your profile and integration users's profile. And then add `Login Email (GRMS_LoginEmail__c)` field to contact page layout. Create a contact record with `Survey User` and `Login Email (GRMS_LoginEmail__c)`. The value of Login Email field is used later in Heroku/Auth0 setting.
 
 ## Setup Survey Object
 The mobile app fetches survey object settings to generate survey screens dynamically. **At least one record type, custom field, and page layout section (edit view) are needed** on `Field Survey (GRMS_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and put them on page layouts. Read-only fields and lookup to non-Contact fields are ignored on the mobile app. `Survey Date (GRMS_SurveyDate__c)` field doesn't show too, but this field value is automatically set by the date when you create the survey locally. 
