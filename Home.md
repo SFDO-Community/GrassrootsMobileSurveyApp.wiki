@@ -15,6 +15,5 @@ To use the mobile app, follow the instructions below.
 * Build and Distribution Instruction
 
 ## For developers
-* Application Architecture
 * Screens
 * Local Database
