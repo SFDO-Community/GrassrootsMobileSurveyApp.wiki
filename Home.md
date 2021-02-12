@@ -20,4 +20,4 @@ To use the mobile app, follow the instructions below.
 
 ## Contributing
 * Community Sprint Resources
-  * 2021 February Community Sprint
+  * [2021 February Community Sprint](./2021-February-Community-Sprint)
