@@ -17,3 +17,5 @@
   - Components
   - Local Database
   - State Management
+- For contributors
+  - [2021 February Community Sprint](./2021-February-Community-Sprint)
