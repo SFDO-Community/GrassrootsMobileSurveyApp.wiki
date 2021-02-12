@@ -30,3 +30,10 @@ Join our group discussion in the [Power of Us Hub group](https://powerofus.force
 * Gaurav Kheterpal
 * Umangshu Chouhan
 * Anmol Mathur
+* Lynda En
+* Rich Nevin
+* Nicholas Rustigan
+* Fesobi Saliu
+* Andy Engin Utkan
+* Dar Veverka
+* James Daniel
