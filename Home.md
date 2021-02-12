@@ -1,6 +1,6 @@
 Welcome to the Grass Roots Mobile Survey App wiki. This wiki is primarily for people who are developing or contributing to the app but does also contain some end-user documentation and references.
 
-* [About this project](./About)
+* [About this project](./About) 
 * [Architecture Overview](./Architecture-Overview)
 
 ## Getting Started
@@ -17,3 +17,6 @@ To use the mobile app, follow the instructions below.
 ## For developers
 * Screens
 * Local Database
+
+## Contributing
+* Community Sprint Resources
