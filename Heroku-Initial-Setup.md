@@ -30,3 +30,6 @@ Select [Users & Roles] > [Users] on the left sidebar menu and then click [+ CREA
 Enter the email and the password of the user. Notice that the email must be the same as `Login Email` field value on your [Survey User Contact record](./Salesforce-Initial-Setup#create-mobile-app-user-contact).
 
 <img width="400" alt="Add user" src="https://user-images.githubusercontent.com/1404346/104869948-9c71e180-598a-11eb-92ab-d6bb9f26fa74.png">
+
+### Next step
+You can go to the final setup step to prepare and distribute the mobile app. See [./Mobile-Environment-Setup]
