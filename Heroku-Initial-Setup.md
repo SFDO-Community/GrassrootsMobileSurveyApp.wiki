@@ -10,6 +10,11 @@ Enter app name (you can also leave as blank) and enter config vars, and then Cli
 
 ![Deploy Button](https://user-images.githubusercontent.com/1404346/105129737-0d4f0000-5b29-11eb-8ccb-184e3d253687.png)
 
+### Notice
+You may need to [verify account](https://devcenter.heroku.com/articles/account-verification) by registering your credit card. But don't worry, you'll never be charged by setting up this app.
+
+<img src="https://user-images.githubusercontent.com/1404346/118213194-6c55cd80-b4a8-11eb-8d19-e0a3323f80a4.png" width="50%">
+
 ## Auth0 Setup
 ### Application Settings
 Open Auth0 app on Resources tab.
