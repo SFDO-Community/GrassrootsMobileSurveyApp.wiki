@@ -29,7 +29,7 @@ Expand 'Advanced Settings' section at bottom of the setting page.
 
 <img width="700" alt="Auth0 advanced settings" src="https://user-images.githubusercontent.com/1404346/104868940-0a68d980-5988-11eb-9e89-b12f800be003.png">
 
-Enable **Password** on [Grant Types] tab and click [SAVE CHANGES] button.
+Check **Password** on [Grant Types] tab and click [SAVE CHANGES] button.
 
 ### Add Mobile App Users
 Select [Users & Roles] > [Users] on the left sidebar menu and then click [+ CREATE USER] button.
