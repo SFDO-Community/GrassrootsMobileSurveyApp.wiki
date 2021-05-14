@@ -31,7 +31,15 @@ And then add `Login Email (GRMS_LoginEmail__c)` field to contact page layout. Ne
 `Survey Client` will cover in [Configuration](./Configuration).
 
 ## Setup Survey Object
-The mobile app fetches survey object settings to generate survey screens dynamically. **At least one record type, custom field, and page layout section (edit view) are needed** on `Field Survey (GRMS_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and put them on page layouts. Read-only fields and lookup to non-Contact fields are ignored on the mobile app. `Survey Date (GRMS_SurveyDate__c)` field doesn't show too, but this field value is automatically set by the date when you create the survey locally. For further instructions, see [Configuration](./Configuration) page.
+The mobile app fetches survey object settings to generate survey screens dynamically. **At least one record type, custom field, and page layout section (edit view) are needed** on `Field Survey (GRMS_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and put them on page layouts. 
+
+Be mindful of the following limitation:
+ * Read-only fields are not supported and invisible on the mobile app.  
+ * Lookup to non-Contact fields are not supported and invisible on the mobile app.
+ * Lookup to Contact field with record type `Survey Client` fields are supported.
+ * `Survey Date (GRMS_SurveyDate__c)` field doesn't show too, but this field value is automatically set by the date when you create the survey locally. 
+
+For further instructions, see [Configuration](./Configuration) page.
 
 ## Next Step
 Now your Salesforce org is ready to use the mobile app! Go to [Heroku Initial Setup](./Heroku-Initial-Setup) to setup your mobile app users.
