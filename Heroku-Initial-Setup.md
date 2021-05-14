@@ -21,7 +21,12 @@ Open Auth0 app on Resources tab.
 
 <img width="700" alt="Heroku Resources" src="https://user-images.githubusercontent.com/1404346/104868672-67b05b00-5987-11eb-892e-b99d2897bb25.png">
 
-Select [Applications] on the left sidebar menu and then select [Default App]. Click 'Show Advanced Settings' at bottom of the setting page.
+Select [Applications] on the left sidebar menu and then select [Default App]. 
+
+<img width="700" alt="Auth0 App Setting" src="https://user-images.githubusercontent.com/1404346/118213607-3e24bd80-b4a9-11eb-8118-2439e431a506.png">
+
+
+Click 'Show Advanced Settings' at bottom of the setting page.
 
 <img width="700" alt="Auth0 advanced settings" src="https://user-images.githubusercontent.com/1404346/104868940-0a68d980-5988-11eb-9e89-b12f800be003.png">
 
