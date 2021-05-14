@@ -11,6 +11,9 @@ Install the following package. This package contains metadata like custom fields
 
 * Trailhead Playground
   * Use package Id `04t5G000004J2r2QAC`
+  * learn how to [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground)
+
+Follow the link below to install `Grass Roots Survey` package either in a Developer org or in a Sandbox.
 * [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2r2QAC)
 * [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2r2QAC)
 
