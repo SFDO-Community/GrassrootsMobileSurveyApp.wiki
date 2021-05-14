@@ -40,3 +40,4 @@ What work still needs to be done before your work can be contributed back into t
 ### Project Documentation
 Project documentation including Personas and User Stories, can be found in this document:
 * https://docs.google.com/document/d/1Q8Uz16H2h2znC2UnL0ElzFcYqKSIlRpbt8uhUDgsVbY/edit?usp=sharing
+* https://docs.google.com/document/d/14CQrP2y631f6i-jtEYCP3NqEuphqI5I9e_9UAccJp8U/edit
