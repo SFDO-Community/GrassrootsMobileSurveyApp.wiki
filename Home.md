@@ -13,6 +13,7 @@ To use the mobile app, follow the instructions below.
 
 * [Configuration](./Configuration)
 * [Build and Distribution](./Build-And-Distribution)
+* [Retrieve the Latest Update](./Retrieve-The-Latest-Update)
 
 ## For developers
 * Screens
