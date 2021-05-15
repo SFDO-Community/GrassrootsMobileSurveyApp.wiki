@@ -16,6 +16,7 @@ To use the mobile app, follow the instructions below.
 * [Retrieve the Latest Update](./Retrieve-The-Latest-Update)
 
 ## For developers
+* [Data Model](./Data-Model)
 * Screens
 * Local Database
 
