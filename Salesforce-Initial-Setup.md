@@ -22,7 +22,7 @@ Follow the link below to install `Grass Roots Survey` package either in a Develo
 On the package installation page, select 'Install for All Users' and then click 'Install' button. Now you can see `Grass Roots Survey` application in application launcher.
 
 ## Create Mobile App User Using Contact Object
-As pre-work before installing the mobile survey app, you will need a mobile app user record in your Salesforce org who can use the mobile app. The Grass Roots Survey package comes with two Contact record types -- `Survey User (GRMS_User)` and `Survey Client (GRMS_Client)`. The record type, `Survey User` identifies mobile users (your staff who collect survey data), and `Survey Client` identifies clients (a contact who engages with the mobile user). 
+As pre-work before installing the mobile survey app, you will need a mobile app user record in your Salesforce org who can use the mobile app. The Grass Roots Survey package comes with two Contact record types -- `Survey User (GRMS_User)` and `Survey Client (GRMS_Client)`. The record type, `Survey User` identifies mobile users (your staff who collect survey data), and `Survey Client` identifies clients (a contact who engages with the mobile user). Follow the steps below to create a mobile app user:
 
 1. Assign contact record types, `Survey User (GRMS_User)` and `Survey Client (GRMS_Client)` to your profile and integration users' profile. Or you can use `Grass Roots Survey` permission set. 
 
@@ -30,7 +30,7 @@ As pre-work before installing the mobile survey app, you will need a mobile app 
 
 3. Create a contact record assigned with `Survey User` record type and fill in `Login Email (GRMS_LoginEmail__c)` field with the mobile user's email address. The value of `Login Email` field will be used later in Heroku/Auth0 setting and will be a login username for the mobile app.
 
-`Survey Client` will cover in [Configuration](./Configuration).
+`Survey Client` record type will cover in [Configuration](./Configuration) page.
 
 ## Setup Survey Object
 The mobile app fetches survey object settings to generate survey screens dynamically. **At least one record type, custom field, and page layout section (edit view) are needed** on `Field Survey (GRMS_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and put them on page layouts. 
