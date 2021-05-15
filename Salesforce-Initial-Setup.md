@@ -36,7 +36,7 @@ The mobile app fetches survey object settings to generate survey screens dynamic
 Be mindful of the following limitation:
  * Read-only fields are not supported and invisible on the mobile app.  
  * Lookup to non-Contact fields are not supported and invisible on the mobile app.
- * Lookup to Contact fields with record type `Survey Client` fields are supported.
+ * Lookup to Contact fields with Contact record type `Survey Client` fields are supported.
  * `Survey Date (GRMS_SurveyDate__c)` field doesn't show too, but this field value is automatically set by the date when you create the survey locally. 
 
 For further instructions, see [Configuration](./Configuration) page.
