@@ -1,0 +1,7 @@
+We make continuous updates to this app. See the [change log](https://github.com/SFDO-Community-Sprints/GrassRootsMobileSurveyApp/blob/main/CHANGELOG.md) for the details. Updates after [you setup](./Mobile-Environment-Setup) are not automatically applied to your app. To apply the latest updates to your app, run the following command in your mobile app folder.
+
+```
+git pull origin main
+```
+
+This command retrieves the latest source code of this repository to your computer.
