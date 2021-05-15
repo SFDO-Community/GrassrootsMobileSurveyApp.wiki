@@ -6,10 +6,10 @@
 ## Create an Integration User
 [Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Username, password, and security token (if needed) are used in Heroku setup later.
 
-## Install Salesforce Package
-Install the following package. This package contains metadata like custom fields and custom objects used in the mobile app. 
+## Install Grass Roots Survey Salesforce Package
+`Grass Roots Survey` package contains metadata like custom fields and custom objects used in the mobile app. 
 
-* Trailhead Playground
+* Install in Trailhead Playground
   * Use package Id `04t5G000004J2r2QAC`
   * learn how to [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground)
 
@@ -28,7 +28,7 @@ As pre-work before installing the mobile survey app, you will need a mobile app 
 
 2. Add `Login Email (GRMS_LoginEmail__c)` field to contact page layout. 
 
-3. create a contact record assigned with `Survey User` record type and `Login Email (GRMS_LoginEmail__c)`. The value of `Login Email` field will be used later in Heroku/Auth0 setting.
+3. Create a contact record assigned with `Survey User` record type and fill in `Login Email (GRMS_LoginEmail__c)` field with the mobile user's email address. The value of `Login Email` field will be used later in Heroku/Auth0 setting and will be a login username for the mobile app.
 
 `Survey Client` will cover in [Configuration](./Configuration).
 
