@@ -9,13 +9,13 @@ To use the mobile app, follow the instructions below.
 * [Heroku Initial Setup](./Heroku-Initial-Setup)
 * [Mobile Environment Setup](./Mobile-Environment-Setup)
 
-## For administrators
+## For Administrators
 
 * [Configuration](./Configuration)
 * [How to Distribute Your App](./How-To-Distribute-Your-App)
 * [Retrieve the Latest Update](./Retrieve-The-Latest-Update)
 
-## For developers
+## For Developers
 * [Data Model](./Data-Model)
 * Screens
 * Local Database
