@@ -12,7 +12,7 @@ To use the mobile app, follow the instructions below.
 ## For administrators
 
 * [Configuration](./Configuration)
-* [Build and Distribution](./Build-And-Distribution)
+* [How to Distribute Your App](./How-To-Distribute-Your-App)
 * [Retrieve the Latest Update](./Retrieve-The-Latest-Update)
 
 ## For developers
