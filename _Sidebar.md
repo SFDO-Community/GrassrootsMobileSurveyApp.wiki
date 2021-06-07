@@ -9,7 +9,9 @@
   - [Mobile Environment Setup](./Mobile-Environment-Setup)
 - For administrators
   - [Configuration](./Configuration)
-  - Build and Distribution Instruction
+  - [How to Distribute Your App](./How-To-Distribute-Your-App)
+  - [Retrieve the Latest Update](./Retrieve-The-Latest-Update)
+
 - For developers
   - Contribution Guideline
   - Application Architecture
