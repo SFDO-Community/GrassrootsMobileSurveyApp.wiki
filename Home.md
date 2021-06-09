@@ -5,9 +5,9 @@ Welcome to the Grass Roots Mobile Survey App wiki. This wiki is primarily for pe
 
 ## Getting Started
 To use the mobile app, follow the instructions below.
-* [Salesforce Initial Setup](./Salesforce-Initial-Setup)
-* [Heroku Initial Setup](./Heroku-Initial-Setup)
-* [Mobile Environment Setup](./Mobile-Environment-Setup)
+* Step 1. [Salesforce Initial Setup](./Salesforce-Initial-Setup)
+* Step 2. [Heroku Initial Setup](./Heroku-Initial-Setup)
+* Step 3. [Mobile Environment Setup](./Mobile-Environment-Setup)
 
 ## For Administrators
 
