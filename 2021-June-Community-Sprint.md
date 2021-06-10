@@ -96,6 +96,8 @@ https://docs.google.com/document/d/14CQrP2y631f6i-jtEYCP3NqEuphqI5I9e_9UAccJp8U/
 Now you don’t need the command line settings anymore. See change history for the details. 
 You can download and install the generic version of the app in the releases page. Notice that currently this is only available for Android user. (edited) 
 
+
+
  
  
 
