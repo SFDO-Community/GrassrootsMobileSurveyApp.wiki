@@ -11,6 +11,6 @@ As described in [Architecture Overview](./Architecture-Overview) page, the mobil
 
 Tap the gear icon on the right top of the login screen. Then enter the name of your Heroku app. For example, if the URL of your Heroku app is `https://fast-shore-12345.herokuapp.com`, enter `fast-shore-12345`.
 
-![スクリーンショット 2021-06-10 14 41 11](https://user-images.githubusercontent.com/1404346/121470968-e7ec6100-c9f9-11eb-8694-0c69b74575f7.png)
+![Login Setting](https://user-images.githubusercontent.com/1404346/121470968-e7ec6100-c9f9-11eb-8694-0c69b74575f7.png)
 
 Save and back to the login screen. Now the mobile app is ready to use!
