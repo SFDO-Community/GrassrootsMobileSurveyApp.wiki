@@ -1,6 +1,6 @@
 June 9 & 10, 2021
 
-Project Theme
+# Project Theme
 New details for the June 2021 Community Sprint! 
 This is an open source and community data collection application solution originally created for a group of health workers in the Himalayan hills around Darjeeling India which is focused on providing affordable field survey capacity to nonprofits worldwide. This team is dedicated to bringing the current iteration of the app to the larger global nonprofit community and is in the process of joining our Open Source Commons program.
 Hub Group Link
