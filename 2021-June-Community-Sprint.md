@@ -9,7 +9,10 @@ https://powerofus.force.com/s/group/0F91E000000LnyySAC/sprint-project-grassroots
 
 ## Sprint Attendees
 **Team Leader(s)**: Trish Perkins
+
 **GitHub Scribe(s)**: Rich Nevin
+
+
 **List of all Contributors**:
 Gail McCall
 TJ Warfield
