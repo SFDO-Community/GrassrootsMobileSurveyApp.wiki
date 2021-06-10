@@ -9,15 +9,12 @@
   - [Mobile Environment Setup](./Mobile-Environment-Setup)
 - For administrators
   - [Configuration](./Configuration)
-  - [How to Distribute Your App](./How-To-Distribute-Your-App)
-  - [Retrieve the Latest Update](./Retrieve-The-Latest-Update)
-
 - For developers
   - Contribution Guideline
-  - Application Architecture
+  - [Data Model](./Data-Model)
   - Screens
   - Components
-  - Local Database
   - State Management
+  - [Build](./Build)
 - For contributors
   - [2021 February Community Sprint](./2021-February-Community-Sprint)
