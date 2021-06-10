@@ -17,7 +17,7 @@ Follow the link below to install `Grassroots Survey` package either in a Develop
 * [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003zeSqQAI)
 * [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003zeSqQAI)
 
-<img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/121482842-7962cf80-ca08-11eb-8f74-1e9319523c61.png">
+<img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/121483072-bcbd3e00-ca08-11eb-9c9f-737de4a5d258.png">
 
 On the package installation page, select [Install for All Users] and then click [Install] button. Now you can see `Grassroots Survey` application in application launcher.
 
