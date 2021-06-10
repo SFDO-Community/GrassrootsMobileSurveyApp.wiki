@@ -15,6 +15,6 @@
   - Screens
   - Components
   - State Management
-  - [Build](./Build)
+  - [Publish and Build](./Publish-And-Build)
 - For contributors
   - [2021 February Community Sprint](./2021-February-Community-Sprint)
