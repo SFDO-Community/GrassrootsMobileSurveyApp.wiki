@@ -71,7 +71,7 @@ Given that we've reached key milestones of a functioning proof-of-concept and so
 1. Organize the Development Flow: we've got user stories and lots of information in GitHub - we need to organize this information for future sprinters by using the GitHub project / kanban tools.
 2. Get Apple mobile app development path sorted out.
 3. Clean up install instructions for new (new (new)) version so that future sprinters and volunteer users can use the app.
-
+4. FAQ for troubleshooting; especially split out by Android vs iOS.
 
  
 ## Other Project Documentation (Not Captured Above)
