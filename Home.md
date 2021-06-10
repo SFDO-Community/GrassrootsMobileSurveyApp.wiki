@@ -13,7 +13,7 @@ To use the mobile app, follow the instructions below.
 
 * [Configuration](./Configuration)
 
-## For Developers
+## For Developers who want to contribute this project
 * Contribution Guideline
 * [Development Environment Setup](./Development-Environment-Setup)
 * [Data Model](./Data-Model)
