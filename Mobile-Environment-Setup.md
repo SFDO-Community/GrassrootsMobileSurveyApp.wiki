@@ -5,3 +5,5 @@
 
 ## For iOS users
 Currently there's some technical steps to use the mobile app in iOS devices. See [Development Environment Setup](./Development-Environment-Setup).
+
+## Initial Setup in the Mobile App
