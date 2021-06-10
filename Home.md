@@ -14,8 +14,11 @@ To use the mobile app, follow the instructions below.
 * [Configuration](./Configuration)
 
 ## For Developers
+* Contribution Guideline
 * [Data Model](./Data-Model)
 * Screens
+* Components
+* State Management
 * [Build](./Build)
 
 ## Contributing
