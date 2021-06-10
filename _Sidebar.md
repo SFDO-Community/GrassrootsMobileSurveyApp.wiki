@@ -1,4 +1,4 @@
-# Grass Roots Survey Mobile App Reference
+# Grassroots Survey Mobile App Reference
 
 - [Home](./)
 - [About this project](./About)
