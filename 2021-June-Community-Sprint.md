@@ -74,6 +74,10 @@ https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/blob/main/CH
  
 ## Future Contributions (AKA what were you unable to finish at the Sprint)
  
+Given that we've reached key milestones of a functioning proof-of-concept and some detail on a development path, we've got a few key next steps:
+1. Organize the Development Flow: we've got user stories and lots of information in GitHub - we need to organize this information for future sprinters by using the GitHub project / kanban tools.
+2. 
+
  
 ## Other Project Documentation (Not Captured Above)
 
