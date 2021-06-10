@@ -47,24 +47,21 @@ June 2021 Sprint:
 Here’s the repo link for issues / stories; this is where Shun is capturing his issue list / solutions: (https://github.com/SFDO-Community-Sprints/GrassRootsMobileSurveyApp/issues) 
  
 Here’s the User Story Spreadsheet from the breakout: https://docs.google.com/spreadsheets/d/1vAe-aENiSn-NEQrVfbG0CedRNMwPqvXNQlAzcD75pSY/edit?ts=60c11208#gid=864292368
-Day 1: 22 user stories for Health Care and General User Stories. 
-Goal: have groomable story list for prioritization and development and roadmap/backlog
- 
-Other issues (not added or captured):
-.env file
-Passing a security review
-Others…
-NOTE: Salesforce package already exists - that’s ok for now
-Notes not capture elsewhere yet:
-ISSUE ADDED: Skip CLI during installation. Identified issue: No GUI base for Expo - so using CMD is necessary without a new solution.
-Can we set the heroku URL inside the app screen - we can skip the CMD line / yarn stuff
-Ticket: https://github.com/SFDO-Community-Sprints/GrassRootsMobileSurveyApp/issues/32
-An admin can configure their users' apps without needing the command line
-An app user can open their app without scanning a QR code
+Outcome: we have many groomable stories for prioritization and development and roadmap/backlog. These will be loaded into the github management system.
 
 Some important improvements
 https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/blob/main/CHANGELOG.md
+
+### Clear list before Security Review:
+1a. Who can we talk to that understands needs for mobile and heroku?
+* Ryan Blake
+* Others?
+1. Install instructions complete
+2. Apple install path
+3. User-friendly overview for new users, evaluators, and volunteers (a "product marketing" lens)
  
+
+
 ## Future Contributions (AKA what were you unable to finish at the Sprint)
  
 Given that we've reached key milestones of a functioning proof-of-concept and some detail on a development path, we've got a few key next steps:
@@ -72,6 +69,7 @@ Given that we've reached key milestones of a functioning proof-of-concept and so
 2. Get Apple mobile app development path sorted out.
 3. Clean up install instructions for new (new (new)) version so that future sprinters and volunteer users can use the app.
 4. FAQ for troubleshooting; especially split out by Android vs iOS.
+5. Need a clear list to complete before asking for Security Review.
 
  
 ## Other Project Documentation (Not Captured Above)
