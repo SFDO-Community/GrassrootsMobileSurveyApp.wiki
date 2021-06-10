@@ -44,7 +44,7 @@ LOGGING_LEVEL=DEBUG
 On the mobile app directory, run the following command.
 
 ```
-yarn start --clean
+yarn start --clear
 ```
 
 The new browser tab will open. Scan the QR code bottom left. The app will launch on your device. Make sure that your computer and mobile device are connected to the same network.
