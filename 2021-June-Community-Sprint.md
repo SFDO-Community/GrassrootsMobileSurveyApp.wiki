@@ -8,8 +8,11 @@ Hub Group Link
 https://powerofus.force.com/s/group/0F91E000000LnyySAC/sprint-project-grassroots-mobile-survey
 
 ## Sprint Attendees
+
 **Team Leader(s)**: Trish Perkins
+
 **GitHub Scribe(s)**: Rich Nevin & Dar Veverka
+
 **List of all Contributors**:
 * Gail McCall
 * TJ Warfield
