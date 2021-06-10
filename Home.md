@@ -15,6 +15,7 @@ To use the mobile app, follow the instructions below.
 
 ## For Developers
 * Contribution Guideline
+* [Development Environment Setup](./Development-Enviroment-Setup)
 * [Data Model](./Data-Model)
 * Screens
 * Components
