@@ -1,4 +1,4 @@
-** NOTICE: This page is currently under maintenance.** 
+**NOTICE: This page is currently under maintenance.** 
 
 ## For Android users
 * Go to [Release page](https://github.com/SFDO-Community-Sprints/GrassRootsMobileSurveyApp/releases) and download the latest `.apk` file. Install it in your Android device. 
