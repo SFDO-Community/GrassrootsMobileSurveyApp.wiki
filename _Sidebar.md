@@ -11,7 +11,7 @@
   - [Configuration](./Configuration)
 - For developers
   - Contribution Guideline
-  - [Development Environment Setup](./Development-Enviroment-Setup)
+  - [Development Environment Setup](./Development-Environment-Setup)
   - [Data Model](./Data-Model)
   - Screens
   - Components
