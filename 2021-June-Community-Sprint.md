@@ -38,17 +38,10 @@ We have two concurrent work groups this sprint:
 June 2021 Sprint:
 
 ### Documentation Team Breakout:
-Trish’s current documentation that needs QA and feedback: https://nonprofits101.screenstepslive.com/s/npsp3/m/103216
-Overall, the first two sections are decent (need refinement but overall they work). It is primarily the third section that has major issues and is where everyone gets stuck.
-Every single user has become bogged down at some point in the mobile app setup. 
-The .apk install for Android is a huge step but currently lacks thorough walk-through instructions
-iOS install - still a lot of issues on the final piece- mobile app install
-Really need a FAQ with a common issues piece/troubleshooting - needs screenshots!
-Yarn clear command
-Making sure you have the right directory
-Clarity on which user does which thing - particularly the Auth0user. A quick chart of which accounts, including the SF contacts, you will be making and what their usage is would be very very helpful.
-Auth0 user - where to find this information.
-Need to synthesize the screensteps w/the github wiki. Folks really like the step by step with screenies.
+* Trish’s current documentation that needs QA and feedback: https://nonprofits101.screenstepslive.com/s/npsp3/m/103216
+* Need to synthesize the screensteps w/the github wiki. Folks really like the step by step with screenies.
+* Really need a FAQ with a common issues piece/troubleshooting - needs screenshots!
+* Need to get the Github wiki project management piece setup
  
 ### User Stories Breakout:
 Here’s the repo link for issues / stories; this is where Shun is capturing his issue list / solutions: (https://github.com/SFDO-Community-Sprints/GrassRootsMobileSurveyApp/issues) 
@@ -76,7 +69,9 @@ https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/blob/main/CH
  
 Given that we've reached key milestones of a functioning proof-of-concept and some detail on a development path, we've got a few key next steps:
 1. Organize the Development Flow: we've got user stories and lots of information in GitHub - we need to organize this information for future sprinters by using the GitHub project / kanban tools.
-2. 
+2. Get Apple mobile app development path sorted out.
+3. Clean up install instructions for new (new (new)) version so that future sprinters and volunteer users can use the app.
+
 
  
 ## Other Project Documentation (Not Captured Above)
