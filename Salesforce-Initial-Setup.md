@@ -6,20 +6,20 @@
 ## Create an Integration User
 [Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Username, password, and security token (if needed) are used in Heroku setup later.
 
-## Install Grass Roots Survey Salesforce Package
-`Grass Roots Survey` package contains metadata like custom fields and custom objects used in the mobile app. 
+## Install Grassroots Survey Salesforce Package
+`Grassroots Survey` package contains metadata like custom fields and custom objects used in the mobile app. 
 
 * Install in Trailhead Playground
-  * Use package Id `04t5G000004J2r2QAC`
+  * Use package Id `04t5G000003zeSqQAI`
   * learn how to [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground)
 
 Follow the link below to install `Grass Roots Survey` package either in a Developer org or in a Sandbox.
-* [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2r2QAC)
-* [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000004J2r2QAC)
+* [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003zeSqQAI)
+* [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003zeSqQAI)
 
 <img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/104867262-d4c1f180-5983-11eb-9ef8-b30dc9c393ea.png">
 
-On the package installation page, select 'Install for All Users' and then click 'Install' button. Now you can see `Grass Roots Survey` application in application launcher.
+On the package installation page, select [Install for All Users] and then click [Install] button. Now you can see `Grassroots Survey` application in application launcher.
 
 ## Create Mobile App User Using Contact Object
 As pre-work before installing the mobile survey app, you will need a mobile app user record in your Salesforce org who can use the mobile app. The Grass Roots Survey package comes with two Contact record types -- `Survey User (GRMS_User)` and `Survey Client (GRMS_Client)`. The record type, `Survey User` identifies mobile users (your staff who collect survey data), and `Survey Client` identifies clients (a contact who engages with the mobile user). Follow the steps below to create a mobile app user:
