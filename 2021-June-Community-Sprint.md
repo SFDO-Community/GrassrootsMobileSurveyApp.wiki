@@ -14,15 +14,25 @@ https://powerofus.force.com/s/group/0F91E000000LnyySAC/sprint-project-grassroots
 
 
 **List of all Contributors**:
+
 Gail McCall
+
 TJ Warfield
+
 Shun Kosaka (live from 2am!)
+
 Rich Nevin
+
 Bhim Raj Mainali
+
 John Castelloe
+
 Andy Engin Utkan
+
 Dar Veverka
+
 Lena Elsea
+
 Hima Bindu Moka
 
 
