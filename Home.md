@@ -12,13 +12,11 @@ To use the mobile app, follow the instructions below.
 ## For Administrators
 
 * [Configuration](./Configuration)
-* [How to Distribute Your App](./How-To-Distribute-Your-App)
-* [Retrieve the Latest Update](./Retrieve-The-Latest-Update)
 
 ## For Developers
 * [Data Model](./Data-Model)
 * Screens
-* Local Database
+* [Build](./Build)
 
 ## Contributing
 * Community Sprint Resources
