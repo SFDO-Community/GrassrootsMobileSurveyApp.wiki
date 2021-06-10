@@ -19,7 +19,7 @@ To use the mobile app, follow the instructions below.
 * Screens
 * Components
 * State Management
-* [Build](./Build)
+* [Publish and Build](./Publish-And-Build)
 
 ## Contributing
 * Community Sprint Resources
