@@ -23,7 +23,7 @@ yarn add global expo-cli
 
 ### 5. Clone the repository
 ```
-git clone https://github.com/SFDO-Community-Sprints/GrassRootsSurveyMobileApp.git
+git clone https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp
 ```
 
 ### 6. Install plugins
