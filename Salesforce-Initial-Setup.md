@@ -22,7 +22,9 @@ Follow the link below to install `Grassroots Survey` package either in a Develop
 On the package installation page, select [Install for All Users] and then click [Install] button. Now you can see `Grassroots Survey` application in application launcher.
 
 ## Create Mobile App User Using Contact Object
-As pre-work before installing the mobile survey app, you will need a mobile app user record in your Salesforce org who can use the mobile app. The Grassroots Survey package comes with two Contact record types -- `Survey User (GRMS_User)` and `Survey Client (GRMS_Client)`. The record type, `Survey User` identifies mobile users (your staff who collect survey data), and `Survey Client` identifies clients (a contact who engages with the mobile user). Follow the steps below to create a mobile app user:
+As pre-work before installing the mobile survey app, you will need a mobile app user record in your Salesforce org who can use the mobile app. 
+
+The Grassroots Survey package comes with two Contact record types -- `Survey User (GRMS_User)` and `Survey Client (GRMS_Client)`. The record type, `Survey User` identifies mobile users (your staff who collect survey data), and `Survey Client` identifies clients (a contact who engages with the mobile user). Follow the steps below to create a mobile app user:
 
   <img src="https://user-images.githubusercontent.com/33381679/118349775-c1cdc100-b520-11eb-8613-9a35b4e1f7ec.png" alt="Login Email" width="300"/>
 
