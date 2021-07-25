@@ -1,3 +1,6 @@
+* [Installation](#installation)
+* [Initial Setup in the Mobile App](#initial-setup-in-the-mobile-app)
+
 ## Installation
 
 ### For Android users
