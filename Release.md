@@ -1,6 +1,5 @@
 ## Checklist
-1. Update `CHANGELOG.md`
-2. Update `app.json`
-3. `git tag vX.Y.Z`
-4. Run `yarn build:android`
-5. Create the release page
+1. Update `CHANGELOG.md`.
+2. Update `app.json`.
+3. Create tag by `git tag vX.Y.Z` and push. Build action will automatically start.
+5. Create the release page.
