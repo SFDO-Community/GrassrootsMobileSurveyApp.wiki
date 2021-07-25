@@ -21,6 +21,7 @@ To use the mobile app, follow the instructions below.
 * Components
 * State Management
 * [Publish and Build](./Publish-And-Build)
+* [Release](./Release)
 
 ## Contributing
 * Community Sprint Resources
