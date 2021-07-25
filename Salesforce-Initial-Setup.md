@@ -9,13 +9,13 @@
 ## Install Grassroots Survey Salesforce Package
 `Grassroots Survey` package contains metadata like custom fields and custom objects used in the mobile app. 
 
-Follow the link below to install `Grassroots Survey` package either in a Developer org or in a Sandbox.
-* [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003zeZ8QAI)
+Follow the link below to install `Grassroots Survey` package either in a Sandbox　or Developer Edition/Production.
 * [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003zeZ8QAI)
+* [Developer Edition / Production](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003zeZ8QAI)
 
 If you want to install the package in your Trailhead Playground, use package Id `04t5G000003zeZ8QAI`. See [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) as needed.
 
-<img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/121483072-bcbd3e00-ca08-11eb-9c9f-737de4a5d258.png">
+<img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/126893342-7a10997d-ea2c-445a-972e-7a621601c90a.png">
 
 On the package installation page, select [Install for All Users] and then click [Install] button. Now you can see `Grassroots Survey` application in application launcher.
 
