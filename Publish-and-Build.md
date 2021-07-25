@@ -13,5 +13,5 @@ After start the app on your computer, choose `Publish or republish project...` o
 Run the following command in the mobile app directory.
 
 ```
-yarn build
+yarn build:android
 ```
