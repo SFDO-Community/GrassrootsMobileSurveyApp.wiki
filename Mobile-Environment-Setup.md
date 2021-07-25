@@ -1,7 +1,9 @@
 ## Installation
 
 ### For Android users
-Go to [Release page](https://github.com/SFDO-Community-Sprints/GrassRootsMobileSurveyApp/releases) with your mobile phone and download the latest `.apk` file. Then install it in your Android device. 
+Go to [Release page](https://github.com/SFDO-Community-Sprints/GrassRootsMobileSurveyApp/releases) with your mobile phone. Expand **Assets** section of the latest version and download the `.apk` file. Then install it in your Android device.
+
+![Release page](https://user-images.githubusercontent.com/1404346/126900920-2a761ddf-b8f9-4048-8835-364b7a5dddb2.png)
 
 ### For iOS users
 Currently there's some technical steps to use the mobile app in iOS devices. See [Development Environment Setup](./Development-Environment-Setup).
