@@ -26,3 +26,4 @@ To use the mobile app, follow the instructions below.
 * Community Sprint Resources
   * [2021 February Community Sprint](./2021-February-Community-Sprint)
   * [2021 June Community Sprint](./2021-June-Community-Sprint)
+  * 2021 June Community Sprint (EMEA)
