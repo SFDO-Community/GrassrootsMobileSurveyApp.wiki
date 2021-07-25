@@ -1,10 +1,7 @@
-* [Create an Integration User](#create-an-integration-user)
 * [Install Salesforce Package](#install-salesforce-package)
 * [Create Mobile App User Contact](#create-mobile-app-user-contact)
 * [Setup Survey Object](#setup-survey-object)
-
-## Create an Integration User
-[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Username, password, and security token (if needed) are used in Heroku setup later.
+* [Create an Integration User](#create-an-integration-user)
 
 ## Install Grassroots Survey Salesforce Package
 `Grassroots Survey` package contains metadata like custom fields and custom objects used in the mobile app. 
@@ -44,6 +41,9 @@ Be mindful of the following limitations:
  * `Survey Date (GRMS_SurveyDate__c)` field doesn't show too, but this field value is automatically set by the date when you create the survey locally. 
 
 For further instructions, see [Configuration](./Configuration) page.
+
+## Create an Integration User
+[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Username, password, and security token (if needed) are used in Heroku setup later.
 
 ## Next Step
 Now your Salesforce org is ready to use the mobile app! Go to [Heroku Initial Setup](./Heroku-Initial-Setup) to setup your mobile app users.
