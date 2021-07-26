@@ -48,7 +48,7 @@ Be mindful of the following limitations:
 For further instructions, see [Configuration](./Configuration) page.
 
 ## Create an Integration User
-[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user profilw has read access to Contact object and create access to GRMS objects and record types. 
+[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user profile has read access to Contact object and record types and create access to GRMS objects.
 
 Username, password, and security token (needed if the profile doesn't have Login IP restriction) are used in Heroku setup later.
 
