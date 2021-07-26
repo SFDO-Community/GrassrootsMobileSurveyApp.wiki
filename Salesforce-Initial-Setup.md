@@ -27,7 +27,7 @@ The Grassroots Survey package comes with two Contact record types.
 
 Follow the steps below to create a mobile app user:
 
-1. Assign contact record types, `Survey User (GRMS_User)` and `Survey Client (GRMS_Client)` to your profile and integration users' profile. Or you can use `Grassroots Survey` permission set. 
+1. Assign contact record types, `Survey User (GRMS_User)` and `Survey Client (GRMS_Client)` to your profile. Or you can use `Grassroots Survey` permission set. 
 2. Add `Login Email (GRMS_LoginEmail__c)` field to contact page layout. 
 
   <img src="https://user-images.githubusercontent.com/1404346/126901046-29f73afd-ce05-42d1-a522-a629ccafe9c0.png" alt="Login Email" width="300"/>
@@ -48,7 +48,9 @@ Be mindful of the following limitations:
 For further instructions, see [Configuration](./Configuration) page.
 
 ## Create an Integration User
-[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user has read access to Contact object and create access to GRMS objects. Username, password, and security token (needed if the profile doesn't have IP restriction) are used in Heroku setup later.
+[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user profilw has read access to Contact object and create access to GRMS objects and record types. 
+
+Username, password, and security token (needed if the profile doesn't have Login IP restriction) are used in Heroku setup later.
 
 ## Next Step
 Now your Salesforce org is ready to use the mobile app! Go to [Heroku Initial Setup](./Heroku-Initial-Setup) to setup your mobile app users.
