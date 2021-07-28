@@ -22,5 +22,5 @@
 
 ### Records
 * `RecordTypeId` field must not be contained in SOQL when there's no active record types. (*[See source code](https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/blob/main/src/services/salesforce/survey.ts#L59-L62)*)
-* `RecordTypeId` field must not be contained in PUT request body when there's no active record types. (*[See source code](https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/blob/main/src/services/salesforce/survey.ts#L105-L108)*)
+* `RecordTypeId` field must not be contained in POST request body when there's no active record types. (*[See source code](https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/blob/main/src/services/salesforce/survey.ts#L105-L108)*)
 * If `RecordTypeId` of the queried records is null, the mobile app should set the Master record type Id, to resolve the page layout Id and show the record detail screen. (*[See source code](https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/blob/main/src/services/salesforce/survey.ts#L80)*)
