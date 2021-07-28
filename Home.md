@@ -17,6 +17,7 @@ To use the mobile app, follow the instructions below.
 * Contribution Guideline
 * [Development Environment Setup](./Development-Environment-Setup)
 * [Data Model](./Data-Model)
+* [Survey Record Types](./Survey-Record-Types)
 * Screens
 * Components
 * State Management
