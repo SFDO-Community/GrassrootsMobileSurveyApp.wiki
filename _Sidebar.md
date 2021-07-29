@@ -10,12 +10,14 @@
 - For administrators
   - [Configuration](./Configuration)
 - For developers
-  - Contribution Guideline
+  - [Contribution Guideline](./Contribution-Guideline)
   - [Development Environment Setup](./Development-Environment-Setup)
   - [Data Model](./Data-Model)
+  - [Survey Record Types](./Survey-Record-Types)
   - Screens
   - Components
   - State Management
   - [Publish and Build](./Publish-And-Build)
+  - [Release](./Release)
 - For contributors
   - [2021 February Community Sprint](./2021-February-Community-Sprint)
