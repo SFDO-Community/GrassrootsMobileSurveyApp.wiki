@@ -14,7 +14,7 @@ To use the mobile app, follow the instructions below.
 * [Configuration](./Configuration)
 
 ## For Developers who want to contribute this project
-* Contribution Guideline
+* [Contribution Guideline](./Contribution-Guideline)
 * [Development Environment Setup](./Development-Environment-Setup)
 * [Data Model](./Data-Model)
 * [Survey Record Types](./Survey-Record-Types)
