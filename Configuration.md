@@ -17,7 +17,7 @@ Survey record types are synced to [Survey Type Picker] screen and survey page la
 <img src="https://user-images.githubusercontent.com/1404346/94515240-15bfba00-025e-11eb-8459-20b4e01ccf1e.png" width="250"/>
 
 ## Record Type
-Active record types on `Field Survey (GRMS_Survey__c)` are displayed in [Survey Type Picker] screen. Currently, the mobile app doesn't support `Master` record type. Make sure your **survey object has at least one custom record type**.
+Active record types on `Field Survey (GRMS_Survey__c)` are displayed in [Survey Type Picker] screen. If no record types (Master only) or if you create one record type, Survey Type Picker screen is skipped and the record type id is automatically set.
 
 <img src="https://user-images.githubusercontent.com/1404346/94515195-ff196300-025d-11eb-94a9-931424fd4172.png" width="80%" />
 
