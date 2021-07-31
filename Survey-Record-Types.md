@@ -1,5 +1,3 @@
-> NOTICE: This page contains developing features. 
-
 ## Prerequisite (How Salesforce Works)
 * `RecordTypeId` system field is not accessible when there's no active record types.
   * Master record type is always active.
