@@ -39,7 +39,7 @@ Follow the steps below to create a mobile app user:
 `Survey Client` record type will cover in [Configuration](./Configuration) page.
 
 ## Setup Survey Object
-The mobile app fetches survey object settings to generate survey screens dynamically. **At least one record type, custom field, and page layout section (edit view) are needed** on `Field Survey (GRMS_Survey__c)` object to create surveys on the mobile app. Go to Object Manager and create a record type on `Field Survey` object. Create your survey fields and put them on page layouts. 
+The mobile app fetches survey object settings to generate survey screens dynamically.
 
 Be mindful of the following limitations:
  * Read-only fields are not supported and invisible on the mobile app.  
