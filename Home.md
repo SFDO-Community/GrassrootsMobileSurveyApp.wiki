@@ -4,16 +4,22 @@ Welcome to the Grassroots Mobile Survey App wiki. This wiki is primarily for peo
 * [Architecture Overview](./Architecture-Overview)
 
 ## Getting Started
-To use the mobile app, follow the instructions below.
+One-time setup to start using the mobile app:
+
 * Step 1. [Salesforce Initial Setup](./Salesforce-Initial-Setup)
 * Step 2. [Heroku Initial Setup](./Heroku-Initial-Setup)
 * Step 3. [Mobile Environment Setup](./Mobile-Environment-Setup)
 
-## For Administrators
+## Getting Your Field Workers Started
+How to give each field worker access to the mobile app:
+
+* [Onboarding Field Workers](./Onbording-Field-Workers)
+
+## Further Customization
 
 * [Configuration](./Configuration)
 
-## For Developers who want to contribute this project
+## Contributing as a Developer to This Project
 * [Contribution Guideline](./Contribution-Guideline)
 * [Development Environment Setup](./Development-Environment-Setup)
 * [Data Model](./Data-Model)
