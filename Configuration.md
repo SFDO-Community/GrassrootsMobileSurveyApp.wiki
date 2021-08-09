@@ -1,15 +1,7 @@
-* [App Images](#app-images)
-* [Configuration](#configuration)
-  * [Record Type](#record-type)
-  * [Page Layout](#page-layout)
-  * [Compact Layout](#compact-layout)
-  * [Localization](#localization)
-
-## App Images
-* To change app icon, replace your own square icon with existing `assets/images/icon.png`
-* To change app loading screen, replace your splash image with existing `assets/images/splash.png`
-
-Don't rename the files or move files.
+* [Record Type](#record-type)
+* [Page Layout](#page-layout)
+* [Compact Layout](#compact-layout)
+* [Localization](#localization)
 
 ## Configuration
 Survey record types are synced to [Survey Type Picker] screen and survey page layouts are synced to [Survey Editor] screen. These metadata are refreshed after login, or by `Reload Metadata` button on [Settings] screen.
