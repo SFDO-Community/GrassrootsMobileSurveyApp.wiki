@@ -1,10 +1,10 @@
-* [Prerequisite](#prerequisite)
+* [Prerequisites](#prerequisites)
 * [Setup](#setup)
 * [Run the app](#run-the-app)
 
-## Prerequisite
+## Prerequisites
 * Complete [Salesforce Initial Setup](./Salesforce-Initial-Setup) and [Heroku Initial Setup](./Heroku-Initial-Setup).
-* Go to https://expo.io/ and sign up. Then download Expo client in your [iOS](https://apps.apple.com/jp/app/expo-client/id982107779)/[Android]( https://play.google.com/store/apps/details?id=host.exp.exponent) device.
+* Go to https://expo.io/ and sign up. Then install the Expo client on your [iOS](https://apps.apple.com/jp/app/expo-client/id982107779)/[Android]( https://play.google.com/store/apps/details?id=host.exp.exponent) device.
 
 ## Setup
 ### 1. Install git (for Windows)
@@ -33,20 +33,22 @@ On the mobile app directory, run the following command.
 yarn install
 ```
 
-### 7. Create environment variable
-Create `.env` file as follows.
+### 7. Create an environment variable file
+Create a file called `.env` in the root folder of the repository and copy and paste this line into it:
 
 ```.env
 LOGGING_LEVEL=DEBUG
 ```
 
 ## Run the app
-On the mobile app directory, run the following command.
+First make sure that your computer and mobile device are connected to the same network.
+
+In the root folder of the repository, run the following command.
 
 ```
 yarn start --clear
 ```
 
-The new browser tab will open. Scan the QR code bottom left. The app will launch on your device. Make sure that your computer and mobile device are connected to the same network.
+A new browser tab will open. Scan the QR code at the bottom left (or follow the alternative instructions there). The app will launch on your device.
 
 ![Metro bundler](https://user-images.githubusercontent.com/1404346/93891832-cdb50a80-fd26-11ea-82c6-8852d08b5fbc.png)
