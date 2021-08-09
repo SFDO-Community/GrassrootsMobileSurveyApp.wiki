@@ -1,44 +1,64 @@
-## Prerequisite
-* Go to https://www.heroku.com/home and sign up.
+* [Create a Heroku Account](#prerequisite)
+* [Deploy the Heroku App](#deploy-the-heroku-app)
+* [Store Field Worker Credentials in Auth0](#store-field-worker-credentials-in-auth0)
 
-## Deploy Login API App
-Click the below button to deploy the Login API app.
+Heroku is the app that links Saleforce to our mobile phones. Heroku is our handshake, our go-between, our connector. Heroku makes it possible to use one Salesforce license for many field workers.
+
+## Prerequisite
+* Go to https://www.heroku.com/home and sign up for a free Heroku account.
+
+## Deploy the Heroku App
+Click the [Deploy to Heroku] button below to start creating the Heroku app.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/SFDO-Community-Sprints/GrassRootsSurveyHerokuAuth0LoginApi)
 
-Enter app name (you can also leave as blank) and enter config vars, and then Click [Deploy app] button on the bottom of the page. After successfully  the app is deployed, Click [Manage App] to open the settings page.
+Give your app a name and enter it in the `App name` field (or, leave this field blank to let Heroku generate a cute name for you). Remember the name of your Heroku app because your field workers will need to use it in their first-time mobile app setup.
+
+Next enter the details of your Salesforce integration user (the one you set up [here](./Salesforce-Initial-Setup##create-an-integration-user)) in the `Config Vars` section. If needed, you can generate a new security token by logging into Salesforce as the integration user and following the instructions [here](https://help.salesforce.com/articleView?id=sf.user_security_token.htm&type=5). Then click the [Deploy app] button on the bottom of the page.
 
 ![Deploy Button](https://user-images.githubusercontent.com/1404346/105129737-0d4f0000-5b29-11eb-8ccb-184e3d253687.png)
 
-### Notice
-You may need to [verify account](https://devcenter.heroku.com/articles/account-verification) by registering your credit card. But don't worry, you'll never be charged by setting up this app.
+**Note**: You may need to [verify your Heroku account](https://devcenter.heroku.com/articles/account-verification) by registering your credit card. But don't worry, you'll never be charged anything for setting up this app.
 
 <img src="https://user-images.githubusercontent.com/1404346/118213194-6c55cd80-b4a8-11eb-8d19-e0a3323f80a4.png" width="50%">
 
-## Auth0 Setup
+## Store Field Worker Credentials in Auth0
+
+After the app is successfully deployed, click [Manage App] to open the settings page. If you don't see a [Manage App] button, go to the main Heroku page and then click on your Heroko app's name.
+
 ### Application Settings
-Open Auth0 app on Resources tab.
+
+Click on the Resources tab and then open the Auth0 app by clicking on its icon.
 
 <img width="700" alt="Heroku Resources" src="https://user-images.githubusercontent.com/1404346/104868672-67b05b00-5987-11eb-892e-b99d2897bb25.png">
 
-Select [Applications] on the left sidebar menu and then select [Default App]. 
+Select [Applications] in the Applications section in the left sidebar menu and then select [Default App]. 
 
 <img width="700" alt="Auth0 App Setting" src="https://user-images.githubusercontent.com/1404346/118213607-3e24bd80-b4a9-11eb-8118-2439e431a506.png">
 
-Expand 'Advanced Settings' section at bottom of the setting page.
+Scroll to the bottom of the page and expand the 'Advanced Settings.''
 
 <img width="700" alt="Auth0 advanced settings" src="https://user-images.githubusercontent.com/1404346/104868940-0a68d980-5988-11eb-9e89-b12f800be003.png">
 
-Check **Password** on [Grant Types] tab and click [SAVE CHANGES] button.
+Select the [Grant Types] tab, check the box for **Password**, and click the [SAVE CHANGES] button.
 
-### Add Mobile App Users
-Select [Users & Roles] > [Users] on the left sidebar menu and then click [+ CREATE USER] button.
+### Create a Mobile App Login for a Field Worker
 
-<img width="700" alt="Auth0 Users" src="https://user-images.githubusercontent.com/1404346/104869824-4ac95700-598a-11eb-934b-6e521db18c98.png">
+Now you are ready to add yourself as a "user" in Auth0 so that the mobile app can recognize you as a field worker. (You will also go through this same process every time you need to add a field worker later.)
 
-Enter the email and the password of the user. Notice that the email must be the same as `Login Email` field value on your [Survey User Contact record](./Salesforce-Initial-Setup#create-mobile-app-user-contact).
+Select [User Management] > [Users] in the left sidebar menu and then click the [+ CREATE USER] button.
+
+<img width="600" alt="auth0-user-management" src="https://user-images.githubusercontent.com/13836716/128413604-74575f4c-2527-4fa9-b809-01baaef24590.png">
+
+Enter the same email address you specified in the `Login Email` field of your field worker Contact. Create a new password, write it down somewhere secure for safekeeping, and enter it in the `Password` and `Repeat Password` fields.
+
+* Remember that the email **must** be the same as the `Login Email` field value on your [Field Worker Contact record](./Salesforce-Initial-Setup#create-a-field-worker-contact-record), because this is how the mobile app recognizes field workers who log in.
 
 <img width="400" alt="Add user" src="https://user-images.githubusercontent.com/1404346/104869948-9c71e180-598a-11eb-92ab-d6bb9f26fa74.png">
 
-### Next Step
-You can go to the final setup step to prepare and distribute the mobile app. Remember the URL of your Heroku app. It will be used in the mobile app. See [Mobile Environment Setup](./Mobile-Environment-Setup).
+Next check for an email from Auth0 with a subject like "Verify your email" asking you to verify your account. Click the [VERIFY YOUR ACCOUNT] button to do this.
+
+* Remember that your field workers will receive a similar potentially confusing email when you add them as Auth0 users too, and you will need to communicate their passwords to them.
+
+## Next Step
+You can go to the final setup step to prepare and onboard the mobile app. See [Mobile Environment Setup](./Mobile-Environment-Setup).
