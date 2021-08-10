@@ -50,9 +50,11 @@ Be mindful of the following limitations:
 For further instructions, see [Configuration](./Configuration) page.
 
 ## Create an Integration User
-[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user profile has read access to Contact object and record types and create access to GRMS objects.
+[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user profile has Read access to the Contact object and record types and Create access to GRMS objects.
 
-Username, password, and security token (needed if the profile doesn't have Login IP restriction) are used in Heroku setup later.
+* You can assign the `Grassroots Survey App Admin` Permission Set to the integration user (or any other user) to open up full permissions on the objects installed by the `Grassroots Survey` Salesforce package.
+
+Make note of the username and password of the integration user because they are needed later in Heroku setup. Its security token is also needed if the integration user's profile doesn't have Login IP restrictions.
 
 ## Next Step
 Now your Salesforce org is ready to use the mobile app! Go to [Heroku Initial Setup](./Heroku-Initial-Setup) to setup your mobile app users.
