@@ -8,6 +8,9 @@
 6. Edit the code in your fork.
 7. Send us a pull request when you are done. We'll review your code, suggest any needed changes, and merge it in.
 
+## Naming Convention
+Use camel case to Salesforce custom fields. (e.g., `SurveyDate__c`)
+
 ## Branches
 
 We use [GitHub-flow](http://scottchacon.com/2011/08/31/github-flow.html) as branch strategy.
