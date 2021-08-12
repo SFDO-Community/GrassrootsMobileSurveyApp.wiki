@@ -28,6 +28,8 @@ How to give each field worker access to the mobile app:
 * Components
 * State Management
 * [Publish and Build](./Publish-And-Build)
+
+## For Core Members
 * [Release](./Release)
 
 ## Contributing
