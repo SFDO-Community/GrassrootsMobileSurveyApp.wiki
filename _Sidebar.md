@@ -3,23 +3,13 @@
 - [Home](./)
 - [About this project](./About)
 - [Architecture Overview](./Architecture-Overview)
-- Setup
+- Getting Started
   - [Salesforce Initial Setup](./Salesforce-Initial-Setup)
   - [Heroku Initial Setup](./Heroku-Initial-Setup)
   - [Mobile Environment Setup](./Mobile-Environment-Setup)
-- For administrators
-  - [Configuration](./Configuration)
-- For developers
-  - [Contribution Guideline](./Contribution-Guideline)
-  - [Development Environment Setup](./Development-Environment-Setup)
-  - [Data Model](./Data-Model)
-  - [Survey Record Types](./Survey-Record-Types)
-  - Screens
-  - Components
-  - State Management
-  - [Publish and Build](./Publish-And-Build)
-  - [Release](./Release)
-- For contributors
-  - [2021 February Community Sprint](./2021-February-Community-Sprint)
-  - [2021 June Community Sprint](./2021-June-Community-Sprint)
-  - [2021 June Community Sprint (EMEA)](./2021-June-Community-Sprint-(EMEA))
+- Getting Your Field Worker Started
+  - [Onboarding Field Workers](./Onbording-Field-Workers)
+- Further Customization
+  - [Record Type and Layouts](./Record-Type-and-Layouts)
+  - [Language Translation (Localization)](./Localization)
+  - Setting Up Automation in Salesforce
