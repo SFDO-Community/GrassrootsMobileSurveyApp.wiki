@@ -1,7 +1,6 @@
 * [Record Type](#record-type)
 * [Page Layout](#page-layout)
 * [Compact Layout](#compact-layout)
-* [Localization](#localization)
 
 ## Configuration
 Survey record types are synced to [Survey Type Picker] screen and survey page layouts are synced to [Survey Editor] screen. These metadata are refreshed after login, or by `Reload Metadata` button on [Settings] screen.
@@ -22,10 +21,3 @@ Survey form is generated based on the page layout assigned to the record type se
 
 ## Compact Layout
 Title on survey list is based on compact layout setting. The first field, except for lookup, on the compact layout assigned to the record type is used as survey title. But if the field is read-only (like auto number, formula, and so on.), the title shows local number. You can see the read-only field just after the survey is synced.
-
-## Localization
-The mobile app access to Salesforce with single integration user so the each mobile app user cannot utilize Salesforce standard translation mechanism. `GRMS_Localization__mdt` custom metadata records are used to display localized labels for record types, section labels and field labels.
-
-<img src="https://user-images.githubusercontent.com/1404346/94517581-3a6a6080-0263-11eb-8416-a7efa9822451.png" width="80%" >
-
-For app embedded localization, see [src/config/locale/](https://github.com/SFDO-Community-Sprints/GrassRootsMobileSurveyApp/tree/master/src/config/locale) folder.
