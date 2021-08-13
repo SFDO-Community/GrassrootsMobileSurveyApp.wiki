@@ -13,3 +13,18 @@
   - [Record Type and Layouts](./Record-Type-and-Layouts)
   - [Language Translation (Localization)](./Localization)
   - Setting Up Automation in Salesforce
+- For Developers
+  - [Contribution Guideline](./Contribution-Guideline)
+  - [Development Environment Setup](./Development-Environment-Setup)
+  - [Data Model](./Data-Model)
+  - [Survey Record Types](./Survey-Record-Types)
+  - Screens
+  - Components
+  - State Management
+  - [Publish and Build](./Publish-And-Build)
+- For Core Members
+  - [Release](./Release)
+- Community Work History
+  - [2021 February Community Sprint](./2021-February-Community-Sprint)
+  - [2021 June Community Sprint](./2021-June-Community-Sprint)
+  - [2021 June Community Sprint (EMEA)](./2021-June-Community-Sprint-(EMEA))
