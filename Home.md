@@ -34,7 +34,7 @@ How to give each field worker access to the mobile app:
 ## For Core Members
 * [Release](./Release)
 
-## Contributing
+## Community Work History
 * Community Sprint Resources
   * [2021 February Community Sprint](./2021-February-Community-Sprint)
   * [2021 June Community Sprint](./2021-June-Community-Sprint)
