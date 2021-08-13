@@ -17,7 +17,7 @@ How to give each field worker access to the mobile app:
 
 ## Further Customization
 
-* [Record Type and Layouts](./Record-Types-and-Layouts)
+* [Record Type and Layouts](./Record-Type-and-Layouts)
 * [Localization](./Localization)
 * Setting Up Automation in Salesforce
 
