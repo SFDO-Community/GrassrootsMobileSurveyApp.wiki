@@ -26,6 +26,7 @@
   - [Release](./Release)
 - Community Work History
   - [2021 February Community Sprint](./2021-February-Community-Sprint)
+  - [2021 May Working Meeting](./2021-May-Working-Meeting)
   - [2021 June Community Sprint](./2021-June-Community-Sprint)
   - [2021 June Community Sprint (EMEA)](./2021-June-Community-Sprint-(EMEA))
   - [2021 August Working Meeting](./2021-August-Working-Meeting)
