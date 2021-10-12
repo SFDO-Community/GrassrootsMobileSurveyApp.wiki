@@ -32,3 +32,4 @@
   - [2021 August Working Meeting](./2021-August-Working-Meeting)
   - [2021 September Working Meeting](./2021-September-Working-Meeting)
 - Additional Working Docs
+  - [Home Care User Stories](https://docs.google.com/spreadsheets/d/1vAe-aENiSn-NEQrVfbG0CedRNMwPqvXNQlAzcD75pSY/edit#gid=864292368)
