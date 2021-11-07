@@ -8,11 +8,17 @@
 * Melissa Hill Dees
 
 **Links for GRMS:**
+
 [Survey Fields](https://docs.google.com/spreadsheets/d/1U1qbfa-fL87TVlT2ssjURv9tM53fzEMJW1MG-WWSFBY/edit#gid=0)
+
 [Home Care User Stories](https://docs.google.com/spreadsheets/d/1vAe-aENiSn-NEQrVfbG0CedRNMwPqvXNQlAzcD75pSY/edit#gid=864292368)
+
 [AppExchange Security Review - Critical Steps](https://docs.google.com/document/d/10UX0Y8zSeTTVJzwdSOzuQn0xUcvne-4d-Ms7VgqLZWE/edit?usp=sharing)
+
 [Metecho Project](https://metecho.herokuapp.com/projects/grassroots-mobile-survey-app)
+
 [GRMS Github](https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/wiki)
+
 [Cori's Sprint Artifact Doc](https://quip.com/5LEEA3KMfvbk)
 
 This is an open source and community data collection application solution originally created for a group of health workers in the Himalayan hills around Darjeeling India which is focused on providing affordable field survey capacity to nonprofits worldwide. This team is dedicated to bringing the current iteration of the app to the larger global nonprofit community and is in the process of joining our Open Source Commons program.
