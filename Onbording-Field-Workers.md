@@ -7,7 +7,7 @@ After completing the [Getting Started](#getting-started) steps you can enable a 
 
 3. Add your field worker as a "user" in Heroku/Auth0
    * Log in to the Heroku account that you created in [Heroku Initial Setup](./Heroku-Initial-Setup) and click on the app that you created.
-![Heroku Resources](https://user-images.githubusercontent.com/1404346/128602802-64bcc7ee-42b5-4d96-bdae-194fd2bbb0ad.png)
+<img width="600" alt="Heroku Resources" src="https://user-images.githubusercontent.com/13836716/128420315-58e27b6f-8f46-4d81-98d9-3a9c5771c269.png">
 
    * Follow first two steps in [Application Settings](./Heroku-Initial-Setup#application-settings) to get to the main Auth0 page for the app.
    * Follow all the steps in [Create a Mobile App Login for a Field Worker](./Heroku-Initial-Setup#create-a-mobile-app-login-for-a-field-worker) except enter your field worker's email address instead of your own.
