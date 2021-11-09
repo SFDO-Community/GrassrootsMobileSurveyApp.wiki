@@ -1,60 +1,102 @@
-* [Install Salesforce Package](#install-salesforce-package)
-* [Create Mobile App User Contact](#create-mobile-app-user-contact)
-* [Setup Survey Object](#setup-survey-object)
+* [Install the Grassroots Survey Salesforce Package](#install-the-grassroots-survey-salesforce-package)
+* [Build Your First Field Survey](#build-your-first-field-survey)
 * [Create an Integration User](#create-an-integration-user)
+* [Create a Field Worker Contact Record](#create-a-field-worker-contact-record)
 
-## Install Grassroots Survey Salesforce Package
-`Grassroots Survey` package contains metadata like custom fields and custom objects used in the mobile app. 
+## Install the Grassroots Survey Salesforce Package
+The `Grassroots Survey` package contains metadata like custom fields and custom objects that are used in the mobile app. 
 
-Follow the link below to install `Grassroots Survey` package either in a Sandbox or Developer Edition/Production.
+Follow the appropriate link below to install the `Grassroots Survey` package in a Sandbox, Developer Edition, or Trailhead Playground instance of Salesforce.
 
 * Latest version (v0.10.0)
   * [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003zeaGQAQ)
-  * [Developer Edition / Production](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003zeaGQAQ)
-
-If you want to install the package in your Trailhead Playground, use package Id `04t5G000003zeaGQAQ`. See [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) as needed.
+  * [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003zeaGQAQ)
+  * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t5G000003zeaGQAQ`.
 
 <img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/126893342-7a10997d-ea2c-445a-972e-7a621601c90a.png">
 
-On the package installation page, select [Install for All Users] and then click [Install] button. Now you can see `Grassroots Survey` application in application launcher.
+On the package installation page, select [Install for All Users] and then click the [Install] button.
 
-## Create Mobile App User Using Contact Object
-As pre-work before installing the mobile survey app, you will need a mobile app user record in your Salesforce org who can use the mobile app.  
+After the installation is complete, you can see the `Grassroots Survey` application in the Salesforce application launcher ("waffle menu" in upper left). The following table summarizes the package components that are useful to be aware of as you proceed to the next steps in the Salesforce initial setup:
 
-The Grassroots Survey package comes with two Contact record types.
-* `Survey User (GRMS_User)`: identifies mobile users (your staff who collect survey data)
-* `Survey Client (GRMS_Client)`: identifies clients (a contact who engages with the mobile user). 
+| Name | Description | API Name |
+| ---- | ----------- | -------- |
+| Field Survey | Custom Object | GRMS_Survey__c |
+| Survey User | Contact Record Type | GRMS_Client |
+| Survey Client | Contact Record Type | GRMS_User |
+| Login Email | Contact Custom Field | GRMS_LoginEmail__c |
+| Survey User Layout | Contact Page Layout | |
+| Survey Client Layout | Contact Page Layout | |
+| Field Survey Layout | Field Survey Page Layout | |
+| Grassroots Survey App Admin | Permission Set | |
 
-Follow the steps below to create a mobile app user:
+## Build Your First Field Survey
 
-1. Assign contact record types, `Survey User (GRMS_User)` and `Survey Client (GRMS_Client)` to your profile. Or assign `Grassroots Survey Admin` to the Salesforce user. 
-2. The package contains two page layouts for the contact record types. In Contact page layout setting, assign `Survey User Layout` to `Survey User` record type, and `Survey Client Layout` to `Survey Client` record type.
+The mobile app fetches survey page layouts with fields and section headings from Salesforce to generate survey screens dynamically.
 
-  ![Contact Layout Assignment](https://user-images.githubusercontent.com/1404346/127728030-8d587f20-2bb7-4cbe-a605-7b0cb056f5fe.png)
+### Work with Field Survey record types, page layouts, and fields
 
-3. Create a contact record assigned with `Survey User` record type and fill in `Login Email (GRMS_LoginEmail__c)` field with the mobile user's email address. The value of `Login Email` field will be used later in Heroku/Auth0 setting and will be a login username for the mobile app.
+1. Go to `Setup` > `Object Manger` > `Field Survey`
+2. Create a record type
+   * Most organizations need several surveys for the field, for example, New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type.
 
-  ![Login Email field](https://user-images.githubusercontent.com/1404346/127728081-20fdc583-617d-44b3-9eba-ce5c27af5fc0.png)
+<img src="https://user-images.githubusercontent.com/1404346/94515195-ff196300-025d-11eb-94a9-931424fd4172.png" width="80%" />
 
-`Survey Client` record type will cover in [Configuration](./Configuration) page.
+3. Create the fields
+   * Begin by making a list of all the fields you'll need that need to be on the survey. Some will already be on the Contact object, or the Account object, or possibly a custom object already in your system. Re-create these for the Field Survey object. 
+   * Be sure to create a `Survey Title` field, a field that you will use to distinguish among different types of surveys in the mobile app. It can be a picklist of all the possible titles. You can create a Default Title based on the Survey Record Types. 
+4. Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
+   * Only sections visible on the Edit page are displayed in the mobile app. For the example below, the [Information] section is not displayed on the mobile app because it's not visible on the Edit page.
 
-## Setup Survey Object
-The mobile app fetches survey object settings to generate survey screens dynamically.
+<img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="85%" />
 
-Be mindful of the following limitations:
- * Read-only fields are not supported and invisible on the mobile app.  
- * Lookup to non-Contact fields are not supported and invisible on the mobile app.
- * Lookup to Contact fields with Contact record type `Survey Client` fields are only supported currently.
- * `Survey Date (GRMS_SurveyDate__c)` field doesn't show too, but this field value is automatically set by the date when you create the survey locally. 
+5. Assign the relevant fields to the different Field Survey page layouts. These fields (and sections) are synced to [Survey Editor] screen in the mobile app and are refreshed after mobile app login, or by the `Reload Metadata` button on the [Settings] screen in the mobile app as shown here:
 
-For further instructions, see [Configuration](./Configuration) page.
+  <img src="https://user-images.githubusercontent.com/1404346/94515240-15bfba00-025e-11eb-8459-20b4e01ccf1e.png" width="250"/>
+
+6. Adjust the Field Survey's `Compact Layout`
+   * Find `Compact Layout` in the sidebar on the Field Survey object in Object Manager.
+   * Delete any fields showing there that you don't need (like First Gift Date, for instance).
+   * Make sure your `Survey Title` field is the first field in this layout, because the first field is the one that appears in the [Survey Type Picker] screen in the mobile app.
+
+### Limitations with respect to the mobile app
+
+Be mindful of the following limitations of the Field Survey object as it's used in the mobile app:
+ * Read-only fields are not supported and are invisible in the mobile app.
+ * Lookups to non-Contact fields are not supported and are invisible on the mobile app.
+ * The only kind of Lookup field that is currently supported is a Lookup to Contacts with record type `Survey Client`.
+ * The `Survey Date (GRMS_SurveyDate__c)` field doesn't appear in the mobile app, but the value of this field is automatically set to the date when you create the field survey locally on the mobile device.
 
 ## Create an Integration User
-[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user profile has Read access to the Contact object and record types and Create access to GRMS objects.
 
+[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user profile has Read access to the Contact object and record types and Create access to GRMS objects.
 * You can assign the `Grassroots Survey App Admin` Permission Set to the integration user (or any other user) to open up full permissions on the objects installed by the `Grassroots Survey` Salesforce package.
 
 Make note of the username and password of the integration user because they are needed later in Heroku setup. Its security token is also needed if the integration user's profile doesn't have Login IP restrictions.
 
+## Create a Field Worker Contact Record
+
+In this step you will add yourself as a field worker in Salesforce. This is a necessary step for you to be able to demo, test, and help your field workers sign in to the mobile app later. Field workers are represented in Salesforce as Contact records with the `Survey User` record type.
+
+The Grassroots Survey package comes with two Contact record types:
+* `Survey User`: identifies field workers (your staff who collect survey data)
+* `Survey Client`: identifies clients (contacts who engage with the field worker). 
+
+The package also contains two page layouts for these Contact record types, `Survey User Layout` and `Survey Client Layout`.
+
+To prepare for connecting Salesforce to the mobile app, make the appropriate record type and page layout assignments and then create your first field worker record as a Contact in Salesforce as follows:
+
+1. Assign the `Survey User` and `Survey Client` Contact Record Types to the integration user's profile. Or assign the `Grassroots Survey App Admin` Permission Set.
+
+2. In the Contact page layout settings, assign `Survey User Layout` to the `Survey User` record type and `Survey Client Layout` to the `Survey Client` record type.
+
+  ![Contact Layout Assignment](https://user-images.githubusercontent.com/1404346/127728030-8d587f20-2bb7-4cbe-a605-7b0cb056f5fe.png)
+
+3. Create a contact record that has the `Survey User` record type, with any name you like (either yours or a placeholder name like Sally Fieldworker). 
+
+4. Enter your email address in the `Login Email` field. The value of this field is used in Heroku/Auth0 as the login username for the mobile app.
+
+  ![Login Email field](https://user-images.githubusercontent.com/1404346/127728081-20fdc583-617d-44b3-9eba-ce5c27af5fc0.png)
+
 ## Next Step
-Now your Salesforce org is ready to use the mobile app! Go to [Heroku Initial Setup](./Heroku-Initial-Setup) to setup your mobile app users.
+Now your Salesforce org is configured for use with the mobile app! Go to [Heroku Initial Setup](./Heroku-Initial-Setup) to set up the handshake between Salesforce and the mobile app.
