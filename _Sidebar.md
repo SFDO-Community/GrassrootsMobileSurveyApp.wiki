@@ -7,13 +7,13 @@
   - [Salesforce Initial Setup](./Salesforce-Initial-Setup)
   - [Heroku Initial Setup](./Heroku-Initial-Setup)
   - [Mobile Environment Setup](./Mobile-Environment-Setup)
-- Getting Your Field Workers Started
-  - [Onboarding Field Workers](./Onboarding-Field-Workers)
+- Getting Your Field Worker Started
+  - [Onboarding Field Workers](./Onbording-Field-Workers)
 - Further Customization
-  - [Mobile App Customization](./Mobile-App-Customization)
+  - [Record Type and Layouts](./Record-Type-and-Layouts)
   - [Language Translation (Localization)](./Localization)
   - Setting Up Automation in Salesforce
-- Contributing as a Developer to This Project
+- For Developers
   - [Contribution Guideline](./Contribution-Guideline)
   - [Development Environment Setup](./Development-Environment-Setup)
   - [Data Model](./Data-Model)
@@ -22,6 +22,7 @@
   - Components
   - State Management
   - [Publish and Build](./Publish-And-Build)
+- For Core Members
   - [Release](./Release)
 - Community Work History
   - [2021 February Community Sprint](./2021-February-Community-Sprint)
@@ -31,6 +32,7 @@
   - [2021 August Working Meeting](./2021-August-Working-Meeting)
   - [2021 September Working Meeting](./2021-September-Working-Meeting)
   - [2021 October Working Meeting](./2021-October-Working-Meeting)
+  - [2021 October Community Sprint](./2021-October-Community-Sprint)
 - Additional Working Docs
   - [Home Care User Stories](https://docs.google.com/spreadsheets/d/1vAe-aENiSn-NEQrVfbG0CedRNMwPqvXNQlAzcD75pSY/edit#gid=864292368)
   - [Sample Survey Fields](https://docs.google.com/spreadsheets/d/1U1qbfa-fL87TVlT2ssjURv9tM53fzEMJW1MG-WWSFBY/edit?usp=sharing)
