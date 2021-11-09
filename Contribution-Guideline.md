@@ -9,7 +9,7 @@
 7. Send us a pull request when you are done. We'll review your code, suggest any needed changes, and merge it in.
 
 ## Naming Convention
-Use camel case to Salesforce custom fields. (e.g., `SurveyDate__c`)
+Use CamelCase to name Salesforce custom fields (e.g., `SurveyDate__c`).
 
 ## Branches
 
