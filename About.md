@@ -12,11 +12,11 @@ The Grassroots Mobile Survey App team believes that mobile technology is critica
 * 2017 - Salesforce developer Luis Campos-Guajardo created a proof of concept for the project.
 * 2018 - MTX, a Salesforce consulting company in India, made the Hayden Hall project its Corporate Social Responsibility project for the year and developed the first prototype.
 * 2019 - The first twelve mobile phones with the app installed were distributed to beta testers across the Himalayan region near Darjeeling
-* 2020-2021 - The team began work on the next phase of the project with the goal of making it available across the nonprofit Salesforce sector. 
+* 2020-2021 - The team began work on the next phase of the project with the goal of making it available across the nonprofit Salesforce sector.
 
 ## Join Us
 
-Join our group discussion in the [Power of Us Hub group](https://powerofus.force.com/s/group/0F91E000000LnyySAC/nonprofit-offline-mobile-app)
+Join our group discussion in the [Power of Us Hub group](https://powerofus.force.com/s/group/0F91E000000LnyySAC/nonprofit-offline-mobile-app).
 
 ## Project Team
 
