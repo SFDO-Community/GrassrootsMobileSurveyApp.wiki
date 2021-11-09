@@ -10,7 +10,6 @@
 - Getting Your Field Workers Started
   - [Onboarding Field Workers](./Onboarding-Field-Workers)
 - Further Customization
-  - [Mobile App Customization](./Mobile-App-Customization)
   - [Language Translation (Localization)](./Localization)
   - Setting Up Automation in Salesforce
 - Contributing as a Developer to This Project
