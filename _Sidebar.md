@@ -7,13 +7,13 @@
   - [Salesforce Initial Setup](./Salesforce-Initial-Setup)
   - [Heroku Initial Setup](./Heroku-Initial-Setup)
   - [Mobile Environment Setup](./Mobile-Environment-Setup)
-- Getting Your Field Worker Started
-  - [Onboarding Field Workers](./Onbording-Field-Workers)
+- Getting Your Field Workers Started
+  - [Onboarding Field Workers](./Onboarding-Field-Workers)
 - Further Customization
-  - [Record Type and Layouts](./Record-Type-and-Layouts)
+  - [Mobile App Customization](./Mobile-App-Customization)
   - [Language Translation (Localization)](./Localization)
   - Setting Up Automation in Salesforce
-- For Developers
+- Contributing as a Developer to This Project
   - [Contribution Guideline](./Contribution-Guideline)
   - [Development Environment Setup](./Development-Environment-Setup)
   - [Data Model](./Data-Model)
@@ -22,7 +22,6 @@
   - Components
   - State Management
   - [Publish and Build](./Publish-And-Build)
-- For Core Members
   - [Release](./Release)
 - Community Work History
   - [2021 February Community Sprint](./2021-February-Community-Sprint)
