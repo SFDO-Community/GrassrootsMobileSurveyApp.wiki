@@ -1,23 +1,22 @@
-Welcome to the Grassroots Mobile Survey App wiki. This wiki is primarily for people who are developing or contributing to the app but does also contain some end-user documentation and references.
+Welcome to the Grassroots Mobile Survey App wiki, a resource for nonprofit organizations interested in using the app and people interested in contributing to the project.
 
 * [About this project](./About) 
 * [Architecture Overview](./Architecture-Overview)
+* **Nonprofits:** Your Salesforce Administrator just needs to do the [Getting Started](#getting-started) one-time setup before [Getting Your Field Workers Started](#getting-your-field-workers-started) with the mobile app. Then some [Further Customization](#further-customization) can make it more effective for you.
+* **Aspiring Contributors:** You can help us just by following the instructions in this wiki and giving us feedback about the process. Join our group discussion in the [Power of Us Hub group](https://powerofus.force.com/s/group/0F91E000000LnyySAC/nonprofit-offline-mobile-app). We also need [developers](#contributing-as-a-developer-to-this-project) and help with documentation, marketing, and support.
 
 ## Getting Started
 One-time setup to start using the mobile app:
-
 * Step 1. [Salesforce Initial Setup](./Salesforce-Initial-Setup)
 * Step 2. [Heroku Initial Setup](./Heroku-Initial-Setup)
 * Step 3. [Mobile Environment Setup](./Mobile-Environment-Setup)
 
 ## Getting Your Field Workers Started
 How to give each field worker access to the mobile app:
-
-* [Onboarding Field Workers](./Onbording-Field-Workers)
+* [Onboarding Field Workers](./Onboarding-Field-Workers)
 
 ## Further Customization
-
-* [Record Type and Layouts](./Record-Type-and-Layouts)
+* [Mobile App Customization](./Mobile-App-Customization)
 * [Language Translation (Localization)](./Localization)
 * Setting Up Automation in Salesforce
 
@@ -30,12 +29,14 @@ How to give each field worker access to the mobile app:
 * Components
 * State Management
 * [Publish and Build](./Publish-And-Build)
-
-## For Core Members
 * [Release](./Release)
 
 ## Community Work History
 * Community Sprint Resources
   * [2021 February Community Sprint](./2021-February-Community-Sprint)
+  * [2021 May Working Meeting](./2021-May-Working-Meeting)
   * [2021 June Community Sprint](./2021-June-Community-Sprint)
   * [2021 June Community Sprint (EMEA)](./2021-June-Community-Sprint-(EMEA))
+  * [2021 August Working Meeting](./2021-August-Working-Meeting)
+  * [2021 September Working Meeting](./2021-September-Working-Meeting)
+  * [2021 October Working Meeting](./2021-October-Working-Meeting)
