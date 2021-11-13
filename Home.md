@@ -20,7 +20,7 @@ How to give each field worker access to the mobile app:
 * [Onboarding Field Workers](./Onboarding-Field-Workers)
 
 ## Further Customization
-* [Mobile App Customization](./Mobile-App-Customization)
+* [Mobile App Customization](./Record-Type-and-Layouts)
 * [Language Translation (Localization)](./Localization)
 * Setting Up Automation in Salesforce
 
