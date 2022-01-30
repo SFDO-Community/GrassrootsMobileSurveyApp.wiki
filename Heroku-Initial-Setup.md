@@ -6,6 +6,7 @@ Heroku is the app that links Saleforce to our mobile phones. Heroku is our hands
 
 ## Prerequisite
 * Go to https://www.heroku.com/home and sign up for a free Heroku account.
+* Once you set up the Heroku account, configure [Multi-Factor Authentication for Heroku](https://devcenter.heroku.com/articles/multi-factor-authentication) to secure your account further. `There are two way you can enable MFA: from Account Settings or by responding to the MFA enablement reminder on Dashboard. As part of the enablement process, you register at least one MFA verification method.`
 
 ## Deploy the Heroku App
 Click the [Deploy to Heroku] button below to start creating the Heroku app.
