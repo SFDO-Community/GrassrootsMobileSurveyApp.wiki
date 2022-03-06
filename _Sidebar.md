@@ -33,6 +33,7 @@
   - [2021 October Community Sprint](./2021-October-Community-Sprint)
   - [2021 November Working Meeting](./2021-November-Working-Meeting)
   - [2021 December Working Meeting](./2021-December-Working-Meeting)
+  - [2022 January Working Meeting](./2022-January-Working-Meeting)
 - Additional Working Docs
   - [Home Care User Stories](https://docs.google.com/spreadsheets/d/1vAe-aENiSn-NEQrVfbG0CedRNMwPqvXNQlAzcD75pSY/edit#gid=864292368)
   - [Sample Survey Fields](https://docs.google.com/spreadsheets/d/1U1qbfa-fL87TVlT2ssjURv9tM53fzEMJW1MG-WWSFBY/edit?usp=sharing)
