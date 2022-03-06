@@ -45,3 +45,6 @@ How to give each field worker access to the mobile app:
   * [2021 September Working Meeting](./2021-September-Working-Meeting)
   * [2021 October Working Meeting](./2021-October-Working-Meeting)
   * [2021 October Community Sprint](./2021-October-Community-Sprint)
+  * [2021 November Working Meeting](./2021-November-Working-Meeting)
+  * [2021 December Working Meeting](./2021-December-Working-Meeting)
+  * [2022 January Working Meeting](./2022-January-Working-Meeting)
