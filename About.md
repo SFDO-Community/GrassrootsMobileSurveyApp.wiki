@@ -4,15 +4,16 @@ After working with nonprofits in Nepal, India, Cambodia and Ethiopia, founder Tr
 
 ## Project Vision
 
-The Grassroots Mobile Survey App team believes that mobile technology is critically important for meeting the missions of many nonprofits worldwide. These nonprofits must have agents in the field to bring their services to those in need who are unable to come to a central office. Often, the nonprofit's constituents are better served in their home environments. The urgency created by COVID-19 requires readiness to deploy the app as soon as conditions permit return to the field. 
+The Grassroots Mobile Survey App team believes that mobile technology is critically important for meeting the missions of many nonprofits worldwide. These nonprofits must have agents in the field to bring their services to those in need who are unable to come to a central office. Often, the nonprofit's constituents are better served in their home environments. 
 
+View the [Project Intro Video](https://salesforce.vidyard.com/watch/mmiv56JVjcYw8bsndoQEAn?chapter=9) from our October 2021 Open Source Commons Sprint.
 ## Timeline
 
 * 2015 - Pilot project for social service charity Hayden Hall was begun with health workers filling out paper forms and those forms being manually entered into Salesforce.
 * 2017 - Salesforce developer Luis Campos-Guajardo created a proof of concept for the project.
 * 2018 - MTX, a Salesforce consulting company in India, made the Hayden Hall project its Corporate Social Responsibility project for the year and developed the first prototype.
 * 2019 - The first twelve mobile phones with the app installed were distributed to beta testers across the Himalayan region near Darjeeling
-* 2020-2021 - The team began work on the next phase of the project with the goal of making it available across the nonprofit Salesforce sector.
+* 2020-2022 - The team began work on the next phase of the project with the goal of making it available across the nonprofit Salesforce sector.
 
 ## Join Us
 
