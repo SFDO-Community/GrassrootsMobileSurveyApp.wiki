@@ -26,6 +26,8 @@ How to give each field worker access to the mobile app:
 
 ## Contributing as a Developer to This Project
 * [Contribution Guideline](./Contribution-Guideline)
+
+### Mobile App
 * [Development Environment Setup](./Development-Environment-Setup)
 * [Data Model](./Data-Model)
 * [Survey Record Types](./Survey-Record-Types)
@@ -34,6 +36,8 @@ How to give each field worker access to the mobile app:
 * State Management
 * [Publish and Build](./Publish-And-Build)
 * [Release](./Release)
+
+### Salesforce Package
 
 ## Community Work History
 * Community Sprint Resources
