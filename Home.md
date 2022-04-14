@@ -38,6 +38,7 @@ How to give each field worker access to the mobile app:
 * [Release](./Release)
 
 ### Salesforce Package
+* Package Directory
 
 ## Community Work History
 * Community Sprint Resources
