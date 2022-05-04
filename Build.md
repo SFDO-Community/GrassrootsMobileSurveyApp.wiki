@@ -10,7 +10,25 @@ Run the following command in the mobile app directory.
 eas build --profile development
 ```
 
-Extract the artifact `.tar.gz` file (double-click), and drag and drop the extracted app to the simulator.
+#### Android
+Open the emulator by
+
+```
+cd $ANDROID_SDK/emulators
+./emulator -list-avds
+./emulator @YOUR_INSTALLED_DEVICE
+```
+
+Drag and drop the `.apk` file into the emulator.
+
+#### iOS
+Open the simulator by
+
+```
+open -a Simulator.app
+```
+
+Extract the artifact `.tar.gz` file (double-click), and drag and drop the extracted app into the simulator.
 
 ### For Preview (Run in your device)
 
