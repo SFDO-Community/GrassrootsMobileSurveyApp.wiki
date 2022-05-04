@@ -3,14 +3,16 @@
 
 ## Build
 
-### For Development (Simulator)
+### For Development (Run in simulator)
 Run the following command in the mobile app directory.
 
 ```
 eas build --profile development
 ```
 
-### For Preview (Direct Install)
+Extract the artifact `.tar.gz` file (double-click), and drag and drop the extracted app to the simulator.
+
+### For Preview (Run in your device)
 
 ```
 eas build --profile preview
