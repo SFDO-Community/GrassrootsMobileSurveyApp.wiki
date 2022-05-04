@@ -22,8 +22,8 @@ After the installation is complete, you can see the `Grassroots Survey` applicat
 | Name | Description | API Name |
 | ---- | ----------- | -------- |
 | Field Survey | Custom Object | GRMS_Survey__c |
-| Survey User | Contact.Contact Type Field | GRMS_Client |
-| Survey Client | Contact.Contact Type Field| GRMS_User |
+| Survey User | Contact.Contact Type Field | GRMS_User |
+| Survey Client | Contact.Contact Type Field| GRMS_Client |
 | Login Email | Contact Custom Field | GRMS_LoginEmail__c |
 | Survey User and Client Layout | Contact Page Layout | |
 | Field Survey Layout | Field Survey Page Layout | |
