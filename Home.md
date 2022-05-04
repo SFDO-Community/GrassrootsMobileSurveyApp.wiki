@@ -34,7 +34,7 @@ How to give each field worker access to the mobile app:
 * Screens
 * Components
 * State Management
-* [Publish and Build](./Publish-And-Build)
+* [Publish and Build](./Build)
 * [Release](./Release)
 
 ### Salesforce Package
