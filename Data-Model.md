@@ -1,6 +1,6 @@
-## Salesforce -- This data model is out of date. We no longer user Record Types, but a field on the Contact record: Contact Types. 
+## Salesforce
 
-![Data Model in Salesforce](https://user-images.githubusercontent.com/1404346/120977076-e890b780-c7ad-11eb-89e8-bca5300bacd2.png)
+![Data Model in Salesforce](https://user-images.githubusercontent.com/1404346/166900661-cc75773d-c33e-43a9-a7f2-d3b797cbc28e.png)
 
 *[See in Google Docs](https://docs.google.com/presentation/d/1gPmaNfutuy2vVtTeKtxpJSvUiXLCjYv0SyEEcmKIC_0/edit#slide=id.g812dffaabb_1_0)*
 
