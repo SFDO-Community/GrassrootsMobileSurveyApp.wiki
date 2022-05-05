@@ -17,6 +17,6 @@ If you're a contributor in Salesforce.org Community Sprint, you can install our 
 With the app open in your mobile device,
 tap the gear icon on the top right of the login screen. Then enter the [name of your Heroku app](./Heroku-Initial-Setup#deploy-the-heroku-app).
 
-![Login Setting](https://user-images.githubusercontent.com/1404346/121470968-e7ec6100-c9f9-11eb-8694-0c69b74575f7.png)
+![Login Setting](https://user-images.githubusercontent.com/1404346/166857508-9f116442-e5f5-4f6c-b886-f1dda1760b0c.png)
 
 Click the [Save] button. Now the mobile app is ready to use!
