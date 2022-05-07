@@ -17,7 +17,7 @@
   - [Development Environment Setup](./Development-Environment-Setup)
   - [Data Model](./Data-Model)
   - [Survey Record Types](./Survey-Record-Types)
-  - Screens
+  - [Screens](./Screens)
   - Components
   - State Management
   - [Publish and Build](./Publish-And-Build)
