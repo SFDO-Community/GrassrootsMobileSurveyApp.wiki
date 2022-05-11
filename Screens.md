@@ -1,5 +1,5 @@
 ## Screen Transition
-![Screen Transition Diagram](https://user-images.githubusercontent.com/1404346/167773265-6c1c8939-46ab-4d3a-950a-6c67f4534222.png))
+![Screen Transition Diagram](https://user-images.githubusercontent.com/1404346/167773265-6c1c8939-46ab-4d3a-950a-6c67f4534222.png)
 
 *[See in Google Docs](https://docs.google.com/presentation/d/1-6g0VkgWoLvkPwh0vxFKcpbcKkOtGA9IULdIGRVJogA/edit?usp=sharing)*
 
