@@ -8,10 +8,10 @@ The `Grassroots Survey` package contains metadata like custom fields and custom 
 
 Follow the appropriate link below to install the `Grassroots Survey` package in a Sandbox, Developer Edition, or Trailhead Playground instance of Salesforce.
 
-* Latest version (v0.11.0)
-  * [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003RTLtQAO)
-  * [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003RTLtQAO)
-  * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t5G000003RTLtQAO`.
+* Latest version (v0.12.0-2)
+  * [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003RTPbQAO)
+  * [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003RTPbQAO)
+  * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t5G000003RTPbQAO`.
 
 <img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/126893342-7a10997d-ea2c-445a-972e-7a621601c90a.png">
 
@@ -22,10 +22,10 @@ After the installation is complete, you can see the `Grassroots Survey` applicat
 | Name | Description | API Name |
 | ---- | ----------- | -------- |
 | Field Survey | Custom Object | GRMS_Survey__c |
-| Survey User | Contact.Contact Type Field | GRMS_User |
-| Survey Client | Contact.Contact Type Field| GRMS_Client |
+| Field Worker | Contact.Contact Type Picklist Field | Field Worker |
+| Survey Client | Contact.Contact Type Picklist Field| Survey Client |
 | Login Email | Contact Custom Field | GRMS_LoginEmail__c |
-| Survey User and Client Layout | Contact Page Layout | |
+| Field Worker and Client Layout | Contact Page Layout | |
 | Field Survey Layout | Field Survey Page Layout | |
 | Grassroots Survey App Admin | Permission Set | |
 
@@ -75,10 +75,10 @@ Make note of the username and password of the integration user because they are 
 
 ## Create a Field Worker Contact Record
 
-In this step you will add yourself as a field worker in Salesforce. This is a necessary step for you to be able to demo, test, and help your field workers sign in to the mobile app later. Field workers are represented in Salesforce as Contact records with the `Survey User` record type.
+In this step you will add yourself as a field worker in Salesforce. This is a necessary step for you to be able to demo, test, and help your field workers sign in to the mobile app later. Field workers are represented in Salesforce as Contact records with the `Field Worker` contact type.
 
-The Grassroots Survey package comes with two Contact record types:
-* `Survey User`: identifies field workers (your staff who collect survey data)
+The Grassroots Survey package comes with two Contact types:
+* `Field Worker`: identifies field workers (your staff who collect survey data)
 * `Survey Client`: identifies clients (contacts who engage with the field worker). 
 
 The package also contains two page layouts for these Contact record types, `Survey User Layout` and `Survey Client Layout`.
