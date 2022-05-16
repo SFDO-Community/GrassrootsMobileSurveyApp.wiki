@@ -1,6 +1,6 @@
 ## Salesforce
 
-![Data Model in Salesforce](https://user-images.githubusercontent.com/1404346/166900661-cc75773d-c33e-43a9-a7f2-d3b797cbc28e.png)
+![Data Model in Salesforce](https://user-images.githubusercontent.com/1404346/168538215-c7cbf752-c3b9-416e-af13-547614dd438d.png)
 
 *[See in Google Docs](https://docs.google.com/presentation/d/1s5muLojaYK4thqSr4oMOiU9DI5CDOChZBuSzZbjQ0pc/edit?usp=sharing)*
 
