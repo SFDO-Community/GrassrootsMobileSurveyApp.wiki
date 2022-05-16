@@ -33,7 +33,7 @@ How to give each field worker access to the mobile app:
 * [Survey Record Types](./Survey-Record-Types)
 * [Screens](./Screens)
 * Components
-* State Management
+* [State Management](./State-Management)
 * [Build](./Build)
 * [Release](./Release)
 
