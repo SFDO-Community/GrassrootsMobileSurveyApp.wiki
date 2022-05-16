@@ -21,13 +21,14 @@ After the installation is complete, you can see the `Grassroots Survey` applicat
 
 | Name | Description | API Name |
 | ---- | ----------- | -------- |
-| Field Survey | Custom Object | GRMS_Survey__c |
-| Field Worker | Contact.Contact Type Picklist Field | Field Worker |
-| Survey Client | Contact.Contact Type Picklist Field| Survey Client |
-| Login Email | Contact Custom Field | GRMS_LoginEmail__c |
+| Field Survey | Custom Object | `GRMS_Survey__c` |
+| Contact Type | Contact Custom Field | `GRMS_ContactType__c` |
+| Field Worker | Contact Type Picklist Value | `Field Worker` |
+| Survey Client | Contact Type Picklist Value | `Survey Client` |
+| Login Email | Contact Custom Field | `GRMS_LoginEmail__c` |
 | Field Worker and Client Layout | Contact Page Layout | |
 | Field Survey Layout | Field Survey Page Layout | |
-| Grassroots Survey App Admin | Permission Set | |
+| Grassroots Survey App Admin | Permission Set | `GRMS_App_Admin` |
 
 ## Build Your First Field Survey
 
@@ -56,7 +57,7 @@ The mobile app fetches survey page layouts with fields and section headings from
 6. Adjust the Field Survey's `Compact Layout`
    * Find `Compact Layout` in the sidebar on the Field Survey object in Object Manager.
    * Delete any fields showing there that you don't need (like First Gift Date, for instance).
-   * Make sure your `Survey Title` field is the first field in this layout, because the first field is the one that appears in the [Survey Type Picker] screen in the mobile app.
+   * Make sure your `Survey Title` field is the first field in this layout, because the first field is the one that appears in the [Survey List] screen in the mobile app.
 
 ### Limitations with respect to the mobile app
 
