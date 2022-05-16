@@ -50,9 +50,9 @@ The mobile app fetches survey page layouts with fields and section headings from
 
 <img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="85%" />
 
-5. Assign the relevant fields to the different Field Survey page layouts. These fields (and sections) are synced to [Survey Editor] screen in the mobile app and are refreshed after mobile app login, or by the `Reload Metadata` button on the [Settings] screen in the mobile app as shown here:
+5. Assign the relevant fields to the different Field Survey page layouts. These fields (and sections) are synced to [Survey Editor] screen in the mobile app and are refreshed after mobile app login, or by the `Reload Metadata and Survey` button on the [Settings] screen in the mobile app as shown here:
 
-  <img src="https://user-images.githubusercontent.com/1404346/94515240-15bfba00-025e-11eb-8459-20b4e01ccf1e.png" width="250"/>
+  <img src="https://user-images.githubusercontent.com/1404346/168547098-a19ae7b3-9603-44d4-9213-ace55697f6e0.png" width="250"/>
 
 6. Adjust the Field Survey's `Compact Layout`
    * Find `Compact Layout` in the sidebar on the Field Survey object in Object Manager.
