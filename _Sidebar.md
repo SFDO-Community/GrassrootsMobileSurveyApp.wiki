@@ -19,7 +19,7 @@
   - [Survey Record Types](./Survey-Record-Types)
   - [Screens](./Screens)
   - Components
-  - State Management
+  - [State Management](./State-Management)
   - [Publish and Build](./Publish-And-Build)
   - [Release](./Release)
 - Community Work History
