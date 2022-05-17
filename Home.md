@@ -7,7 +7,7 @@ If you are a **nonprofit**:<br>
 Your Salesforce Administrator just needs to do the [Getting Started](#getting-started) one-time setup before [Getting Your Field Workers Started](#getting-your-field-workers-started) with the mobile app. Then some [Further Customization](#further-customization) can make it more effective for you.
 
 If you are an **aspiring contributor**:<br>
-You can help us just by following the instructions in this wiki and giving us feedback about the process. Join our group discussion in the [Power of Us Hub group](https://powerofus.force.com/s/group/0F91E000000LnyySAC/nonprofit-offline-mobile-app). We also need [developers](#contributing-as-a-developer-to-this-project) and help with documentation, marketing, and support.
+You can help us just by following the instructions in this wiki and giving us feedback about the process. Join our group discussion in the [Trailblazer Community group](https://trailhead.salesforce.com/ja/trailblazer-community/groups/0F94S000000kI60SAE). We also need [developers](#contributing-as-a-developer-to-this-project) and help with documentation, marketing, and support.
 
 ## Getting Started
 One-time setup to start using the mobile app:
