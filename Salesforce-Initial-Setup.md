@@ -78,17 +78,17 @@ Make note of the username and password of the integration user because they are 
 
 In this step you will add yourself as a field worker in Salesforce. This is a necessary step for you to be able to demo, test, and help your field workers sign in to the mobile app later. Field workers are represented in Salesforce as Contact records with the `Field Worker` contact type.
 
-The Grassroots Survey package comes with two Contact types:
+The Grassroots Survey package has Contact Type `(GRMS_ContactType__c)` picklist field with the following values:
 * `Field Worker`: identifies field workers (your staff who collect survey data)
 * `Survey Client`: identifies clients (contacts who engage with the field worker). 
 
-The package also contains two page layouts for these Contact record types, `Survey User Layout` and `Survey Client Layout`.
+The package also contains the page layout for these Contact types, `Field Worker and Survey Client Layout`.
 
-To prepare for connecting Salesforce to the mobile app, make the appropriate record type and page layout assignments and then create your first field worker record as a Contact in Salesforce as follows:
+To prepare for connecting Salesforce to the mobile app, assign page layout to your profile and then create your first field worker record as a Contact in Salesforce as follows:
 
-1. Assign the `Survey User` and `Survey Client` Contact Record Types to the integration user's profile. Or assign the `Grassroots Survey App Admin` Permission Set.
+1. Assign the `Grassroots Survey App Admin` Permission Set to the integration user's profile.
 
-2. In the Contact page layout settings, assign `Survey User Layout` to the `Survey User` record type and `Survey Client Layout` to the `Survey Client` record type.
+2. In the Contact page layout settings, assign `Field Worker and Survey Client Layout` to your profile such as System Administrator. Or you can manually add `Contact Type` field and `Login Email` field to your existing page layout.
 
   ![Contact Layout Assignment](https://user-images.githubusercontent.com/1404346/127728030-8d587f20-2bb7-4cbe-a605-7b0cb056f5fe.png)
 
