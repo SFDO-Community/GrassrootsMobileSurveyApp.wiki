@@ -90,13 +90,11 @@ To prepare for connecting Salesforce to the mobile app, assign page layout to yo
 
 2. In the Contact page layout settings, assign `Field Worker and Survey Client Layout` to your profile such as System Administrator. Or you can manually add `Contact Type` field and `Login Email` field to your existing page layout.
 
-  ![Contact Layout Assignment](https://user-images.githubusercontent.com/1404346/127728030-8d587f20-2bb7-4cbe-a605-7b0cb056f5fe.png)
+  ![Contact Layout Assignment](https://user-images.githubusercontent.com/1404346/168723241-4cbd04ab-ca52-4b5a-b2a8-0eb1c4b149ff.png)
 
-3. Create a contact record that has the `Survey User` record type, with any name you like (either yours or a placeholder name like Sally Fieldworker). 
+3. Create a contact record that has the `Field Worker` contact type, with any name you like (either yours or a placeholder name like Sally Fieldworker). And enter your email address in the `Login Email` field. The value of this field is used in Heroku/Auth0 as the login username for the mobile app.
 
-4. Enter your email address in the `Login Email` field. The value of this field is used in Heroku/Auth0 as the login username for the mobile app.
-
-  ![Login Email field](https://user-images.githubusercontent.com/1404346/127728081-20fdc583-617d-44b3-9eba-ce5c27af5fc0.png)
+  ![Login Email field](https://user-images.githubusercontent.com/1404346/168723233-d26431c6-d3ff-4c1b-ba81-2201bd16cb30.png)
 
 ## Next Step
 Now your Salesforce org is configured for use with the mobile app! Go to [Heroku Initial Setup](./Heroku-Initial-Setup) to set up the handshake between Salesforce and the mobile app.
