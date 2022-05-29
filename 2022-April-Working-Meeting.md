@@ -1,7 +1,7 @@
-**Attendees: **
+**Attendees:**
 Dar, Cori, Trish, Shun, Andy
 
-## **Agenda:**
+## **Agenda**
 ### **GRMS Package - Review MVP/MLP Roadmap:**
    * Fix the record types to contact picklist issue w/Heroku - DONE
      * Beta Package Testing Results -[ check here for links](https://docs.google.com/document/d/19_ejtYOm2mNtc3VmAPdXhL6yw0fE-sF1b2-un0ylirs/edit)
