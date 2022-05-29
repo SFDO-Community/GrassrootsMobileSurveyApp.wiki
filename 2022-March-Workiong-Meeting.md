@@ -1,7 +1,8 @@
 **March 8th, 2022**
 
 **Agenda:**
-** GRMS Package**
+
+**GRMS Package**
    * Beta Package Testing Results -[ check here for links](https://docs.google.com/document/d/19_ejtYOm2mNtc3VmAPdXhL6yw0fE-sF1b2-un0ylirs/edit)
      * Heroku app needs updating to query the picklist rather than search for the contact record type
      * To Do: Make a recording of the install w/Heroku & update the instructions for this piece
