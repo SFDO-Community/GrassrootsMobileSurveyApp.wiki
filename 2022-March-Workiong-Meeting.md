@@ -14,6 +14,7 @@
        * Will review the field names for the next version of this package.
    * Review & Finalize field names - has been lingering without an owner for a while - [#62](https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/issues/62)
      * 1. Discussed and it seems like John & Trish will pick this up
+
 **Documentation Needing Updates**
    * Base Package Documentation - Changes for new version w/out record types - [#73](https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/issues/73)
    * Reconcile/Update documentation for User and Client Relationships Object - [#69](https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/issues/69)
