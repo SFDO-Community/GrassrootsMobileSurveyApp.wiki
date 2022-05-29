@@ -1,6 +1,4 @@
-**March 8th, 2022**
-
-**Agenda:**
+# **Agenda:**
 
 **GRMS Package**
    * Beta Package Testing Results -[ check here for links](https://docs.google.com/document/d/19_ejtYOm2mNtc3VmAPdXhL6yw0fE-sF1b2-un0ylirs/edit)
