@@ -1,7 +1,7 @@
 **March 8th, 2022**
 
 **Agenda:**
-* GRMS Package
+** GRMS Package**
    * Beta Package Testing Results -[ check here for links](https://docs.google.com/document/d/19_ejtYOm2mNtc3VmAPdXhL6yw0fE-sF1b2-un0ylirs/edit)
      * Heroku app needs updating to query the picklist rather than search for the contact record type
      * To Do: Make a recording of the install w/Heroku & update the instructions for this piece
@@ -21,16 +21,16 @@
    * Older documentation tasks - board review, confirm or shift assignments
    * Update Heroku how to steps
    * Gap - What do folks do once they have this all set up? No documentation for this
-Next Steps
-Get new package posted & to Cori for scan.
-Is this our final for submission?
-Next Meeting  - Same time slot for April?
-What’s next/roadmap 
-MVP Needs
-Fix the record types to contact picklist issue w/Heroku
-Get the client download list working
-Any app changes
-Automations that help with this
-Get documentation for:
-Using the User-Client relationship object
-What do you do once you have everything loaded and logins for your field workers - how do you USE this app.
+**Next Steps**
+   * Get new package posted & to Cori for scan.
+     * Is this our final for submission?
+   * Next Meeting  - Same time slot for April?
+   * What’s next/roadmap 
+     * MVP Needs
+       * Fix the record types to contact picklist issue w/Heroku
+       * Get the client download list working
+         * Any app changes
+         * Automations that help with this
+       * Get documentation for:
+         * Using the User-Client relationship object
+         * What do you do once you have everything loaded and logins for your field workers - how do you USE this app.
