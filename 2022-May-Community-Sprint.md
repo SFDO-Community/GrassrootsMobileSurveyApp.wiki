@@ -174,7 +174,7 @@ For Salesforce packages, Replace [MyDomainName] with your SF dev org’s domain 
 ## **Changes to the Sample Survey Package**
    * None
 
-## **Items for Troubleshooting Documentation **
+## **Items for Troubleshooting Documentation**
    * Trish’s Heroku Troubleshooting
    * No + in emails for field workers
    * No % sign in password for Auth0
@@ -199,36 +199,37 @@ For Salesforce packages, Replace [MyDomainName] with your SF dev org’s domain 
      * [sketched out copy rearranged for clarity:] 
 
      * > The integration user is not actually a "real person" but a handshake with the technology outside of Salesforce, including the mobile app. You may already have an "Integration User" but we need our own, so let's create a new one called GSIntegration User.
-* NOTE: I made the prepend “GS” to match the app name, as opposed to “My” which is too general. But: is “GS” clear enough?
-* [The language “ Your system admin can specify which of these restrictions should apply to your organization.“ is confusing to me. Won’t the person taking these steps be the admin? I’m not sure there is someone to escalate this too - therefore maybe the language needs to be either cleaned up to more specificity or… hmmm]
-* Next subsection: “Get the Security Token…”
-* Replace “Integration User” with the label used above (in my example it would be “GSIntegration User”)
 
-* [The phrase “POST-INSTALL” is confusing… Maybe “INSTALL THE SAMPLE SURVEY” IS ITS OWN SECTION?]
+       * NOTE: I made the prepend “GS” to match the app name, as opposed to “My” which is too general. But: is “GS” clear enough?
+     * [The language “ Your system admin can specify which of these restrictions should apply to your organization.“ is confusing to me. Won’t the person taking these steps be the admin? I’m not sure there is someone to escalate this too - therefore maybe the language needs to be either cleaned up to more specificity or… hmmm]
+       * Next subsection: “Get the Security Token…”
+         * Replace “Integration User” with the label used above (in my example it would be “GSIntegration User”)
 
-* HEROKU:
-* Heroku App Setup [remove “Initial” - unless there is more Heroku setup later]
-* General comment: it feels like this section can get pretty confusing through the eyes of a new admin… 
-* In the initial paragraph:
-* [Start with] 
-* We have built an app in Heroku that helps your Salesforce instance connect with all your users’ mobile phones but only use one Salesforce license (which is the “GSIntegration User” we created in the last step.) 
-* [then keep the rest except use the label “Grassroots Survey App” to keep things consistent]
-* [note: this concept of “one license” feels like should be some pre-information before starting the installation - meaning we tell users that they will need a license to use this app.]
-* “Manage Verification Methods” - this language was a little confusing to me through the lens of a new admin. No suggestions yet! Just calling it out…
-* [end Rich feedback - note that it’s not fully comprehensive!!]
+   * [The phrase “POST-INSTALL” is confusing… Maybe “INSTALL THE SAMPLE SURVEY” IS ITS OWN SECTION?]
+   * HEROKU:
+   * Heroku App Setup [remove “Initial” - unless there is more Heroku setup later]
+     * General comment: it feels like this section can get pretty confusing through the eyes of a new admin… 
+     * In the initial paragraph:
+       * [Start with] 
+       * We have built an app in Heroku that helps your Salesforce instance connect with all your users’ mobile phones but only use one Salesforce license (which is the “GSIntegration User” we created in the last step.) 
+         * [then keep the rest except use the label “Grassroots Survey App” to keep things consistent]
+         * [note: this concept of “one license” feels like should be some pre-information before starting the installation - meaning we tell users that they will need a license to use this app.]
+     * “Manage Verification Methods” - this language was a little confusing to me through the lens of a new admin. No suggestions yet! Just calling it out…
+   * [end Rich feedback - note that it’s not fully comprehensive!!]
 
 —--------
-Report Back Day 2 - [Richardson]
-What project are you working on?
-Grassroots Mobile Survey
-What have you accomplished today?
-Tested a new release on the iOS client.
-Discussed steps for security review by Salesforce.
-Reviewed documentation for Heroku & Mobile App installs.
-Addressed questions from the testing team.
-What are your next steps?
-Identify items to include in the base package instead of telling admins to create them after installing.
-Create a troubleshooting guide for common error messages.
-Clean up usage of certain terminologies to improve clarity for beginner users.
-Any other details to share?(optional)
-Need to have continuing conversation about impact of Flows on security review and what information to put on the AppExchange page.
+
+## Report Back Day 2 - [Richardson]
+* What project are you working on?
+   * Grassroots Mobile Survey
+* What have you accomplished today?
+   * Tested a new release on the iOS client.
+   * Discussed steps for security review by Salesforce.
+   * Reviewed documentation for Heroku & Mobile App installs.
+   * Addressed questions from the testing team.
+* What are your next steps?
+   * Identify items to include in the base package instead of telling admins to create them after installing.
+   * Create a troubleshooting guide for common error messages.
+   * Clean up usage of certain terminologies to improve clarity for beginner users.
+* Any other details to share?(optional)
+* Need to have continuing conversation about impact of Flows on security review and what information to put on the AppExchange page.
