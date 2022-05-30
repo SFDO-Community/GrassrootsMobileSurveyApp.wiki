@@ -12,7 +12,7 @@
 * Rich Nevin
 * Badr Laabad 
 
-## ** Informational Links:**
+## **Informational Links:**
 * [Metecho Project](https://metecho.herokuapp.com/projects/grassroots-mobile-survey-app)
 * [GRMS Github](https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp/wiki)
 * [Cori’s May Sprint Artifact Doc](https://quip.com/j7aZA3caverK)
