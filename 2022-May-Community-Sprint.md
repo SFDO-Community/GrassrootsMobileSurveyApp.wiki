@@ -206,7 +206,7 @@ For Salesforce packages, Replace [MyDomainName] with your SF dev org’s domain 
          * Replace “Integration User” with the label used above (in my example it would be “GSIntegration User”)
 
    * [The phrase “POST-INSTALL” is confusing… Maybe “INSTALL THE SAMPLE SURVEY” IS ITS OWN SECTION?]
-   * HEROKU:
+### **HEROKU:**
    * Heroku App Setup [remove “Initial” - unless there is more Heroku setup later]
      * General comment: it feels like this section can get pretty confusing through the eyes of a new admin… 
      * In the initial paragraph:
