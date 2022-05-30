@@ -200,7 +200,7 @@ For Salesforce packages, Replace [MyDomainName] with your SF dev org’s domain 
 
    * > The integration user is not actually a "real person" but a handshake with the technology outside of Salesforce, including the mobile app. You may already have an "Integration User" but we need our own, so let's create a new one called GSIntegration User.
 
-         * NOTE: I made the prepend “GS” to match the app name, as opposed to “My” which is too general. But: is “GS” clear enough?
+   * NOTE: I made the prepend “GS” to match the app name, as opposed to “My” which is too general. But: is “GS” clear enough?
        * [The language “ Your system admin can specify which of these restrictions should apply to your organization.“ is confusing to me. Won’t the person taking these steps be the admin? I’m not sure there is someone to escalate this too - therefore maybe the language needs to be either cleaned up to more specificity or… hmmm]
        * Next subsection: “Get the Security Token…”
          * Replace “Integration User” with the label used above (in my example it would be “GSIntegration User”)
