@@ -65,7 +65,6 @@ The mobile app fetches survey page layouts with fields and section headings from
 Be mindful of the following limitations of the Field Survey object as it's used in the mobile app:
  * Read-only fields are not supported and are invisible in the mobile app.
  * Lookups to non-Contact fields are not supported and are invisible on the mobile app.
- * The only kind of Lookup field that is currently supported is a Lookup to Contacts with record type `Survey Client`.
  * The `Survey Date (GRMS_SurveyDate__c)` field doesn't appear in the mobile app, but the value of this field is automatically set to the date when you create the field survey locally on the mobile device.
 
 ## Create an Integration User
