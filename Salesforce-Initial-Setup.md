@@ -22,6 +22,7 @@ After the installation is complete, you can see the `Grassroots Survey` applicat
 | Name | Description | API Name |
 | ---- | ----------- | -------- |
 | Field Survey | Custom Object | `GRMS_Survey__c` |
+| Field Worker and Client Relationship | Custom Object| 'GRMS_FieldWorkerClientRelation__c'|
 | Contact Type | Contact Custom Field | `GRMS_ContactType__c` |
 | Field Worker | Contact Type Picklist Value | `Field Worker` |
 | Survey Client | Contact Type Picklist Value | `Survey Client` |
