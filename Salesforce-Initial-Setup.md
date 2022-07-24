@@ -1,8 +1,3 @@
-* [Install the Grassroots Survey Salesforce Package](#install-the-grassroots-survey-salesforce-package)
-* [Build Your First Field Survey](#build-your-first-field-survey)
-* [Create an Integration User](#create-an-integration-user)
-* [Create a Field Worker Contact Record](#create-a-field-worker-contact-record)
-
 ## Install the Grassroots Survey Salesforce Package
 The `Grassroots Survey` package contains metadata like custom fields and custom objects that are used in the mobile app. 
 
