@@ -179,27 +179,24 @@ Be mindful of the following limitations of the Field Survey object as it's used 
  * The `Survey Date (GRMS_SurveyDate__c)` field doesn't appear in the mobile app, but the value of this field is automatically set to the date when you create the field survey locally on the mobile device.
 
 
-## Create a Field Worker Contact Record
+## **Create a Field Worker Contact Records**
 
-In this step you will add yourself as a field worker in Salesforce. This is a necessary step for you to be able to demo, test, and help your field workers sign in to the mobile app later. Field workers are represented in Salesforce as Contact records with the `Field Worker` contact type.
-
-The Grassroots Survey package has Contact Type `(GRMS_ContactType__c)` picklist field with the following values:
+The Grassroots Survey package has the Contact Type `(GRMS_ContactType__c)` picklist field with the following values:
 * `Field Worker`: identifies field workers (your staff who collect survey data)
 * `Survey Client`: identifies clients (contacts who engage with the field worker). 
 
-The package also contains the page layout for these Contact types, `Field Worker and Survey Client Layout`.
+In this step you will add yourself as a field worker in Salesforce. This is a necessary step for you to be able to demo, test, and help your field workers sign in to the mobile app later. Field workers are represented in Salesforce as Contact records with the `Field Worker` picklist value for the Contact Type field.
 
-To prepare for connecting Salesforce to the mobile app, assign page layout to your profile and then create your first field worker record as a Contact in Salesforce as follows:
+1. Create a contact record that has the `Field Worker` Contact Type, with any name you like (either yours or a placeholder name like Sally Fieldworker). 
 
-1. Assign the `Grassroots Survey App Admin` Permission Set to the integration user's profile.
+2. Enter your email address in the `Login Email` field. The value of this field is used in Heroku/Auth0 as the login username for the mobile app.
 
-2. In the Contact page layout settings, assign `Field Worker and Survey Client Layout` to your profile such as System Administrator. Or you can manually add `Contact Type` field and `Login Email` field to your existing page layout.
+3. Create additional Contact records with a Contact Type of 'Field Worker' for other staff who will use the mobile app. The Field Workers, whether they are disaster relief workers, teachers in classrooms, or health professionals making house calls, are the people assessing the situation on the ground, using our mobile app that works even without the internet.
 
-  ![Contact Layout Assignment](https://user-images.githubusercontent.com/1404346/168723241-4cbd04ab-ca52-4b5a-b2a8-0eb1c4b149ff.png)
+![Contact Record](https://user-images.githubusercontent.com/44512446/180665863-a9e72121-c776-4fe2-81f0-bd79949d8d76.png)
 
-3. Create a contact record that has the `Field Worker` contact type, with any name you like (either yours or a placeholder name like Sally Fieldworker). And enter your email address in the `Login Email` field. The value of this field is used in Heroku/Auth0 as the login username for the mobile app.
+### **Create Survey Clients**
+If you already have a list of clients, you can create Contact records for them in advance. Follow the instructions above for creating Field Worker Contact records, making sure to give them the Contact Type picklist value of 'Survey Client'.
 
-  ![Login Email field](https://user-images.githubusercontent.com/1404346/168723233-d26431c6-d3ff-4c1b-ba81-2201bd16cb30.png)
-
-## Next Step
+## **Next Step**
 Now your Salesforce org is configured for use with the mobile app! Go to [Heroku Initial Setup](./Heroku-Initial-Setup) to set up the handshake between Salesforce and the mobile app.
