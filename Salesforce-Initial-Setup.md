@@ -45,6 +45,17 @@ https://[MyDomainName].lightning.force.com/packaging/installPackage.apexp?p0=04t
 
 ![Install Sample Surveys](https://user-images.githubusercontent.com/44512446/180663505-9155a01d-2fe5-4e44-8342-4341b49fc3c3.png)
 
+## **Assign Permission Set to Integration User and System Admin**
+
+In Setup, type Permission Sets into the QuickFind box. Click on Permission Sets. Choose Grassroots Survey App Admin.
+
+![Permission Set](https://user-images.githubusercontent.com/44512446/180663570-47f4917a-ecbf-4971-b0f7-e2349131ad07.png)
+
+Assign this Permission Set to the Integration User (the User you created as part of the GRMS installation). Assign it also to anyone on the staff that will be working with the Field Surveys, including the organization's System Administrator.
+
+Click Manage Assignments. Here you can add or remove assignments for this permission set.
+
+![Admin Perms Set](https://user-images.githubusercontent.com/44512446/180663581-18fd591a-c3f7-497d-bf4c-92bc1f6d7ad9.png)
 
 ### Work with Field Survey record types, page layouts, and fields
 
