@@ -52,7 +52,7 @@ https://[MyDomainName].lightning.force.com/packaging/installPackage.apexp?p0=04t
 
 Make note of the username and password of the integration user because they are needed later in Heroku setup. Its security token is also needed if the integration user's profile doesn't have Login IP restrictions.
 
-## **Assign Permission Set to Integration User and System Admin**
+## **Assign Permission Set to the Integration User and System Admin**
 
 In Setup, type Permission Sets into the QuickFind box. Click on Permission Sets. Choose Grassroots Survey App Admin.
 
@@ -80,6 +80,12 @@ Click Manage Assignments. Here you can add or remove assignments for this permis
 Here's what the completed field looks like:
 
 ![Survey Client Lookup](https://user-images.githubusercontent.com/44512446/180664224-d51f5b61-f9c7-423f-b4af-e78f6052237a.png)
+
+#### **Enable Optional Features**
+These will insure that you have the reporting functionality and the activity and history tracking capability.
+In "Details," click Edit. Add the boxes ticked below in the screenshot.
+
+![Optional Features](https://user-images.githubusercontent.com/44512446/180665078-2d857c0f-b878-4a0e-9efe-60c3de01a0e7.png)
 
 #### **Add Record Types and Page Layouts to the Field Survey Object**
 
