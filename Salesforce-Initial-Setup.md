@@ -57,11 +57,11 @@ Click Manage Assignments. Here you can add or remove assignments for this permis
 
 ![Admin Perms Set](https://user-images.githubusercontent.com/44512446/180663581-18fd591a-c3f7-497d-bf4c-92bc1f6d7ad9.png)
 
-### Work with Field Survey record types, page layouts, and fields
+## **Configure Custom Objects, Record Types, Layouts and Custom Fields**
 
 1. Go to `Setup` > `Object Manger` > `Field Survey`
 2. Create a record type
-   * Most organizations need several surveys for the field, for example, New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type.
+   * Most organizations need several surveys for the field, for example, New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type. If you are using the Sample Survey pack, it comes with two record types - Disaster Relief and Homecare.
 
 <img src="https://user-images.githubusercontent.com/1404346/94515195-ff196300-025d-11eb-94a9-931424fd4172.png" width="80%" />
 
