@@ -31,9 +31,19 @@ After the installation is complete, you can see the `Grassroots Survey` applicat
 | Field Survey Layout | Field Survey Page Layout | |
 | Grassroots Survey App Admin | Permission Set | `GRMS_App_Admin` |
 
-## Build Your First Field Survey
+## **Install the Sample Survey Unmanaged Package**
 
-The mobile app fetches survey page layouts with fields and section headings from Salesforce to generate survey screens dynamically.
+The Sample Surveys package is intended to provide some of the fields a new Mobile App administrator may want to include.
+
+Keep in mind that the Grassroots Mobile Survey App was designed to be customizable and flexible to meet the needs of nonprofits that differ widely in how they gather information and how they want to organize and report on it.
+
+The Sample Survey Unmanaged Package is an optional install, but we highly recommend installing it. We have prepared two types of surveys, Home Care and Disaster Relief, with fields and page layouts that you can use as is, or pick and choose which fields are relevant for your organization. Or, maybe you'll install, see how the pages work, and then proceed to create totally different surveys for your organization.
+
+To install, copy the following link into your browser and replace [MyDomainName] with your org’s domain name. Do not include the brackets.
+
+https://[MyDomainName].lightning.force.com/packaging/installPackage.apexp?p0=04t5G000003RTU2QAO
+
+For example, if your Salesforce org’s URL is https://nonprofit.lightning.force.com/ then your domain name is nonprofit and your install link would be https://nonprofit.lightning.force.com/packaging/installPackage.apexp?p0=04t5G000003RTU2QAO
 
 ### Work with Field Survey record types, page layouts, and fields
 
