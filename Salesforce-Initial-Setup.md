@@ -65,7 +65,7 @@ Click Manage Assignments. Here you can add or remove assignments for this permis
 ![Admin Perms Set](https://user-images.githubusercontent.com/44512446/180663581-18fd591a-c3f7-497d-bf4c-92bc1f6d7ad9.png)
 
 ## **Configure Custom Objects, Record Types, Layouts and Custom Fields**
-### **Field Survey Object:**
+### **Field Survey Object Changes**
 
 #### **Add a Survey Client Lookup to the Field Survey Object**
 
@@ -95,8 +95,7 @@ If you are not using the Sample Survey Package, create record types that corresp
 
 ![FS record types](https://user-images.githubusercontent.com/44512446/180664332-f68443e7-2d59-43b1-8804-0ec93c191b0f.png)
 
-
-#### **Create a record type**
+#### **Create a Record Type**
    * Most organizations need several surveys for the field, for example, New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type. If you are using the Sample Survey pack, it comes with two record types - Disaster Relief and Homecare. _(Pro Tip: Keep Homecare and Disaster Relief Survey record types to modify to meet your needs, if they will be useful for you.)_
 
 <img src="https://user-images.githubusercontent.com/1404346/94515195-ff196300-025d-11eb-94a9-931424fd4172.png" width="80%" />
@@ -138,7 +137,41 @@ Assign GRMS Record Types to Sys Admin and your Integration User.
 3. Click on `Object Settings` > `Field Surveys`
 4. Assign the Record Types for the surveys that you are going to use. 
 
-### Limitations with respect to the mobile app
+## **Contact Object Changes**
+
+### **Verify that the Login Email field and Contact Type field are on the Contact Page Layouts**
+
+If either one of these is not on the page layout, add the Login Email field and the Contact Type field to the Contact Page Layout. The field is already created. You just need to put it on the page.
+
+1. In Setup, Click Object Manager
+2. Find the Contact object
+3. Click Page Layouts
+4. Click and Drag the Login Email and Contact Type to the Page Layouts.
+5. These two fields may already be on the Field Worker and Client Page Layout, but would still need to be added to the regular Contact Layout, if you are using that page layout.
+6. Save
+
+![Login Email on Layout](https://user-images.githubusercontent.com/44512446/180665339-602d8cbf-a3de-40a2-bec4-7a76b1e2779b.png)
+
+### **Adjust the Related Lists**
+Include Field Surveys and Client Relationships in the Contact Related List. This way, we can see who is conducting surveys, and who is being surveyed. Be sure to Click Save.
+
+![Contact Related Lists](https://user-images.githubusercontent.com/44512446/180665393-06b5f67a-1089-4d2a-9183-6b3272e73ec4.png)
+
+To change the visible fields, you can click on the wrench and add the fields that you want to see on Related Lists when you go to the Contact object.
+
+![Adjust Related Lists](https://user-images.githubusercontent.com/44512446/180665426-3bd0c0a6-a798-4354-966a-7f0579bc873a.png)
+
+## **Set up Field Worker and Client Relationships Object**
+
+This is the object where we associate your survey field workers with their "caseload." The mobile phone will be able to populate each field worker's "clients" so that the field workers don't have to scroll too far to find the people they are responsible for.
+
+### **Update the Type Field Picklist Values**
+1. Go to `Setup` > `Object Manager` > `Field Worker & Client Relationships` > `Type` Custom Field
+2. Scroll down to the Values section and click on New. 
+3. Add values that will suit your organization's use for Survey Client relationships such as Mother, Child, Regular Client, Drop In, etc.
+4. Deactivate the placeholder Relation 1, Relation 2, etc values.
+
+## **Limitations with respect to the mobile app**
 
 Be mindful of the following limitations of the Field Survey object as it's used in the mobile app:
  * Read-only fields are not supported and are invisible in the mobile app.
