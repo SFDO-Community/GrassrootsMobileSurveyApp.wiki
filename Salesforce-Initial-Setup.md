@@ -67,7 +67,6 @@ Click Manage Assignments. Here you can add or remove assignments for this permis
 
 3. Create the fields
    * Begin by making a list of all the fields you'll need that need to be on the survey. Some will already be on the Contact object, or the Account object, or possibly a custom object already in your system. Re-create these for the Field Survey object. 
-   * Be sure to create a `Survey Title` field, a field that you will use to distinguish among different types of surveys in the mobile app. It can be a picklist of all the possible titles. You can create a Default Title based on the Survey Record Types. 
 4. Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
    * Only sections visible on the Edit page are displayed in the mobile app. For the example below, the [Information] section is not displayed on the mobile app because it's not visible on the Edit page.
 
