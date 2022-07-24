@@ -75,7 +75,7 @@ Click Manage Assignments. Here you can add or remove assignments for this permis
 4.  Create a Lookup Filter where the Contact Type = Survey Client like the screenshot below.
 ![Survey Client Lookup Filter](https://user-images.githubusercontent.com/44512446/180664084-c217dc20-6ed2-4193-9b65-3bee39e328a8.png)
 
-5. Move the field to a place on the page that is appropriate for your use case. On the next page, specify the related list that will use the Field Worker and Client Layout AND the Contact Layout (for contacts that are neither Field Workers nor Survey Clients.) Click on Save.
+5. Move the field to a place on the page layout that is appropriate for your use case. On the next page, specify the related list that will use the Field Worker and Client Layout AND the Contact Layout (for contacts that are neither Field Workers nor Survey Clients.) Click on Save.
 
 Here's what the completed field looks like:
 
@@ -91,12 +91,13 @@ If you are not using the Sample Survey Package, create record types that corresp
 
 
 #### **Create a record type**
-   * Most organizations need several surveys for the field, for example, New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type. If you are using the Sample Survey pack, it comes with two record types - Disaster Relief and Homecare.
+   * Most organizations need several surveys for the field, for example, New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type. If you are using the Sample Survey pack, it comes with two record types - Disaster Relief and Homecare. _(Pro Tip: Keep Homecare and Disaster Relief Survey record types to modify to meet your needs, if they will be useful for you.)_
 
 <img src="https://user-images.githubusercontent.com/1404346/94515195-ff196300-025d-11eb-94a9-931424fd4172.png" width="80%" />
 
 1. Create the fields
    * Begin by making a list of all the fields you'll need that need to be on the survey. Some will already be on the Contact object, or the Account object, or possibly a custom object already in your system. Re-create these for the Field Survey object. 
+
 2. Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
    * Only sections visible on the Edit page are displayed in the mobile app. For the example below, the [Information] section is not displayed on the mobile app because it's not visible on the Edit page.
 
@@ -109,7 +110,27 @@ If you are not using the Sample Survey Package, create record types that corresp
 4. Adjust the Field Survey's `Compact Layout`
    * Find `Compact Layout` in the sidebar on the Field Survey object in Object Manager.
    * Delete any fields showing there that you don't need (like First Gift Date, for instance).
-   * Make sure your `Survey Title` field is the first field in this layout, because the first field is the one that appears in the [Survey List] screen in the mobile app.
+
+5. Assign the Layouts associated with each record type. Or create your own Record type and Page Layout.
+![FS Page Layout Assign](https://user-images.githubusercontent.com/44512446/180664630-f5a08e28-4bff-492d-a5d1-13f0381bfa73.png)
+
+The Homecare page layout from the Sample Survey pack looks like this:
+
+![Home Care Layout](https://user-images.githubusercontent.com/44512446/180664690-636d1741-4262-43d5-8be9-69f2785d7c3c.png)
+
+And the Disaster Relief page layout from the Sample Pack looks like this:
+
+![DR Page Layout](https://user-images.githubusercontent.com/44512446/180664709-c4907e91-e66b-4c83-844e-44219799d402.png)
+
+#### **Assign Field Survey Record Types to Profiles**
+
+Assign GRMS Record Types to Sys Admin and your Integration User.
+![Assign Record Types](https://user-images.githubusercontent.com/44512446/180664780-ca8cf9a5-a091-49f4-8ffc-386af4d26bcd.png)
+
+1. Go to `Setup` > `Users` > `Profiles`
+2. Choose either the System Administrator or you Integration User's profile
+3. Click on `Object Settings` > `Field Surveys`
+4. Assign the Record Types for the surveys that you are going to use. 
 
 ### Limitations with respect to the mobile app
 
