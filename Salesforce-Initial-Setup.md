@@ -43,7 +43,8 @@ To install, copy the following link into your browser and replace [MyDomainName]
 
 https://[MyDomainName].lightning.force.com/packaging/installPackage.apexp?p0=04t5G000003RTU2QAO
 
-For example, if your Salesforce org’s URL is https://nonprofit.lightning.force.com/ then your domain name is nonprofit and your install link would be https://nonprofit.lightning.force.com/packaging/installPackage.apexp?p0=04t5G000003RTU2QAO
+![Install Sample Surveys](https://user-images.githubusercontent.com/44512446/180663505-9155a01d-2fe5-4e44-8342-4341b49fc3c3.png)
+
 
 ### Work with Field Survey record types, page layouts, and fields
 
