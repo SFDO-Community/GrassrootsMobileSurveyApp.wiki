@@ -45,6 +45,13 @@ https://[MyDomainName].lightning.force.com/packaging/installPackage.apexp?p0=04t
 
 ![Install Sample Surveys](https://user-images.githubusercontent.com/44512446/180663505-9155a01d-2fe5-4e44-8342-4341b49fc3c3.png)
 
+## **Create an Integration User**
+
+[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user profile has Read access to the Contact object and record types and Create access to GRMS objects.
+* You can assign the `Grassroots Survey App Admin` Permission Set to the integration user (or any other user) to open up full permissions on the objects installed by the `Grassroots Survey` Salesforce package.
+
+Make note of the username and password of the integration user because they are needed later in Heroku setup. Its security token is also needed if the integration user's profile doesn't have Login IP restrictions.
+
 ## **Assign Permission Set to Integration User and System Admin**
 
 In Setup, type Permission Sets into the QuickFind box. Click on Permission Sets. Choose Grassroots Survey App Admin.
@@ -58,25 +65,48 @@ Click Manage Assignments. Here you can add or remove assignments for this permis
 ![Admin Perms Set](https://user-images.githubusercontent.com/44512446/180663581-18fd591a-c3f7-497d-bf4c-92bc1f6d7ad9.png)
 
 ## **Configure Custom Objects, Record Types, Layouts and Custom Fields**
+### **Field Survey Object:**
 
-1. Go to `Setup` > `Object Manger` > `Field Survey`
-2. Create a record type
+#### **Add a Survey Client Lookup to the Field Survey Object**
+
+1.  Go to `Setup` > `Object Manger` > `Field Survey` > `Fields & Relationships`
+2.  Click on New, then Lookup Relationship and choose Contact for Related to. 
+3.  Fill in Survey Client for the field label.
+4.  Create a Lookup Filter where the Contact Type = Survey Client like the screenshot below.
+![Survey Client Lookup Filter](https://user-images.githubusercontent.com/44512446/180664084-c217dc20-6ed2-4193-9b65-3bee39e328a8.png)
+
+5. Move the field to a place on the page that is appropriate for your use case. On the next page, specify the related list that will use the Field Worker and Client Layout AND the Contact Layout (for contacts that are neither Field Workers nor Survey Clients.) Click on Save.
+
+Here's what the completed field looks like:
+
+![Survey Client Lookup](https://user-images.githubusercontent.com/44512446/180664224-d51f5b61-f9c7-423f-b4af-e78f6052237a.png)
+
+#### **Add Record Types and Page Layouts to the Field Survey Object**
+
+These come out of the Sample Package, and serve as an EXAMPLE and an IDEA of what your org may want to do with the Grassroots Mobile Survey App.
+
+If you are not using the Sample Survey Package, create record types that correspond to surveys you will be using. Each record type is a different type of survey, with different page layouts. The different questions for each survey are fields on the page layout.
+
+![FS record types](https://user-images.githubusercontent.com/44512446/180664332-f68443e7-2d59-43b1-8804-0ec93c191b0f.png)
+
+
+#### **Create a record type**
    * Most organizations need several surveys for the field, for example, New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type. If you are using the Sample Survey pack, it comes with two record types - Disaster Relief and Homecare.
 
 <img src="https://user-images.githubusercontent.com/1404346/94515195-ff196300-025d-11eb-94a9-931424fd4172.png" width="80%" />
 
-3. Create the fields
+1. Create the fields
    * Begin by making a list of all the fields you'll need that need to be on the survey. Some will already be on the Contact object, or the Account object, or possibly a custom object already in your system. Re-create these for the Field Survey object. 
-4. Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
+2. Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
    * Only sections visible on the Edit page are displayed in the mobile app. For the example below, the [Information] section is not displayed on the mobile app because it's not visible on the Edit page.
 
 <img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="85%" />
 
-5. Assign the relevant fields to the different Field Survey page layouts. These fields (and sections) are synced to [Survey Editor] screen in the mobile app and are refreshed after mobile app login, or by the `Reload Metadata and Survey` button on the [Settings] screen in the mobile app as shown here:
+3. Assign the relevant fields to the different Field Survey page layouts. These fields (and sections) are synced to [Survey Editor] screen in the mobile app and are refreshed after mobile app login, or by the `Reload Metadata and Survey` button on the [Settings] screen in the mobile app as shown here:
 
   <img src="https://user-images.githubusercontent.com/1404346/168547098-a19ae7b3-9603-44d4-9213-ace55697f6e0.png" width="250"/>
 
-6. Adjust the Field Survey's `Compact Layout`
+4. Adjust the Field Survey's `Compact Layout`
    * Find `Compact Layout` in the sidebar on the Field Survey object in Object Manager.
    * Delete any fields showing there that you don't need (like First Gift Date, for instance).
    * Make sure your `Survey Title` field is the first field in this layout, because the first field is the one that appears in the [Survey List] screen in the mobile app.
@@ -88,12 +118,6 @@ Be mindful of the following limitations of the Field Survey object as it's used 
  * Lookups to non-Contact fields are not supported and are invisible on the mobile app.
  * The `Survey Date (GRMS_SurveyDate__c)` field doesn't appear in the mobile app, but the value of this field is automatically set to the date when you create the field survey locally on the mobile device.
 
-## Create an Integration User
-
-[Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user profile has Read access to the Contact object and record types and Create access to GRMS objects.
-* You can assign the `Grassroots Survey App Admin` Permission Set to the integration user (or any other user) to open up full permissions on the objects installed by the `Grassroots Survey` Salesforce package.
-
-Make note of the username and password of the integration user because they are needed later in Heroku setup. Its security token is also needed if the integration user's profile doesn't have Login IP restrictions.
 
 ## Create a Field Worker Contact Record
 
