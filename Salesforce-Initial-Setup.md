@@ -174,7 +174,7 @@ Be mindful of the following limitations of the Field Survey object as it's used 
  * The `Survey Date (GRMS_SurveyDate__c)` field doesn't appear in the mobile app, but the value of this field is automatically set to the date when you create the field survey locally on the mobile device.
 
 
-## **Create a Field Worker Contact Records**
+## **Create Field Worker Contact Records**
 
 The Grassroots Survey package has the Contact Type `(GRMS_ContactType__c)` picklist field with the following values:
 * `Field Worker`: identifies field workers (your staff who collect survey data)
@@ -190,7 +190,7 @@ In this step you will add yourself as a field worker in Salesforce. This is a ne
 
 ![Contact Record](https://user-images.githubusercontent.com/44512446/180665863-a9e72121-c776-4fe2-81f0-bd79949d8d76.png)
 
-### **Create Survey Clients**
+### **Create Client Contact Records**
 If you already have a list of clients, you can create Contact records for them in advance. Follow the instructions above for creating Field Worker Contact records, making sure to give them the Contact Type picklist value of 'Survey Client'.
 
 ## **Next Step**
