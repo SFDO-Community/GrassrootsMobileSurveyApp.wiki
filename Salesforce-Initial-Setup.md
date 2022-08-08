@@ -144,7 +144,7 @@ Include Field Surveys and Client Relationships in the Contact Related List. This
 
 To change the visible fields, you can click on the wrench and add the fields that you want to see on Related Lists when you go to the Contact object.
 
-![Adjust Related Lists](https://user-images.githubusercontent.com/44512446/180665426-3bd0c0a6-a798-4354-966a-7f0579bc873a.png)
+![Adjust Related Lists](https://user-images.githubusercontent.com/44512446/183319492-34571056-f1f3-4bf0-9481-fc5ae7e19fa4.png)
 
 ## **Set up Field Worker and Client Relationships Object**
 
