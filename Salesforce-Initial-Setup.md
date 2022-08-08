@@ -45,7 +45,7 @@ https://[MyDomainName].lightning.force.com/packaging/installPackage.apexp?p0=04t
 [Create an integration user](https://help.salesforce.com/articleView?siteLang=en_us&id=000331470&type=1&mode=1) in your org. Make sure the integration user profile has Read access to the Contact object and record types and Create access to GRMS objects.
 * You can assign the `Grassroots Survey App Admin` Permission Set to the integration user (or any other user) to open up full permissions on the objects installed by the `Grassroots Survey` Salesforce package.
 
-Make note of the username and password of the integration user because they are needed later in Heroku setup. Its security token is also needed if the integration user's profile doesn't have Login IP restrictions.
+Make sure you record the username and password of the integration user because they are needed later in Heroku setup. Its security token is also needed if the integration user's profile doesn't have Login IP restrictions.
 
 ## **Assign Permission Set to the Integration User and System Admin**
 
@@ -67,7 +67,7 @@ Click Manage Assignments. Here you can add or remove assignments for this permis
 1.  Go to `Setup` > `Object Manger` > `Field Survey` > `Fields & Relationships`
 2.  Click on New, then Lookup Relationship and choose Contact for Related to. 
 3.  Fill in Survey Client for the field label.
-4.  Create a Lookup Filter where the Contact Type = Survey Client like the screenshot below.
+4.  Create a Lookup Filter where the Contact Type = Survey Client like the screenshot below. This will limit the lookups for this field to just Survey Clients.
 ![Survey Client Lookup Filter](https://user-images.githubusercontent.com/44512446/180664084-c217dc20-6ed2-4193-9b65-3bee39e328a8.png)
 
 5. Move the field to a place on the page layout that is appropriate for your use case. On the next page, specify the related list that will use the Field Worker and Client Layout AND the Contact Layout (for contacts that are neither Field Workers nor Survey Clients.) Click on Save.
@@ -86,20 +86,18 @@ In "Details," click Edit. Add the boxes ticked below in the screenshot.
 
 These come out of the Sample Package, and serve as an EXAMPLE and an IDEA of what your org may want to do with the Grassroots Mobile Survey App.
 
-If you are not using the Sample Survey Package, create record types that correspond to surveys you will be using. Each record type is a different type of survey, with different page layouts. The different questions for each survey are fields on the page layout.
-
 ![FS record types](https://user-images.githubusercontent.com/44512446/180664332-f68443e7-2d59-43b1-8804-0ec93c191b0f.png)
 
 #### **Create a Record Type**
    * Most organizations need several surveys for the field, for example, New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type. If you are using the Sample Survey pack, it comes with two record types - Disaster Relief and Homecare. _(Pro Tip: Keep Homecare and Disaster Relief Survey record types to modify to meet your needs, if they will be useful for you.)_
-
+  
 <img src="https://user-images.githubusercontent.com/1404346/94515195-ff196300-025d-11eb-94a9-931424fd4172.png" width="80%" />
 
 1. Create the fields
    * Begin by making a list of all the fields you'll need that need to be on the survey. Some will already be on the Contact object, or the Account object, or possibly a custom object already in your system. Re-create these for the Field Survey object. 
 
 2. Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
-   * Only sections visible on the Edit page are displayed in the mobile app. For the example below, the [Information] section is not displayed on the mobile app because it's not visible on the Edit page.
+   * Only sections visible on the Edit page are displayed in the mobile app. For the example below, the [Information] section is not displayed on the mobile app because it's not visible on the Edit page. You need to add at least one editable field as well.
 
 <img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="85%" />
 
