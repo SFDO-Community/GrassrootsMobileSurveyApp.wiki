@@ -112,14 +112,6 @@ These come out of the Sample Package, and serve as an EXAMPLE and an IDEA of wha
 5. Assign the Layouts associated with each record type. Or create your own Record type and Page Layout.
 ![FS Page Layout Assign](https://user-images.githubusercontent.com/44512446/180664630-f5a08e28-4bff-492d-a5d1-13f0381bfa73.png)
 
-The Homecare page layout from the Sample Survey pack looks like this:
-
-![Home Care Layout](https://user-images.githubusercontent.com/44512446/180664690-636d1741-4262-43d5-8be9-69f2785d7c3c.png)
-
-And the Disaster Relief page layout from the Sample Pack looks like this:
-
-![DR Page Layout](https://user-images.githubusercontent.com/44512446/180664709-c4907e91-e66b-4c83-844e-44219799d402.png)
-
 #### **Assign Field Survey Record Types to Profiles**
 
 Assign GRMS Record Types to Sys Admin and your Integration User.
