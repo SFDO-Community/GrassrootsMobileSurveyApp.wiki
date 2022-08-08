@@ -166,7 +166,7 @@ This is the object where we associate your survey field workers with their "case
 3. Add values that will suit your organization's use for Survey Client relationships such as Mother, Child, Regular Client, Drop In, etc.
 4. Deactivate the placeholder Relation 1, Relation 2, etc values.
 
-## **Create Field Worker Contact Records**
+### **Create Field Worker Contact Records**
 
 The Grassroots Survey package has the Contact Type `(GRMS_ContactType__c)` picklist field with the following values:
 * `Field Worker`: identifies field workers (your staff who collect survey data)
@@ -184,6 +184,13 @@ In this step you will add yourself as a field worker in Salesforce. This is a ne
 
 ### **Create Client Contact Records**
 If you already have a list of clients, you can create Contact records for them in advance. Follow the instructions above for creating Field Worker Contact records, making sure to give them the Contact Type picklist value of 'Survey Client'.
+
+### **Enter pairs of Survey Clients and Survey Users into the User and Client Relationships object**
+
+* Relationship Number is automatically generated. As is the record owner.
+* Field Worker will be the Field Worker
+* Client will be the Survey Client
+* Type picklist field can be customized to meet your organization's needs. For example, you can use this to show the Survey type. The Field Worker chooses the type of survey (a Record Type set up by Sys Admin) on the mobile phone, but this shows at a glance that the Field Worker and the Survey Client have records with this Record Type in the system.
 
 ## **Limitations with respect to the mobile app**
 
