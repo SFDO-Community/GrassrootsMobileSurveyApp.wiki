@@ -166,14 +166,6 @@ This is the object where we associate your survey field workers with their "case
 3. Add values that will suit your organization's use for Survey Client relationships such as Mother, Child, Regular Client, Drop In, etc.
 4. Deactivate the placeholder Relation 1, Relation 2, etc values.
 
-## **Limitations with respect to the mobile app**
-
-Be mindful of the following limitations of the Field Survey object as it's used in the mobile app:
- * Read-only fields are not supported and are invisible in the mobile app.
- * Lookups to non-Contact fields are not supported and are invisible on the mobile app.
- * The `Survey Date (GRMS_SurveyDate__c)` field doesn't appear in the mobile app, but the value of this field is automatically set to the date when you create the field survey locally on the mobile device.
-
-
 ## **Create Field Worker Contact Records**
 
 The Grassroots Survey package has the Contact Type `(GRMS_ContactType__c)` picklist field with the following values:
@@ -192,6 +184,13 @@ In this step you will add yourself as a field worker in Salesforce. This is a ne
 
 ### **Create Client Contact Records**
 If you already have a list of clients, you can create Contact records for them in advance. Follow the instructions above for creating Field Worker Contact records, making sure to give them the Contact Type picklist value of 'Survey Client'.
+
+## **Limitations with respect to the mobile app**
+
+Be mindful of the following limitations of the Field Survey object as it's used in the mobile app:
+ * Read-only fields are not supported and are invisible in the mobile app.
+ * Lookups to non-Contact fields are not supported and are invisible on the mobile app.
+ * The `Survey Date (GRMS_SurveyDate__c)` field doesn't appear in the mobile app, but the value of this field is automatically set to the date when you create the field survey locally on the mobile device.
 
 ## **Next Step**
 Now your Salesforce org is configured for use with the mobile app! Go to [Heroku Initial Setup](./Heroku-Initial-Setup) to set up the handshake between Salesforce and the mobile app.
