@@ -15,7 +15,7 @@ Click the [Deploy to Heroku] button below to start creating the Heroku app.
 
 Give your app a name and enter it in the `App name` field (or, leave this field blank to let Heroku generate a cute name for you). Remember the name of your Heroku app because your field workers will need to use it in their first-time mobile app setup.
 
-Next enter the details of your Salesforce integration user (the one you set up [here](./Salesforce-Initial-Setup##create-an-integration-user)) in the `Config Vars` section. If needed, you can generate a new security token by logging into Salesforce as the integration user and following the instructions [here](https://help.salesforce.com/articleView?id=sf.user_security_token.htm&type=5). Then click the [Deploy app] button on the bottom of the page.
+Next enter the details of your Salesforce integration user (the one you set up [here](./Salesforce-Initial-Setup#create-an-integration-user)) in the `Config Vars` section. If needed, you can generate a new security token by logging into Salesforce as the integration user and following the instructions [here](https://help.salesforce.com/articleView?id=sf.user_security_token.htm&type=5). Then click the [Deploy app] button on the bottom of the page.
 
 ![Deploy Button](https://user-images.githubusercontent.com/1404346/105129737-0d4f0000-5b29-11eb-8ccb-184e3d253687.png)
 
