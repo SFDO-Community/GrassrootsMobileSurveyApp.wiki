@@ -9,8 +9,6 @@ Go to the [Release page](https://github.com/SFDO-Community-Sprints/GrassRootsMob
 ![Release page](https://user-images.githubusercontent.com/1404346/126900920-2a761ddf-b8f9-4048-8835-364b7a5dddb2.png)
 
 ### For iOS users
-Currently, in order to install the app on an iOS device, you must go through the steps in the [Development Environment Setup](./Development-Environment-Setup) process.
-
 If you're a contributor in Salesforce.org Community Sprint, you can install our app via TestFlight. Contact the sprint leaders.
 
 ## Register the Heroku App in the Mobile App
