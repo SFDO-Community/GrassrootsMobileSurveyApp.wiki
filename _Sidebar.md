@@ -39,6 +39,8 @@
   - [2022 April Working Meeting](./2022-April-Working-Meeting)
   - [2022 May Community Sprint](./2022-May-Community-Sprint)
   - [2022 June Working Meeting](./2022-June-Community-Sprint)
+  - [2022 July Working Meeting](./2022-July-Working-Meeting)
+  - [2022 August Working Meeting](./2022-August-Working-Meeting)
 - Additional Working Docs
   - [Home Care User Stories](https://docs.google.com/spreadsheets/d/1vAe-aENiSn-NEQrVfbG0CedRNMwPqvXNQlAzcD75pSY/edit#gid=864292368)
   - [Sample Survey Fields](https://docs.google.com/spreadsheets/d/1U1qbfa-fL87TVlT2ssjURv9tM53fzEMJW1MG-WWSFBY/edit?usp=sharing)
