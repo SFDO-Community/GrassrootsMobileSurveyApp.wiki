@@ -53,7 +53,7 @@ Select [User Management] > [Users] in the left sidebar menu and then click the [
 
 Enter the same email address you specified in the `Login Email` field of your field worker Contact. Create a new password, write it down somewhere secure for safekeeping, and enter it in the `Password` and `Repeat Password` fields.
 
-* Remember that the email **must** be the same as the `Login Email` field value on your [Field Worker Contact record](./Salesforce-Initial-Setup#create-a-field-worker-contact-record), because this is how the mobile app recognizes field workers who log in.
+* Remember that the email **must** be the same as the `Login Email` field value on your [Field Worker Contact record](./Salesforce-Initial-Setup#create-field-worker-contact-records), because this is how the mobile app recognizes field workers who log in.
 
 <img width="400" alt="Add user" src="https://user-images.githubusercontent.com/1404346/104869948-9c71e180-598a-11eb-92ab-d6bb9f26fa74.png">
 
