@@ -1,3 +1,5 @@
+### **NOTE: The GRMS Package has replaced record types with a picklist on the Contact object to avoid clashing with existing record types that may be in an organization. This page has been retired.**
+
 ## Prerequisite (How Salesforce Works)
 * `RecordTypeId` system field is not accessible when there's no active record types.
   * Master record type is always active.
