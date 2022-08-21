@@ -16,7 +16,7 @@
   - [Contribution Guideline](./Contribution-Guideline)
   - [Development Environment Setup](./Development-Environment-Setup)
   - [Data Model](./Data-Model)
-  - [Survey Record Types](./Survey-Record-Types)
+  - DEPRECATED[Survey Record Types](./Survey-Record-Types)
   - [Screens](./Screens)
   - Components
   - [State Management](./State-Management)
