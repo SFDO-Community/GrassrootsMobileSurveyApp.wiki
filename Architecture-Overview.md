@@ -16,3 +16,23 @@ This mobile app utilizes a Heroku app with Auth0 as a login API endpoint to sync
 - [@SFDO-Community-Sprints/GrassRootsSurveySalesforcePackage](https://github.com/SFDO-Community-Sprints/GrassRootsSurveySalesforcePackage)
 - Provides object settings needed in the mobile app.
 - Survey types and fields, layouts, and localization settings are customizable.
+
+## 4. Data Model
+The following table summarizes the package components. Additional Information is on our [Data Model page](https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/wiki/Data-Model).
+
+| Name | Description | API Name |
+| ---- | ----------- | -------- |
+| Field Survey | Custom Object | `GRMS_Survey__c` |
+| Field Worker and Client Relationship | Custom Object| `GRMS_FieldWorkerClientRelation__c` |
+| Contact Type | Contact Custom Field | `GRMS_ContactType__c` |
+| Field Worker | Contact Type Picklist Value | `Field Worker` |
+| Survey Client | Contact Type Picklist Value | `Survey Client` |
+| Login Email | Contact Custom Field | `GRMS_LoginEmail__c` |
+| Field Worker and Client Layout | Contact Page Layout | |
+| Field Survey Layout | Field Survey Page Layout | |
+| Grassroots Survey App Admin | Permission Set | `GRMS_App_Admin` |
+
+## 5. Additional Architecture Information
+* [State Management](https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/wiki/State-Management)
+* Mobie Application [Screens](https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/wiki/Screens)
+* [Localization](https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/wiki/Localization)
