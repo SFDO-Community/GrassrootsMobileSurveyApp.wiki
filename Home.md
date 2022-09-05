@@ -38,21 +38,3 @@ How to give each field worker access to the mobile app:
 
 ### Salesforce Package
 * Package Directory
-
-## Community Work History
-* Community Sprint Resources
-  * [2021 February Community Sprint](./2021-February-Community-Sprint)
-  * [2021 May Working Meeting](./2021-May-Working-Meeting)
-  * [2021 June Community Sprint](./2021-June-Community-Sprint)
-  * [2021 June Community Sprint (EMEA)](./2021-June-Community-Sprint-(EMEA))
-  * [2021 August Working Meeting](./2021-August-Working-Meeting)
-  * [2021 September Working Meeting](./2021-September-Working-Meeting)
-  * [2021 October Working Meeting](./2021-October-Working-Meeting)
-  * [2021 October Community Sprint](./2021-October-Community-Sprint)
-  * [2021 November Working Meeting](./2021-November-Working-Meeting)
-  * [2021 December Working Meeting](./2021-December-Working-Meeting)
-  * [2022 January Working Meeting](./2022-January-Working-Meeting)
-  * [2022 February Working Meeting](./2022-February-Working-Meeting)
-  * [2022 March Working Meeting](./2022-March-Workiong-Meeting)
-  * [2022 April Working Meeting](./2022-April-Working-Meeting)
-  * [2022 May Community Sprint](./2022-May-Community-Sprint)
