@@ -85,5 +85,27 @@ At this point this is all going down from the No Match outcome so you can connec
 
 ![Branch 1 Built](https://user-images.githubusercontent.com/44512446/188520199-378d3069-dcea-49f1-b055-5ad37eae57f3.png)
 
+### Building the Second Branch
+Now we are building out the Yes, a contact was found route. We will be using a Get Records element first to see if there is an existing relationship between the user and client so the object for this element should be User and Client Relationship. We want to filter to having the GRMS User matching the User Contact on the Field Survey and having the GRMS Client matching the contact we found in the Matching Contact get records element. Set up your Condition Requirements on the element for those matches:
+
+![Get Records 2](https://user-images.githubusercontent.com/44512446/188520475-ddb7d42d-daa0-4a2e-ba3d-d63706a881f3.png)
+
+For the rmaining field choices on the the Get Records element, we are again only storing the first record and automatically storing fields.
+
+Next we are creating a new decision to check if there is an existing user/client relationship record. For the resource, use the User and Client Relationship variable from the Get Record element. The operator is Is Null and the value is False. Rename the Default Outcome to "No Existing Record".
+
+![Decision 2](https://user-images.githubusercontent.com/44512446/188520646-60bc4a4e-c6e2-4659-9dd4-d80d560ac882.png)
+
+Now we are connecting the Yes match decision down to the Find Client/User Relationship Record Get Records element. That will then go down to the new decision. Connect the No Existing Record outcome to the Create Record element you created in your first branch - the one that creates a User Client Relationship record. We can use this element in both branches. Then connect the Yes, existing record was found outcome to the final update surveys element. Here is what your connected elements should look like: 
+
+![Branches 1](https://user-images.githubusercontent.com/44512446/188520770-5d3c49a8-9217-4afd-a550-11d06102bbd5.png)
+
+You are all set! When you are ready for it go live click Save and then Activate in the upper right hand corner. This is what your final Flow looks like:
+
+![Flow 1](https://user-images.githubusercontent.com/44512446/188520868-d9e3dd2a-4941-423b-b4a0-744bf6bc3594.png)
+
+
+
+
 
 
