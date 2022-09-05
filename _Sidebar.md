@@ -11,7 +11,7 @@
   - [Onboarding Field Workers](./Onboarding-Field-Workers)
 - Further Customization
   - [Language Translation (Localization)](./Localization)
-  - Setting Up Automation in Salesforce
+  - [Setting Up Automations for GRMS in Salesforce](./Automations-for-Grassroots-Mobile-Survey-App)
 - Contributing as a Developer to This Project
   - [Contribution Guideline](./Contribution-Guideline)
   - [Development Environment Setup](./Development-Environment-Setup)
