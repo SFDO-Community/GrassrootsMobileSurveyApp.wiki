@@ -33,7 +33,10 @@ Join our group discussion in the [Trailblazer Community](https://trailhead.sales
 * John Castelloe
 * Rich Nevin
 * Melissa Hill Dees
+* Richardson Handjaja
 * Deanne Walters
+* Jeremiah Olafisoye
+* Badr Laabad
 * TJ Warfield
 * Hima Bindu Moka
 * Lena Elsea
@@ -43,7 +46,6 @@ Join our group discussion in the [Trailblazer Community](https://trailhead.sales
 * Nicholas Rustigan
 * James Daniel
 * Gail McCall
-
 
 ### Esteemed Retired Members:
 * Luis Campos-Guajardo
