@@ -1,3 +1,7 @@
+
+![GRMS Logo](https://user-images.githubusercontent.com/44512446/188517236-76eac8a2-bdc0-49fa-bd83-de7f4219fabe.png)
+
+
 ## Brief History
 
 After working with nonprofits in Nepal, India, Cambodia and Ethiopia, founder Trish Perkins recognized a need for mobile field surveys that sync with Salesforce. After perusing the market, she realized that none of the paid solutions were affordable for her clients. She set out to assemble a team of developers and others interested in making this service available not only to her clients, but to others in the nonprofit community. 
@@ -52,3 +56,6 @@ Join our group discussion in the [Trailblazer Community](https://trailhead.sales
 * Gaurav Kheterpal
 * Umangshu Chouhan
 * Anmol Mathur
+
+![GRMS - Hayden Hall](https://user-images.githubusercontent.com/44512446/188517264-4927e566-ec4a-4061-872a-f09bde6d7510.png)
+_GRMS Field Team at Hayden Hall, Darjeeling, India_
