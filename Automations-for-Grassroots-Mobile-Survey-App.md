@@ -62,3 +62,28 @@ Next we are populating the GRMS Contact Type picklist. Here rather than filling 
 You can add as many fields are you would like. Try adding fields like Birthdate, Email, Home Phone, and Mobile Phone so they will be added on your new Contact. Next, we need to connect the decision outcome “No Match” to the Create Client Contact element - if no contact was found we will create one.
 
 ![Branch1](https://user-images.githubusercontent.com/44512446/188519743-d7a429bc-5dcf-4bce-ae26-58c5f979438f.png)
+
+Now we are going to do something different. On the left side select Manager. Then click on New Resource and from there select the Formula option. You should then see a New Resource like the one above. Name it ContactIdFormula and change the Data Type to Text. Within the formula box, type the following formula: 
+
+IF(ISBLANK({!Get_Matching_Contact.Id}), {!Create_Client_Contact}, {!Get_Matching_Contact.Id})
+
+What this is allowing us to do is have one create client/user relationship element rather than two. The system will dynamically know which Contact Id to fill in. It is looking at the Id of the Get Matching Contact variable and if that is not filled out then it will fill in the Id of the Create Client Contact element. If it is filled in then it will use that Id. You can use the “Insert a resource” box to easily get the relevant field for your Flow. If you named your named elements something different to what we did then the variable names will also be different:
+
+IF(ISBLANK( [Enter variable for Get Matching Contact Id here] ), [Enter variable for Create New Client/Contact here] , [Enter variable for Get Matching Contact Id here again])
+
+![Formula 1](https://user-images.githubusercontent.com/44512446/188519983-9f81afa4-533e-4458-934b-60a8abb43206.png)
+
+Now we are going to use another New Create Records element. This time we are Creating a User Client Relationship Record. We only need to set two fields on this record. The GRMS Client will be the Contact Id formula we just created. Then the GRMS User will be the User Contact on the Field Survey record.
+
+![Create Record 2](https://user-images.githubusercontent.com/44512446/188520087-5f9af396-42f0-4e8a-87da-e4decea8048d.png)
+
+Now we will be using an Update Records to update the Field Survey record with the Client Contact ID. Since we are using a Record Triggered Flow we can use the first “Use the field survey that triggered the flow” option. We always want to update the record and the field we want to update is Survey Contact. We will again use our Contact Id Formula in the Value column to do that.
+
+![Update Records 1](https://user-images.githubusercontent.com/44512446/188520156-9d0d0f9a-dc42-4219-a3e0-5980ec5f6236.png)
+
+At this point this is all going down from the No Match outcome so you can connect all of the newly created elements together. Here’s what your flow should look like: 
+
+![Branch 1 Built](https://user-images.githubusercontent.com/44512446/188520199-378d3069-dcea-49f1-b055-5ad37eae57f3.png)
+
+
+
