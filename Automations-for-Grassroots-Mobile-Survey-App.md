@@ -26,7 +26,7 @@ Since we are going to be creating other records related to the Field Survey obje
 ![Freeform layout](https://user-images.githubusercontent.com/44512446/188518591-e7bd58b2-2d75-4711-8adf-2fcbb10e5e02.png)
 
 ## Build Your Flow
-
+### Set Up Your First Elements
 From the left sidebar, drag a Decision element onto the screen. We are going to make an outcome to make sure the fields we are using to find the contact have been filled out. Since we are filtering by the starting record to find that record, just search “record” in the Resource box. Click on “$Record” or hit Enter to get into the record and into the specific fields list. The first field we are filtering by is “Respondent Last Name”. Select the “Respondent Last Name” field, and it will turn blue instead of black. Then select “Is Null” as the operator and “$GlobalConstant.False” as the value. This means that the Respondent Last Name field has been filled out.
 
 ![Select Resource 1](https://user-images.githubusercontent.com/44512446/188518964-fc41c6eb-97ed-4014-951a-d1dfcf0934cb.png)
@@ -37,7 +37,28 @@ We are going to follow the same process to add HH Member Birthdate as another co
 
 Take the circle at the bottom of the start element and drag it to the decision element to connect the two. Once it is connected then there will be a line from the start element to the decision element with a bubble that says “Run Immediately”.
 
-Now we are going to drag a Get Record onto the canvas. This is where we are going to search for the matching contact. The object should be Contact. Then under Filter Contact record the left side (Field) is the field on the contact record and the right side (Value) is where that information is saved on the Field Survey. You will use the same searching record then searching fields and selecting as you did when setting up the conditions in the outcome in the decision element. You should be using the same fields that were in your decision. 
+Now we are going to drag a Get Record onto the canvas. This is where we are going to search for the matching contact. The object should be Contact. Then under Filter Contact record the left side (Field) is the field on the contact record and the right side (Value) is where that information is saved on the Field Survey. You will use the same searching record then searching fields and selecting as you did when setting up the conditions in the outcome in the decision element. You should be using the same fields that were in your decision. Your Get Records element should look like this at this point:
 
+![Get Record 1](https://user-images.githubusercontent.com/44512446/188519125-764053cd-880c-46dd-8b63-f415d960aa05.png)
 
+Scroll down on your Get Record element. We only want to store the first record since we do not have processing for possible duplicates. Then let Salesforce automatically store the field and create a variable for us to use. The variable name will be based on your Get Records element name. After this has been saved, connect your decision element to your Get Records element. You will want to connect the “Yes fields are filled out” outcome and not the “Default Outcome”.
 
+Don’t forget to save your Flow frequently since it does NOT auto-save. Save will overwrite the current version where as Save As  allows you to either create a new version or save it into a different Flow. After you activate the Flow you can only use Save As. 
+
+Now we are going to create another decision element. This is for checking if the Get Contact element found a record or not. 
+Search for the Get Matching Contact variable (or what your Get Record element was called) in the Resource selection. Select it then once it has a period at the end where you can see the fields click away from the Resource box. That will select the variable in general rather than a specific field in the variable. Then the operation will be Is Null and the value False. For maximum clarity you can rename the Default Outcome to something else such as "No Match".
+
+### Branching Out
+From here we are splitting into two paths. The first is for if there was no contact found and this Flow needs to create both the Contact record and the Client/User Relationship record. The second path is for if the contact was found and so we need to check to make sure a Client/User Relation record exists and create it if not.
+
+We are starting out on the path for if there was no contact found. Drag in a Create Records elements. We are creating one record and using separate resources and literal values. Here we have the first name and last name in the left-hand side (Field) and pulling that information from the Field Survey in the right-hand side (Value). In this case we are pulling from resources (in this case the resources are variables).
+
+![Create Records 1](https://user-images.githubusercontent.com/44512446/188519566-5efd99d8-d4ab-45d4-8123-3b68970c91a9.png)
+
+Next we are populating the GRMS Contact Type picklist. Here rather than filling it in with a Resource we using a literal value. Flow knows this is a picklist so will show the picklist options for the field under Picklist Values when clicking into the Value box. We are going to select Survey Client.
+
+![Create Record 2](https://user-images.githubusercontent.com/44512446/188519652-48047c7a-cd3d-429e-971a-78262b12d45d.png)
+
+You can add as many fields are you would like. Try adding fields like Birthdate, Email, Home Phone, and Mobile Phone so they will be added on your new Contact. Next, we need to connect the decision outcome “No Match” to the Create Client Contact element - if no contact was found we will create one.
+
+![Branch1](https://user-images.githubusercontent.com/44512446/188519743-d7a429bc-5dcf-4bce-ae26-58c5f979438f.png)
