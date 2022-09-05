@@ -45,7 +45,7 @@ Scroll down on your Get Record element. We only want to store the first record s
 
 Don’t forget to save your Flow frequently since it does NOT auto-save. Save will overwrite the current version where as Save As  allows you to either create a new version or save it into a different Flow. After you activate the Flow you can only use Save As. 
 
-Now we are going to create another decision element. This is for checking if the Get Contact element found a record or not. 
+We are going to create another decision element. This is for checking if the Get Contact element found a record or not. 
 Search for the Get Matching Contact variable (or what your Get Record element was called) in the Resource selection. Select it then once it has a period at the end where you can see the fields click away from the Resource box. That will select the variable in general rather than a specific field in the variable. Then the operation will be Is Null and the value False. For maximum clarity you can rename the Default Outcome to something else such as "No Match".
 
 ### Branching Out
@@ -73,7 +73,7 @@ IF(ISBLANK( [Enter variable for Get Matching Contact Id here] ), [Enter variable
 
 ![Formula 1](https://user-images.githubusercontent.com/44512446/188519983-9f81afa4-533e-4458-934b-60a8abb43206.png)
 
-Now we are going to use another New Create Records element. This time we are Creating a User Client Relationship Record. We only need to set two fields on this record. The GRMS Client will be the Contact Id formula we just created. Then the GRMS User will be the User Contact on the Field Survey record.
+We are going to use another New Create Records element. This time we are Creating a User Client Relationship Record. We only need to set two fields on this record. The GRMS Client will be the Contact Id formula we just created. Then the GRMS User will be the User Contact on the Field Survey record.
 
 ![Create Record 2](https://user-images.githubusercontent.com/44512446/188520087-5f9af396-42f0-4e8a-87da-e4decea8048d.png)
 
@@ -86,26 +86,22 @@ At this point this is all going down from the No Match outcome so you can connec
 ![Branch 1 Built](https://user-images.githubusercontent.com/44512446/188520199-378d3069-dcea-49f1-b055-5ad37eae57f3.png)
 
 ### Building the Second Branch
-Now we are building out the Yes, a contact was found route. We will be using a Get Records element first to see if there is an existing relationship between the user and client so the object for this element should be User and Client Relationship. We want to filter to having the GRMS User matching the User Contact on the Field Survey and having the GRMS Client matching the contact we found in the Matching Contact get records element. Set up your Condition Requirements on the element for those matches:
+We need to build out the Yes, a contact was found route. We will be using a Get Records element first to see if there is an existing relationship between the user and client so the object for this element should be User and Client Relationship. We want to filter to having the GRMS User matching the User Contact on the Field Survey and having the GRMS Client matching the contact we found in the Matching Contact get records element. Set up your Condition Requirements on the element for those matches:
 
 ![Get Records 2](https://user-images.githubusercontent.com/44512446/188520475-ddb7d42d-daa0-4a2e-ba3d-d63706a881f3.png)
 
-For the rmaining field choices on the the Get Records element, we are again only storing the first record and automatically storing fields.
+For the remaining field choices on the the Get Records element, we are again only storing the first record and automatically storing fields.
 
 Next we are creating a new decision to check if there is an existing user/client relationship record. For the resource, use the User and Client Relationship variable from the Get Record element. The operator is Is Null and the value is False. Rename the Default Outcome to "No Existing Record".
 
 ![Decision 2](https://user-images.githubusercontent.com/44512446/188520646-60bc4a4e-c6e2-4659-9dd4-d80d560ac882.png)
 
-Now we are connecting the Yes match decision down to the Find Client/User Relationship Record Get Records element. That will then go down to the new decision. Connect the No Existing Record outcome to the Create Record element you created in your first branch - the one that creates a User Client Relationship record. We can use this element in both branches. Then connect the Yes, existing record was found outcome to the final update surveys element. Here is what your connected elements should look like: 
+### Connecting the Branches
+Let's get all the elements connected. First connect the Yes match decision down to the Find Client/User Relationship Record Get Records element. That will then go down to the new decision. Connect the No Existing Record outcome to the Create Record element you created in your first branch - the one that creates a User Client Relationship record. We can use this element in both branches. Then connect the Yes, existing record was found outcome to the final update surveys element. Here is what your connected elements should look like: 
 
 ![Branches 1](https://user-images.githubusercontent.com/44512446/188520770-5d3c49a8-9217-4afd-a550-11d06102bbd5.png)
 
-You are all set! When you are ready for it go live click Save and then Activate in the upper right hand corner. This is what your final Flow looks like:
-
-![Flow 1](https://user-images.githubusercontent.com/44512446/188520868-d9e3dd2a-4941-423b-b4a0-744bf6bc3594.png)
-
-
-
+You are all set! When you are ready for it go live click Save and then Activate in the upper right hand corner. 
 
 
 
