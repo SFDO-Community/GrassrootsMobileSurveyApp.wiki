@@ -58,4 +58,5 @@ Join our group discussion in the [Trailblazer Community](https://trailhead.sales
 * Anmol Mathur
 
 ![GRMS - Hayden Hall](https://user-images.githubusercontent.com/44512446/188517264-4927e566-ec4a-4061-872a-f09bde6d7510.png)
+
 _GRMS Field Team at Hayden Hall, Darjeeling, India_
