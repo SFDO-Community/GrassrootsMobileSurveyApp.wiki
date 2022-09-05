@@ -37,4 +37,4 @@ How to give each field worker access to the mobile app:
 * [Release](./Release)
 
 ### Salesforce Package
-* Package Directory
+* [Package Directory](https://github.com/SFDO-Community/GrassrootsMobileSurveyApp)
