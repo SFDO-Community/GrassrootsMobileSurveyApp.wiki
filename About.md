@@ -1,5 +1,5 @@
 
-![GRMS Logo](https://user-images.githubusercontent.com/44512446/188517236-76eac8a2-bdc0-49fa-bd83-de7f4219fabe.png)
+![Grassroots - Badge - 403x500](https://user-images.githubusercontent.com/44512446/189239511-d17e67d7-4a53-4ef1-9096-db0c1a8189a4.png)
 
 
 ## Brief History
