@@ -1,7 +1,4 @@
-
-![Grassroots - Badge - 403x500](https://user-images.githubusercontent.com/44512446/189239511-d17e67d7-4a53-4ef1-9096-db0c1a8189a4.png)
-
-
+![Grassroots - Badge](https://user-images.githubusercontent.com/44512446/189239706-bfbdb97a-e79a-4577-8a6d-ea06674cdce9.png)
 ## Brief History
 
 After working with nonprofits in Nepal, India, Cambodia and Ethiopia, founder Trish Perkins recognized a need for mobile field surveys that sync with Salesforce. After perusing the market, she realized that none of the paid solutions were affordable for her clients. She set out to assemble a team of developers and others interested in making this service available not only to her clients, but to others in the nonprofit community. 
