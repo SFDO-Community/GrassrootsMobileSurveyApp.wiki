@@ -1,7 +1,7 @@
 # Grassroots Survey Mobile App Reference
 
 - [Home](./)
-- [About this project](./About)
+- [About this project](./About-This-Project)
 - [Architecture Overview](./Architecture-Overview)
 - Getting Started
   - [Salesforce Initial Setup](./Salesforce-Initial-Setup)
