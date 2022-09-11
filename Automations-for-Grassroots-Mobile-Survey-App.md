@@ -73,7 +73,7 @@ IF(ISBLANK( [Enter variable for Get Matching Contact Id here] ), [Enter variable
 
 ![Formula 1](https://user-images.githubusercontent.com/44512446/188519983-9f81afa4-533e-4458-934b-60a8abb43206.png)
 
-We are going to use another New Create Records element. This time we are Creating a User Client Relationship Record. We only need to set two fields on this record. The GRMS Client will be the Contact Id formula we just created. Then the GRMS User will be the User Contact on the Field Survey record.
+We are going to use another New Create Records element. This time we are Creating a Field Worker and Client Relationship Record. We only need to set two fields on this record. The GRMS Client will be the Contact Id formula we just created. Then the GRMS User will be the User Contact on the Field Survey record.
 
 ![Create Record 2](https://user-images.githubusercontent.com/44512446/188520087-5f9af396-42f0-4e8a-87da-e4decea8048d.png)
 
@@ -86,13 +86,13 @@ At this point this is all going down from the No Match outcome so you can connec
 ![Branch 1 Built](https://user-images.githubusercontent.com/44512446/188520199-378d3069-dcea-49f1-b055-5ad37eae57f3.png)
 
 ### Building the Second Branch
-We need to build out the Yes, a contact was found route. We will be using a Get Records element first to see if there is an existing relationship between the user and client so the object for this element should be User and Client Relationship. We want to filter to having the GRMS User matching the User Contact on the Field Survey and having the GRMS Client matching the contact we found in the Matching Contact get records element. Set up your Condition Requirements on the element for those matches:
+We need to build out the Yes, a contact was found route. We will be using a Get Records element first to see if there is an existing relationship between the user and client so the object for this element should be Field Worker and Client Relationship. We want to filter to having the GRMS User matching the User Contact on the Field Survey and having the GRMS Client matching the contact we found in the Matching Contact get records element. Set up your Condition Requirements on the element for those matches:
 
 ![Get Records 2](https://user-images.githubusercontent.com/44512446/188520475-ddb7d42d-daa0-4a2e-ba3d-d63706a881f3.png)
 
 For the remaining field choices on the the Get Records element, we are again only storing the first record and automatically storing fields.
 
-Next we are creating a new decision to check if there is an existing user/client relationship record. For the resource, use the User and Client Relationship variable from the Get Record element. The operator is Is Null and the value is False. Rename the Default Outcome to "No Existing Record".
+Next we are creating a new decision to check if there is an existing user/client relationship record. For the resource, use the Field Worker and Client Relationship variable from the Get Record element. The operator is Is Null and the value is False. Rename the Default Outcome to "No Existing Record".
 
 ![Decision 2](https://user-images.githubusercontent.com/44512446/188520646-60bc4a4e-c6e2-4659-9dd4-d80d560ac882.png)
 
