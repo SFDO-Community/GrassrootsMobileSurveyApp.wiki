@@ -3,7 +3,9 @@ The `Grassroots Survey` package contains metadata like custom fields and custom 
 
 Follow the appropriate link below to install the `Grassroots Survey` package in a Sandbox, Developer Edition, or Trailhead Playground instance of Salesforce.
 
-* Latest version (v0.12.0-2)
+**NOTE: GRMS is currently in security reveiw for the app exchange. Do not install in your production Salesforce org until the AppExchange package is availalble.**
+
+* Latest version (Feature Release v0.1.0.3)
   * [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003RTPbQAO)
   * [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003RTPbQAO)
   * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t5G000003RTPbQAO`.
