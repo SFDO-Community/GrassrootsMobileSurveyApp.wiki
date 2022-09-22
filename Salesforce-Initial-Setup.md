@@ -6,9 +6,9 @@ Follow the appropriate link below to install the `Grassroots Survey` package in 
 **NOTE: GRMS is currently in security reveiw for the app exchange. Do not install in your production Salesforce org until the AppExchange package is availalble.**
 
 * Latest version (Feature Release v0.1.0.3)
-  * [Sandbox](https://test.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003RTPbQAO)
-  * [Developer Edition](https://login.salesforce.com/packagingSetupUI/ipLanding.app?apvId=04t5G000003RTPbQAO)
-  * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t5G000003RTPbQAO`.
+  * [Sandbox](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t6g000008fj0mAAA)
+  * [Developer Edition](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t6g000008fj0mAAA)
+  * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t6g000008fj0mAAA`.
 
 <img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/126893342-7a10997d-ea2c-445a-972e-7a621601c90a.png">
 
