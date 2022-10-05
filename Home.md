@@ -1,6 +1,6 @@
 Welcome to the Grassroots Mobile Survey App wiki, a resource for nonprofit organizations interested in using the app and people interested in contributing to the project.
 
-* [About this project](./About) 
+* [About this project](./About-This-Project) 
 * [Architecture Overview](./Architecture-Overview)
 
 If you are a **nonprofit**:<br>
