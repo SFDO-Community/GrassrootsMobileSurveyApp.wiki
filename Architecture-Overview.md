@@ -13,7 +13,7 @@ This mobile app utilizes a Heroku app with Auth0 as a login API endpoint to sync
 - Provides a login API and Salesforce access token to the mobile app. 
 
 ## 3. Salesforce package
-- [@SFDO-Community-Sprints/GrassRootsSurveySalesforcePackage](https://github.com/SFDO-Community-Sprints/GrassRootsSurveySalesforcePackage)
+- [@SFDO-Community-Sprints/GrassRootsSurveySalesforcePackage](https://github.com/SFDO-Community/GrassrootsSurveySalesforcePackage)
 - Provides object settings needed in the mobile app.
 - Survey types and fields, layouts, and localization settings are customizable.
 
