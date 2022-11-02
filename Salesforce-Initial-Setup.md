@@ -28,7 +28,7 @@ After the installation is complete, you can see the `Grassroots Survey` applicat
 | Field Survey Layout | Field Survey Page Layout | |
 | Grassroots Survey App Admin | Permission Set | `GRMS_App_Admin` |
 
-## **Install the Sample Survey Unmanaged Package**
+## **Install the Sample Surveys Unmanaged Package**
 
 The Sample Surveys package is intended to provide some of the fields a new Mobile App administrator may want to include.
 
