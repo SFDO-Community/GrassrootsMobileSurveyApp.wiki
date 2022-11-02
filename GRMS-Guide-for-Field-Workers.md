@@ -38,6 +38,24 @@ When you search the Survey Contacts,  you'll get the list of your clients. Here,
 
 <img width="361" alt="Survey Client Lookup" src="https://user-images.githubusercontent.com/44512446/199614278-b2c51496-aa87-434d-8ce1-cffdd6b37911.png">
 
+## **Your Surveys at a glance!**
+
+You'll have a list of surveys you've completed and uploaded on the phone. You can see the dates these surveys were added to Salesforce. We're working on getting that Survey Name to include the name of the Client, in case you'd like to go back to check on what the situation was when you last spoke with the client.
+
+The list of completed surveys will grow. Notice that the date the survey was completed.
+
+<img width="409" alt="Survey list" src="https://user-images.githubusercontent.com/44512446/199615010-4d0db0c4-3c5f-479c-b300-3ceea3c7c852.png">
+
+## **Success! Created a New Survey notice!**
+
+Notice that the unsynced survey has a small blue triangle in the upper right corner. You won't forget to sync your surveys as soon as you get back to connectivity. If you have phone service or wifi, use the sync icon to sync them one at a time. Or wait until the end of the day to upload them all at once. No more manual survey data entry!
+
+![New survey created](https://user-images.githubusercontent.com/44512446/199615242-8650f817-caf6-46ad-9711-537d48b6246e.png)
+
+Success! Survey is successfully uploaded!
+
+![Survey uploaded](https://user-images.githubusercontent.com/44512446/199615351-100d7243-9874-404e-9e79-7385ef2c9717.png)
+
 
 
 
