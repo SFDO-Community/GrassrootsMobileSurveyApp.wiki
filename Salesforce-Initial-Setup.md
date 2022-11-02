@@ -49,7 +49,7 @@ To install, go to the following link:
 
 Make sure you record the username and password of the integration user because they are needed later in Heroku setup. Its security token is also needed if the integration user's profile doesn't have Login IP restrictions.
 
-## **Assign Permission Set to the Integration User and System Admin**
+## **Assign a Permission Set to the Integration User and System Admin**
 
 In Setup, type Permission Sets into the QuickFind box. Click on Permission Sets. Choose Grassroots Survey App Admin.
 
