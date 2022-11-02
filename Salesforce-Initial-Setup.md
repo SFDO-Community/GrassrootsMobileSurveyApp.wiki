@@ -3,7 +3,7 @@ The `Grassroots Survey` package contains metadata like custom fields and custom 
 
 Follow the appropriate link below to install the `Grassroots Survey` package in a Sandbox, Developer Edition, or Trailhead Playground instance of Salesforce.
 
-**NOTE: GRMS is currently in security review for the app exchange. Do not install in your production Salesforce org until the AppExchange package is availalble.**
+**NOTE: GRMS is currently in security review for the app exchange. Do not install in your production Salesforce org until the AppExchange package is available.**
 
 * Latest version (Feature Release v0.1.0.3)
   * [Sandbox](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t6g000008fj0mAAA)
