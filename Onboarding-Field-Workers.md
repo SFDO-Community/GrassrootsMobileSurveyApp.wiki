@@ -1,6 +1,6 @@
 After completing the [Getting Started](https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/wiki/#getting-started) steps you can enable a field worker to use the mobile app as follows. You may have already completed some of these steps in the setup but this is a chance to make sure you have everything setup correctly.
 1. Create a Salesforce Contact for your field worker
-   * Follow the same instructions in [Create a Field Worker Contact Record](./Salesforce-Initial-Setup#create-a-field-worker-contact-record) as you did when you created a field worker Contact for yourself.
+   * Follow the same instructions in [Create Field Worker Contact Records](./Salesforce-Initial-Setup#create-field-worker-contact-records) as you did when you created a field worker Contact for yourself.
 ![Login Email field](https://user-images.githubusercontent.com/1404346/127728081-20fdc583-617d-44b3-9eba-ce5c27af5fc0.png)
 
 2. Notify your field worker about the automated email that they will be receiving soon and that is safe for them to click the [VERIFY YOUR ACCOUNT] button (and they should do so).
