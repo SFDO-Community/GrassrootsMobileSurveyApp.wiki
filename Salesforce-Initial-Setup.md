@@ -34,11 +34,11 @@ The Sample Surveys package is intended to provide some of the fields a new Mobil
 
 Keep in mind that the Grassroots Mobile Survey App was designed to be customizable and flexible to meet the needs of nonprofits that differ widely in how they gather information and how they want to organize and report on it.
 
-The Sample Survey Unmanaged Package is an optional install, but we highly recommend installing it. We have prepared two types of surveys, Home Care and Disaster Relief, with fields and page layouts that you can use as is, or pick and choose which fields are relevant for your organization. Or, maybe you'll install, see how the pages work, and then proceed to create totally different surveys for your organization.
+The Sample Surveys Unmanaged Package is an optional install, but we highly recommend installing it. We have prepared two types of surveys, Home Care and Disaster Relief, with fields and page layouts that you can use as is, or pick and choose which fields are relevant for your organization. Or, maybe you'll install, see how the pages work, and then proceed to create totally different surveys for your organization.
 
 To install, go to the following link:
 
-[Sample Survey Package](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t0I000001E4J1QAK)
+[Sample Surveys Package](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t0I000001E4J1QAK)
 
 ![Install Sample Surveys](https://user-images.githubusercontent.com/44512446/180663505-9155a01d-2fe5-4e44-8342-4341b49fc3c3.png)
 
