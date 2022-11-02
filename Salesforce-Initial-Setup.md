@@ -61,7 +61,7 @@ Click Manage Assignments. Here you can add or remove assignments for this permis
 
 ![Admin Perms Set](https://user-images.githubusercontent.com/44512446/180663581-18fd591a-c3f7-497d-bf4c-92bc1f6d7ad9.png)
 
-## **Configure Custom Objects, Record Types, Layouts and Custom Fields**
+## **Configure Custom Objects, Record Types, Layouts, and Custom Fields**
 ### **Field Survey Object Changes**
 
 #### **Add a Survey Client Lookup to the Field Survey Object**
