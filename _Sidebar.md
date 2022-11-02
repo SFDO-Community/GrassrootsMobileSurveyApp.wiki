@@ -9,6 +9,7 @@
   - [Mobile Environment Setup](./Mobile-Environment-Setup)
 - Getting Your Field Workers Started
   - [Onboarding Field Workers](./Onboarding-Field-Workers)
+  - [GRMS Guide for Field Workers](./GRMS-Guide-for-Field-Workers)
 - Further Customization
   - [Language Translation (Localization)](./Localization)
   - [Setting Up Automations for GRMS in Salesforce](./Automations-for-Grassroots-Mobile-Survey-App)
