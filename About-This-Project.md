@@ -26,19 +26,24 @@ Join our group discussion in the [Trailblazer Community](https://trailhead.sales
 * Trish Perkins (coordinator)
 * Bhim Raj Manali (testing and declarative developer)
 * Shun Kosaka (developer)
-* Jung Mun (developer)
 * Dar Veverka (project manager)
 
 ### Contributors:
+* Jung Mun
 * Andy Engin Utkan
 * John Castelloe
 * Rich Nevin
-* Melissa Hill Dees
-* Richardson Handjaja
 * Deanne Walters
+* Casey Hart
+* Karen Fitton
+* Priya Rizal
+* Michael Kolodner
+* Richardson Handjaja
+* Panupong Pichedwattana
 * Jeremiah Olafisoye
 * Badr Laabad
 * TJ Warfield
+* Melissa Hill Dees
 * Hima Bindu Moka
 * Lena Elsea
 * Sena Günay
