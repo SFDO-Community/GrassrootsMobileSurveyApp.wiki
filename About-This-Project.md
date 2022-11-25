@@ -40,6 +40,7 @@ Join our group discussion in the [Trailblazer Community](https://trailhead.sales
 * Michael Kolodner
 * Richardson Handjaja
 * Panupong Pichedwattana
+* TJ Garza
 * Jeremiah Olafisoye
 * Badr Laabad
 * TJ Warfield
