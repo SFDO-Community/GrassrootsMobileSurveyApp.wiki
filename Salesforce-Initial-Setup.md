@@ -88,32 +88,11 @@ In "Details," click Edit. Add the boxes ticked below in the screenshot.
 
 
 #### **Create a Record Type**
-   * Most organizations need several surveys for use in the field, for example: New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type. If you are using the Sample Survey pack, it comes with two record types - Disaster Relief and Homecare. _(Pro Tip: Keep Homecare and Disaster Relief Survey record types to in your org to modify to meet your needs, if they will be useful for you.)_
+Most organizations need several surveys for use in the field, for example: New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type. 
+
+If you are using the Sample Survey pack, it comes with two record types - Disaster Relief and Homecare. _(Pro Tip: Keep Homecare and Disaster Relief Survey record types in your org and modify to meet your needs if they meet your fieldwork scenarios.)_
   
 <img src="https://user-images.githubusercontent.com/1404346/94515195-ff196300-025d-11eb-94a9-931424fd4172.png" width="80%" />
-
-1. Create the fields
-   * Begin by making a list of all the fields you'll need that need to be on the survey. Some will already be on the Contact object, or the Account object, or possibly a custom object already in your system. Re-create these for the Field Survey object. 
-
-2. Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
-   * Only sections visible on the Edit page are displayed in the mobile app. For the example below, the [Information] section is not displayed on the mobile app because it's not visible on the Edit page. You need to add at least one editable field as well.
-
-<img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="85%" />
-
-3. Assign the relevant fields to the different Field Survey page layouts. These fields (and sections) are synced to [Survey Editor] screen in the mobile app and are refreshed after mobile app login, or by the `Reload Metadata and Survey` button on the [Settings] screen in the mobile app as shown here:
-
-  <img src="https://user-images.githubusercontent.com/1404346/168547098-a19ae7b3-9603-44d4-9213-ace55697f6e0.png" width="250"/>
-
-4. Adjust the Field Survey's `Compact Layout`
-   * Find `Compact Layout` in the sidebar on the Field Survey object in Object Manager.
-   * The field that is at the top of a Compact Layout for a record type will be the field that shows in the list of available surveys in the mobile app.
-   * Delete any fields showing that you don't need.
-
-![Compact Layout](https://user-images.githubusercontent.com/44512446/204106104-938404d7-fd6a-4e9e-acd8-3052f91c073d.png)
-
-5. Assign the Layouts associated with each record type. Or create your own Record type and Page Layout.
-
-![FS Page Layout Assign](https://user-images.githubusercontent.com/44512446/180664630-f5a08e28-4bff-492d-a5d1-13f0381bfa73.png)
 
 #### **Assign Field Survey Record Types to Profiles**
 
@@ -123,7 +102,33 @@ Assign GRMS Record Types to Sys Admin and your Integration User. Note that if yo
 1. Go to `Setup` > `Users` > `Profiles`
 2. Choose either the System Administrator or you Integration User's profile
 3. Click on `Object Settings` > `Field Surveys`
-4. Assign the Record Types for the surveys that you are going to use. 
+4. Assign the Record Types for the surveys that you are going to use.
+
+#### **Create Fields**
+Begin by making a list of all the fields you'll need that should be on the survey. Think about what data you need to collect and what type of fields you need to do that. Add these fields to the Field Survey object. 
+
+#### **Modify Page Layouts**
+   * Your fields will be added to the page layouts in the order you create the fields. This will likely not be the order you want them to appear on your survey. You’ll want to organize and rearrange your page layouts so they make sense for your staff who are out in the field collecting data. 
+   * Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
+   * Only sections that are editable on the page layout are displayed in the mobile app. For the example below, the [Information] section is not displayed on the mobile app because it's not an editable section in the page layout. 
+   * **You need to add at least one editable field as to an editable section for your mobile app to load your record types.**
+
+<img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="85%" />
+
+Changes to your field survey layouts are synced to the mobile app after mobile app login, or by the `Reload Metadata and Survey` button on the [Settings] screen in the mobile app as shown here:
+
+  <img src="https://user-images.githubusercontent.com/1404346/168547098-a19ae7b3-9603-44d4-9213-ace55697f6e0.png" width="250"/>
+
+#### **Assign Field Survey Page Layouts**
+Assign the layouts associated with each record type to the appropriate profiles.
+
+![FS Page Layout Assign](https://user-images.githubusercontent.com/44512446/180664630-f5a08e28-4bff-492d-a5d1-13f0381bfa73.png)
+
+#### **Adjust the Field Survey Object Compact Layout**
+1. Find Compact Layout in the sidebar on the Field Survey object in Object Manager. The field that is at the top of a Compact Layout for a record type will be the field that shows in the list of available surveys in the mobile app. The rest of the fields will show at the top of a Field Survey record page in Salesforce.
+2. Rearrange the fields for your usage and delete any fields showing that you don't need.
+
+![Compact Layout](https://user-images.githubusercontent.com/44512446/204106104-938404d7-fd6a-4e9e-acd8-3052f91c073d.png)
 
 ## **Contact Object Changes**
 
