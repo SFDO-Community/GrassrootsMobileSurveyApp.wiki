@@ -186,7 +186,7 @@ In this step you will add yourself as a field worker in Salesforce. This is a ne
 If you already have a list of clients, you can create Contact records for them in advance. Follow the instructions above for creating Field Worker Contact records, making sure to give them the Contact Type picklist value of 'Survey Client'.
 
 ### **Link Survey Clients and Survey Users in the Field Worker and Client Relationships Object**
-You can create a client list for your field workers by entering records in the User and Client Relationships object. This is a junction object that links survey client and field worker Contacts. 
+You can create a client list for your field workers by entering records in the User and Client Relationships object. This is a junction object that links survey client and field worker Contacts. Once you have created these linked Contact records, your field workers will have assigned survey clients available in the Survey Client field on the mobile app. 
 
 Click on the New button on the Field Worker and Client Relationships object. Note the following as you create records:
 * Relationship Number is automatically generated. As is the record owner.
