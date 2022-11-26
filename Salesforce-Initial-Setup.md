@@ -109,8 +109,9 @@ These come out of the Sample Package, and serve as an EXAMPLE and an IDEA of wha
 
 4. Adjust the Field Survey's `Compact Layout`
    * Find `Compact Layout` in the sidebar on the Field Survey object in Object Manager.
-   * Delete any fields showing there that you don't need (like First Gift Date, for instance).
-   * The first field you have listed in your Compact Layout is what will show as the survey title on the mobile app. 
+   * The field that is at the top of a Compact Layout for a record type will be the field that shows in the list of available surveys in the mobile app.
+   * Delete any fields showing there that you don't need.
+
 
 5. Assign the Layouts associated with each record type. Or create your own Record type and Page Layout.
 ![FS Page Layout Assign](https://user-images.githubusercontent.com/44512446/180664630-f5a08e28-4bff-492d-a5d1-13f0381bfa73.png)
