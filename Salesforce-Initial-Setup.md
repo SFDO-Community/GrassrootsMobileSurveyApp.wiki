@@ -86,11 +86,6 @@ In "Details," click Edit. Add the boxes ticked below in the screenshot.
 
 ![Optional Features](https://user-images.githubusercontent.com/44512446/180665078-2d857c0f-b878-4a0e-9efe-60c3de01a0e7.png)
 
-#### **Add Record Types and Page Layouts to the Field Survey Object**
-
-These come out of the Sample Package, and serve as an EXAMPLE and an IDEA of what your org may want to do with the Grassroots Mobile Survey App.
-
-![FS record types](https://user-images.githubusercontent.com/44512446/180664332-f68443e7-2d59-43b1-8804-0ec93c191b0f.png)
 
 #### **Create a Record Type**
    * Most organizations need several surveys for use in the field, for example: New Client, Health Visit, Paperwork Visit, Student Success Visit, etc. For each distinct kind of survey that will have its own fields and picklists and will need its own page layout, create a record type. If you are using the Sample Survey pack, it comes with two record types - Disaster Relief and Homecare. _(Pro Tip: Keep Homecare and Disaster Relief Survey record types to in your org to modify to meet your needs, if they will be useful for you.)_
