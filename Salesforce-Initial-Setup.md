@@ -192,7 +192,7 @@ Click on the New button on the Field Worker and Client Relationships object. Not
 * Relationship Number is automatically generated. As is the record owner.
 * Field Worker will be the Contacts with the Contact Type field set to Field Worker.
 * Client will be the Contacts with the Contact Type field set to Survey Client.
-* Type picklist field can be customized to meet your organization's needs as noted above in the [https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/wiki/Salesforce-Initial-Setup#update-the-type-field-picklist-values](Update the Type Field Picklist Values) section. 
+* Type picklist field can be customized to meet your organization's needs as noted above in the Update the Type Field Picklist Values section. 
 
 ## **Limitations with Respect to the Mobile App**
 
