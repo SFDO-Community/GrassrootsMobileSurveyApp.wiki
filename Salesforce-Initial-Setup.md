@@ -176,7 +176,7 @@ In this step you will add yourself as a field worker in Salesforce. This is a ne
 
 1. Create a contact record that has the `Field Worker` Contact Type, with any name you like (either yours or a placeholder name like Sally Fieldworker). 
 
-2. Enter your email address in the `Login Email` field. The value of this field is used in Heroku/Auth0 as the login username for the mobile app.
+2. Enter your email address in the `Login Email` field. The value of this field is used in Heroku/Auth0 as the login username for the mobile app.  **Note: Login email is case sensitive on the mobile app.**
 
 3. Create additional Contact records with a Contact Type of 'Field Worker' for other staff who will use the mobile app. The Field Workers, whether they are disaster relief workers, teachers in classrooms, or health professionals making house calls, are the people assessing the situation on the ground, using our mobile app that works even without the internet.
 
@@ -192,7 +192,7 @@ Click on the New button on the Field Worker and Client Relationships object. Not
 * Relationship Number is automatically generated. As is the record owner.
 * Field Worker will be the Contacts with the Contact Type field set to Field Worker.
 * Client will be the Contacts with the Contact Type field set to Survey Client.
-* Type picklist field can be customized to meet your organization's needs. For example, you can use this to show the Survey type. The Field Worker chooses the type of survey (a Record Type set up by Sys Admin) on the mobile phone, but this shows at a glance that the Field Worker and the Survey Client have records with this Record Type in the system.
+* Type picklist field can be customized to meet your organization's needs as noted above in the [https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/wiki/Salesforce-Initial-Setup#update-the-type-field-picklist-values](Update the Type Field Picklist Values) section. 
 
 ## **Limitations with Respect to the Mobile App**
 
