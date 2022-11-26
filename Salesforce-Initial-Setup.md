@@ -107,6 +107,8 @@ Assign GRMS Record Types to Sys Admin and your Integration User. Note that if yo
 #### **Create Fields**
 Begin by making a list of all the fields you'll need that should be on the survey. Think about what data you need to collect and what type of fields you need to do that. Add these fields to the Field Survey object. 
 
+Keep in mind the [mobile app field limitations](https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/wiki/Salesforce-Initial-Setup#limitations-with-respect-to-the-mobile-app) listed below when creating fields for your surveys.
+
 #### **Modify Page Layouts**
    * Your fields will be added to the page layouts in the order you create the fields. This will likely not be the order you want them to appear on your survey. You’ll want to organize and rearrange your page layouts so they make sense for your staff who are out in the field collecting data. 
    * Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
@@ -194,6 +196,7 @@ If you already have a list of clients, you can create Contact records for them i
 
 Be mindful of the following limitations of the Field Survey object as it's used in the mobile app:
  * Read-only fields are not supported and are invisible in the mobile app.
+ * Multi-select Picklist fields are not currently supported and are invisible in the mobile app.
  * Lookups to non-Contact fields are not supported and are invisible on the mobile app.
  * The `Survey Date (GRMS_SurveyDate__c)` field doesn't appear in the mobile app, but the value of this field is automatically set to the date when you create the field survey locally on the mobile device.
 
