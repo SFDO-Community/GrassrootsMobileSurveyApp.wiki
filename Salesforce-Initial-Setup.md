@@ -150,7 +150,7 @@ If either one of these is not on the page layout, add the Login Email field and 
 ### **Adjust the Related Lists**
 Include Field Surveys and Client Relationships in the Contact Related List. This way, we can see who is conducting surveys, and who is being surveyed. Be sure to Click Save.
 
-![Contact Related Lists](https://user-images.githubusercontent.com/44512446/180665393-06b5f67a-1089-4d2a-9183-6b3272e73ec4.png)
+![Related Lists on Contact](https://user-images.githubusercontent.com/44512446/204109695-49433168-d678-44dc-a66b-0bc865812c55.png)
 
 To change the visible fields, you can click on the wrench and add the fields that you want to see on Related Lists when you go to the Contact object.
 
