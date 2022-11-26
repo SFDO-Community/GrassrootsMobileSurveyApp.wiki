@@ -110,10 +110,12 @@ These come out of the Sample Package, and serve as an EXAMPLE and an IDEA of wha
 4. Adjust the Field Survey's `Compact Layout`
    * Find `Compact Layout` in the sidebar on the Field Survey object in Object Manager.
    * The field that is at the top of a Compact Layout for a record type will be the field that shows in the list of available surveys in the mobile app.
-   * Delete any fields showing there that you don't need.
+   * Delete any fields showing that you don't need.
 
+![Compact Layout](https://user-images.githubusercontent.com/44512446/204106104-938404d7-fd6a-4e9e-acd8-3052f91c073d.png)
 
 5. Assign the Layouts associated with each record type. Or create your own Record type and Page Layout.
+
 ![FS Page Layout Assign](https://user-images.githubusercontent.com/44512446/180664630-f5a08e28-4bff-492d-a5d1-13f0381bfa73.png)
 
 #### **Assign Field Survey Record Types to Profiles**
