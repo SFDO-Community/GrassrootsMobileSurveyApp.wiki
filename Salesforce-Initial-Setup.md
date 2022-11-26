@@ -72,9 +72,9 @@ Click Manage Assignments. Here you can add or remove assignments for this permis
 4.  Create a Lookup Filter where the Contact Type = Survey Client like the screenshot below. This will limit the lookups for this field to just Survey Clients.
 ![Survey Client Lookup Filter](https://user-images.githubusercontent.com/44512446/180664084-c217dc20-6ed2-4193-9b65-3bee39e328a8.png)
 
-5. Move the field to a place on the page layout that is appropriate for your use case. On the next page, specify the related list that will use the Field Worker and Client Layout AND the Contact Layout (for contacts that are neither Field Workers nor Survey Clients.) Click on Save.
+5. On the next page, specify the related list that will use the Field Worker and Client Layout AND the Contact Layout (for contacts that are neither Field Workers nor Survey Clients.) Click on Save.
 
-Here's what the completed field looks like:
+Here's what the completed field looks like. Note that you may want to shift where the field is on your page layout later on.
 
 ![Survey Client Lookup](https://user-images.githubusercontent.com/44512446/180664224-d51f5b61-f9c7-423f-b4af-e78f6052237a.png)
 
