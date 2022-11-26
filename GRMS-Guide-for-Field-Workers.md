@@ -3,7 +3,7 @@
 Your System Administrator will give all Field Workers the link to the latest version of the Mobile App. Use that link to install the app on your phone. The Login Screen will come up. 
 
 * Click on the gear in the upper right corner and enter the name of the mobile app your admin will give you.
-* Add the Login Email and the Password that your admin created for you.
+* Add the Login Email and the Password that your admin created for you. **Note: Login email is case sensitive**
 * Click Log In
 
 ![Login Screenshot](https://user-images.githubusercontent.com/44512446/199613298-3facd040-ae30-4ac7-b67d-7581d3e6dd06.png)
