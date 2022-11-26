@@ -69,8 +69,8 @@ Click Manage Assignments. Here you can add or remove assignments for this permis
 1.  Go to `Setup` > `Object Manger` > `Field Survey` > `Fields & Relationships`
 2.  Click on New, then Lookup Relationship and choose Contact for Related to. 
 3.  Fill in Survey Client for the field label.
-4.  Create a Lookup Filter where the Contact Type = Survey Client like the screenshot below. This will limit the lookups for this field to just Survey Clients.
-![Survey Client Lookup Filter](https://user-images.githubusercontent.com/44512446/180664084-c217dc20-6ed2-4193-9b65-3bee39e328a8.png)
+4.  Create a Lookup Filter where the Survey Client: Contact Type = Survey Client like the screenshot below. This will limit the lookups for this field to just Survey Clients.
+![Survey Client Filter](https://user-images.githubusercontent.com/44512446/204109840-3856d790-f6b2-4945-a2b6-d9117d148258.png)
 
 5. On the next page, specify the profiles that should have access to this field. Click Next.
 6. Choose which page layouts you would like this field to appear on. The default is all Field Survey object layouts. Click Next.
