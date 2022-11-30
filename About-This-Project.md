@@ -27,10 +27,10 @@ Join our group discussion in the [Trailblazer Community](https://trailhead.sales
 * Bhim Raj Manali (testing and declarative developer)
 * Shun Kosaka (developer)
 * Dar Veverka (project manager)
+* Jung Mun (developer)
+* Andy Engin Utkan testing and declarative developer)
 
 ### Contributors:
-* Jung Mun
-* Andy Engin Utkan
 * John Castelloe
 * Rich Nevin
 * Deanne Walters
