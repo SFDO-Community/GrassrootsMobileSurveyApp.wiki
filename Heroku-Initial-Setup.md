@@ -19,7 +19,7 @@ Next enter the details of your Salesforce integration user (the one you set up [
 
 ![Deploy Button](https://user-images.githubusercontent.com/1404346/105129737-0d4f0000-5b29-11eb-8ccb-184e3d253687.png)
 
-**Note**: You may need to [verify your Heroku account](https://devcenter.heroku.com/articles/account-verification) by registering your credit card. But don't worry, you'll never be charged anything for setting up this app.
+**Note**: Heroku no longer has a free tier as of November 28, 2022. You will need to subscribe to the lowest level tier Eco and Basic.($5 USD/month).
 
 <img src="https://user-images.githubusercontent.com/1404346/118213194-6c55cd80-b4a8-11eb-8d19-e0a3323f80a4.png" width="50%">
 
