@@ -5,7 +5,8 @@
 Heroku is the app that links Saleforce to our mobile phones. Heroku is our handshake, our go-between, our connector. Heroku makes it possible to use one Salesforce license for many field workers.
 
 ## Prerequisite
-* Go to https://www.heroku.com/home and sign up for a free Heroku account.
+* Go to https://www.heroku.com/home and sign up for a Heroku account.
+**Note**: Heroku no longer has a free tier as of November 28, 2022. You will need to subscribe to the lowest level tier, called Eco and Basic.($5 USD/month).
 * Once you set up the Heroku account, configure [Multi-Factor Authentication for Heroku](https://devcenter.heroku.com/articles/multi-factor-authentication) to secure your account further. `There are two ways you can enable MFA: from Account Settings or by responding to the MFA enablement reminder on Dashboard. As part of the enablement process, you register at least one MFA verification method.`
 
 ## Deploy the Heroku App
@@ -19,7 +20,6 @@ Next enter the details of your Salesforce integration user (the one you set up [
 
 ![Deploy Button](https://user-images.githubusercontent.com/1404346/105129737-0d4f0000-5b29-11eb-8ccb-184e3d253687.png)
 
-**Note**: Heroku no longer has a free tier as of November 28, 2022. You will need to subscribe to the lowest level tier, called Eco and Basic.($5 USD/month).
 
 <img src="https://user-images.githubusercontent.com/1404346/118213194-6c55cd80-b4a8-11eb-8d19-e0a3323f80a4.png" width="50%">
 
