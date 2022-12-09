@@ -28,7 +28,7 @@ Join our group discussion in the [Trailblazer Community](https://trailhead.sales
 * Shun Kosaka (developer)
 * Dar Veverka (project manager)
 * Jung Mun (developer)
-* Andy Engin Utkan testing and declarative developer)
+* Andy Engin Utkan (testing and declarative developer)
 
 ### Contributors:
 * John Castelloe
