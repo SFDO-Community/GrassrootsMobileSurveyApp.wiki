@@ -108,7 +108,7 @@ Keep in mind the [mobile app field limitations](https://github.com/SFDO-Communit
    * Your fields will be added to the page layouts in the order you create the fields. This will likely not be the order you want them to appear on your survey. You’ll want to organize and rearrange your page layouts so they make sense for your staff who are out in the field collecting data. 
    * Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
    * Only sections that are editable on the page layout are displayed in the mobile app. For the example below, the [Information] section is not displayed on the mobile app because it's not an editable section in the page layout. 
-   * **You need to add at least one editable field as to an editable section for your mobile app to load your record types.**
+   * **You need to add at least one editable field as to an editable section on the default Field Survey Layout for your mobile app to load your record types.**
 
 <img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="85%" />
 
