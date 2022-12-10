@@ -110,7 +110,7 @@ Keep in mind the [mobile app field limitations](https://github.com/SFDO-Communit
    * Include Sections on your page layouts, and give these names, for example: Personal Info, Communication Prefs, Address, Health Needs, Disaster Needs, or Referrals.
    * Only sections that are editable on the page layout are displayed in the mobile app. For the example below, the [Information] section is not displayed on the mobile app because it's not an editable section in the page layout. 
  
-<img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="85%" />
+![Mobile Layout](https://user-images.githubusercontent.com/44512446/206868191-077fc614-6aeb-4f28-a3a4-61fc31e34416.png)
 
 Changes to your field survey layouts are synced to the mobile app after mobile app login, or by the `Reload Metadata and Survey` button on the [Settings] screen in the mobile app as shown here:
 
