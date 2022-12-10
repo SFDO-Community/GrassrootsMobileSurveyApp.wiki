@@ -5,7 +5,7 @@ Follow the appropriate link below to install the `Grassroots Survey` package in 
 
 * Latest version (Feature Release v0.2.0.1)
   * [Production, Sandbox, or Developer Org](https://install.salesforce.org/products/grms/latest)
-  *   * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t6g000008fj0mAAA`.
+  * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t6g000008fj0mAAA`.
 
 Click on the **Install Grassroots Mobile Survey (GRMS) - View Details** button on the Salesforce.org MetaDeploy page for install. On the next page, you may select your org type using the dropdown arrow on the **Log In to Install** button.
 
