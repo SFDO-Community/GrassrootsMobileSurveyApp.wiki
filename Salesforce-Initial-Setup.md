@@ -77,8 +77,7 @@ Here's what the completed field looks like. Note that you may want to shift wher
 ![Survey Client Lookup](https://user-images.githubusercontent.com/44512446/180664224-d51f5b61-f9c7-423f-b4af-e78f6052237a.png)
 
 #### **Enable Optional Features**
-These will ensure that you have the reporting functionality and the activity and history tracking capability.
-In "Details," click Edit. Add the boxes ticked below in the screenshot.
+These will ensure that you have the reporting functionality and the activity and history tracking capability. Navigate to the Field Survey Object in Object Manager in your Salesforce Org's Setup area. Click on Details, then click Edit. Add the boxes ticked below in the screenshot.
 
 ![Optional Features](https://user-images.githubusercontent.com/44512446/180665078-2d857c0f-b878-4a0e-9efe-60c3de01a0e7.png)
 
