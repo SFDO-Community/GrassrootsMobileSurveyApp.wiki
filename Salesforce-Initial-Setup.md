@@ -3,16 +3,11 @@ The `Grassroots Survey` package contains metadata like custom fields and custom 
 
 Follow the appropriate link below to install the `Grassroots Survey` package in a Sandbox, Developer Edition, or Trailhead Playground instance of Salesforce.
 
-**NOTE: GRMS is currently in security review for the app exchange. Do not install in your production Salesforce org until the AppExchange package is available.**
+* Latest version (Feature Release v0.2.0.1)
+  * [Production, Sandbox, or Developer Org](https://install.salesforce.org/products/grms/latest)
+  *   * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t6g000008fj0mAAA`.
 
-* Latest version (Feature Release v0.1.0.3)
-  * [Sandbox](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t6g000008fj0mAAA)
-  * [Developer Edition](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t6g000008fj0mAAA)
-  * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t6g000008fj0mAAA`.
-
-<img width="600" alt="Install Package" src="https://user-images.githubusercontent.com/1404346/126893342-7a10997d-ea2c-445a-972e-7a621601c90a.png">
-
-On the package installation page, select [Install for All Users] and then click the [Install] button.
+Click on the **Install Grassroots Mobile Survey (GRMS) - View Details** button on the Salesforce.org MetaDeploy page for install. On the next page, you may select your org type using the dropdown arrow on the **Log In to Install** button.
 
 After the installation is complete, you can see the `Grassroots Survey` application in the Salesforce application launcher ("waffle menu" in upper left). The following table summarizes the package components that are useful to be aware of as you proceed to the next steps in the Salesforce initial setup:
 
