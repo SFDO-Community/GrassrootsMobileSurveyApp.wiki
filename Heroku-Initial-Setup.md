@@ -12,7 +12,7 @@ Heroku is the app that links Saleforce to our mobile phones. Heroku is our hands
 ## Deploy the Heroku App
 Click the [Deploy to Heroku] button below to start creating the Heroku app.
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/deploy?template=https://github.com/SFDO-Community-Sprints/GrassRootsSurveyHerokuAuth0LoginApi)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/SFDO-Community-Sprints/GrassRootsSurveyHerokuAuth0LoginApi)
 
 Give your app a name and enter it in the `App name` field (or, leave this field blank to let Heroku generate a cute name for you). Remember the name of your Heroku app because your field workers will need to use it in their first-time mobile app setup.
 
