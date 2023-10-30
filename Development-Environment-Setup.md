@@ -46,7 +46,7 @@ First make sure that your computer and mobile device are connected to the same n
 In the root folder of the repository, run the following command.
 
 ```
-yarn start --clear
+npx expo start
 ```
 
 A new browser tab will open. Scan the QR code at the bottom left (or follow the alternative instructions there). The app will launch on your device.
