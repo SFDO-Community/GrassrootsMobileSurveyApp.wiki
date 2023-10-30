@@ -13,22 +13,27 @@ https://gitforwindows.org/
 ### 2. Install node.js
 https://nodejs.org/en/
 
-### 3. Install yarn
+### 3. Install EAS CLI
+```
+npm i -g eas-cli
+```
+
+### 4. Install yarn
 https://classic.yarnpkg.com/en/docs/install
 
-### 4. Clone the repository
+### 5. Clone the repository
 ```
 git clone https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp.git
 ```
 
-### 5. Install plugins
+### 6. Install plugins
 On the mobile app directory, run the following command.
 
 ```
 yarn install
 ```
 
-### 6. Create an environment variable file
+### 7. Create an environment variable file
 Create a file called `.env` in the root folder of the repository and copy and paste this line into it:
 
 ```.env
