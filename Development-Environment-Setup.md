@@ -16,24 +16,19 @@ https://nodejs.org/en/
 ### 3. Install yarn
 https://classic.yarnpkg.com/en/docs/install
 
-### 4. Install expo-cli
-```
-yarn add global expo-cli
-```
-
-### 5. Clone the repository
+### 4. Clone the repository
 ```
 git clone https://github.com/SFDO-Community-Sprints/GrassrootsMobileSurveyApp.git
 ```
 
-### 6. Install plugins
+### 5. Install plugins
 On the mobile app directory, run the following command.
 
 ```
 yarn install
 ```
 
-### 7. Create an environment variable file
+### 6. Create an environment variable file
 Create a file called `.env` in the root folder of the repository and copy and paste this line into it:
 
 ```.env
