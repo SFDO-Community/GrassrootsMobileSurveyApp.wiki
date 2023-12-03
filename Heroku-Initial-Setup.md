@@ -23,6 +23,10 @@ Next enter the details of your Salesforce integration user (the one you set up [
 
 <img src="https://user-images.githubusercontent.com/1404346/118213194-6c55cd80-b4a8-11eb-8d19-e0a3323f80a4.png" width="50%">
 
+Once your Heroku app has deployed, open it in Heroku by clicking on it in your Heroku home dashboard. Click on the Settings tab for your app and scroll to the Domains section. Your app's domain will be the name you gave your app plus a dash and random alphanumeric string. **This is your app name that you will need for your mobile clients.** 
+
+Example - If your Domain show as https://grms1-729ccd5a354c.herokuapp.com/ , then grms1-729ccd5a354c is your app name.
+
 ## Store Field Worker Credentials in Auth0
 
 After the app is successfully deployed, click [Manage App] to open the settings page. If you don't see a [Manage App] button, go to the main Heroku page and then click on your Heroko app's name.
