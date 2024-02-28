@@ -1,14 +1,9 @@
 ## Install the Grassroots Survey Salesforce Package
 The `Grassroots Survey` package contains metadata like custom fields and custom objects that are used in the mobile app. 
 
-Follow the appropriate link below to install the `Grassroots Survey` package in a Sandbox, Developer Edition, or Trailhead Playground instance of Salesforce.
+Use the following link to install the `Grassroots Survey` Salesforce package.
 
-* Latest version (Feature Release v0.3.0.1)
-  * [Production, Sandbox, or Developer Org](https://install.salesforce.org/products/grms/latest)
-  * Trailhead Playground: Follow the instructions at [Install Apps and Packages in Your Trailhead Playground](https://trailhead.salesforce.com/en/content/learn/modules/trailhead_playground_management/install-apps-and-packages-in-your-trailhead-playground) and use package Id `04t6g000008nzRUAAY`.
-
-Click on the **Install Grassroots Mobile Survey (GRMS) - View Details** button on the Salesforce.org MetaDeploy page for install. On the next page, you may select your org type using the dropdown arrow on the **Log In to Install** button.
-![Screen Shot 2022-12-10 at 11 18 06 AM](https://user-images.githubusercontent.com/44512446/206865783-4298aa62-c70e-47d6-a82e-45c3c5ec6a98.png)
+https://metadeploy.herokuapp.com/products/grms/
 
 After the installation is complete, you can see the `Grassroots Survey` application in the Salesforce application launcher ("waffle menu" in upper left). The following table summarizes the package components that are useful to be aware of as you proceed to the next steps in the Salesforce initial setup:
 
