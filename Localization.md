@@ -17,7 +17,7 @@ Notice that the mobile app recognize only 'Fully Supported Languages' in Salesfo
 
 ### 2. Translate Field Survey object in Translation Workbench
 
-See [the official help document](https://help.salesforce.com/s/articleView?id=sf.workbench.htm&type=5) in details. You can translate `Custom Field`, `Layout Section` and `Record Type` of `Field Survey` object.
+See [the official help document](https://help.salesforce.com/s/articleView?id=sf.workbench.htm&type=5) in details. You can translate `Custom Field`, `Layout Section` and `Record Type` for the `Field Survey` object.
 
 Below is an example of how the French translation workbench is set up and displayed in a mobile application.
 
@@ -34,7 +34,7 @@ Below is an example of how the French translation workbench is set up and displa
 ### Appendix
 #### Translate into unsupported language in Salesforce.
 
-Use `GRMS_Localization__mdt` custom metadata records are used to display localized labels for record types, section labels and field labels.
+`GRMS_Localization__mdt` custom metadata records are used to display localized labels for record types, section labels and field labels.
 
 <img src="https://user-images.githubusercontent.com/1404346/94517581-3a6a6080-0263-11eb-8416-a7efa9822451.png" width="80%" >
 
