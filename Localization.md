@@ -4,7 +4,7 @@ The default language of the application is English. To make the application avai
 1. Add the languages to be used in the Custom Metadata
 2. Translate Field Survey object in Translation Workbench
 
-### Add the languages to be used in the Custom Metadata
+### 1. Add the languages to be used in the Custom Metadata
 
 1. Go to Setup and navigate to `Custom Code` > `Custom Metadata Types`. 
 2. Click `Manage Records` link of `Available Language` with `GRMS` namespace prefix. 
@@ -15,7 +15,7 @@ The default language of the application is English. To make the application avai
 
 Notice that the mobile app recognize only 'Fully Supported Languages' in Salesforce.
 
-### Translate Field Survey object in Translation Workbench
+### 2. Translate Field Survey object in Translation Workbench
 
 See [the official help document](https://help.salesforce.com/s/articleView?id=sf.workbench.htm&type=5) in details. You can translate custom field, layout section and record type
 
