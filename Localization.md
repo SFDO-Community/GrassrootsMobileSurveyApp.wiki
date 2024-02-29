@@ -21,7 +21,8 @@ See [the official help document](https://help.salesforce.com/s/articleView?id=sf
 
 Below is an example of how the French translation workbench is set up and displayed in a mobile application.
 
-<img width="800" alt="Example of translation workbench" src="https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/assets/1404346/ad99c742-e3e4-44fb-a5e1-54956d6ac4b0">
+<img width="700" alt="Example of translation workbench" src="https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/assets/1404346/ad99c742-e3e4-44fb-a5e1-54956d6ac4b0">
+
 
 <img width="200" src="https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/assets/1404346/1b374b03-aaa9-4bb7-abac-f5975b07c3f5">
 
