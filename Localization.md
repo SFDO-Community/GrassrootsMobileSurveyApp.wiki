@@ -1,6 +1,6 @@
 ## Localization
 
-The default language of the application is English. To make the application available in other languages, the administrator has two steps
+The default language of the application is English. To make the application available in other languages, the administrator should have the following two steps:
 1. Add the languages to be used in the Custom Metadata
 2. Translate Field Survey object in Translation Workbench
 
