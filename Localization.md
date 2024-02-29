@@ -7,9 +7,9 @@ The default language of the application is English. To make the application avai
 ### 1. Add the languages to be used in the Custom Metadata
 
 1. Go to Setup and navigate to `Custom Code` > `Custom Metadata Types`. 
-2. Click `Manage Records` link of `Available Language` with `GRMS` namespace prefix. 
-3. Click `New` button.
-4. Enter language name in `Label` field and language code in `Available Language Name`. See [Supported Languages](https://help.salesforce.com/s/articleView?id=sf.faq_getstart_what_languages_does.htm&type=5) page to find the language codes. For example, if you want to add French in the app, you'll input like the following screenshot.
+2. Click the `Manage Records` link for the `Available Language` entry with the `GRMS` namespace prefix. 
+3. Click the `New` button.
+4. Enter the language name in `Label` field and language code in `Available Language Name`. See [Supported Languages](https://help.salesforce.com/s/articleView?id=sf.faq_getstart_what_languages_does.htm&type=5) page to find the language codes. For example, if you want to add French in the app, configure your entry like the screenshot below.
 
 <img width="800" alt="Example of available language" src="https://github.com/japandreamin/web/assets/1404346/c5b3cf40-013f-4f4c-a391-11c3c0461f8b">
 
