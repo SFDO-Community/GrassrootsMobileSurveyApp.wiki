@@ -17,7 +17,16 @@ Notice that the mobile app recognize only 'Fully Supported Languages' in Salesfo
 
 ### 2. Translate Field Survey object in Translation Workbench
 
-See [the official help document](https://help.salesforce.com/s/articleView?id=sf.workbench.htm&type=5) in details. You can translate custom field, layout section and record type
+See [the official help document](https://help.salesforce.com/s/articleView?id=sf.workbench.htm&type=5) in details. You can translate `Custom Field`, `Layout Section` and `Record Type` of `Field Survey` object.
+
+Below is an example of how the French translation workbench is set up and displayed in a mobile application.
+
+<img width="800" alt="Example of translation workbench" src="https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/assets/1404346/ad99c742-e3e4-44fb-a5e1-54956d6ac4b0">
+
+<img width="200" src="https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/assets/1404346/1b374b03-aaa9-4bb7-abac-f5975b07c3f5">
+
+<img width="200" src="https://github.com/SFDO-Community/GrassrootsMobileSurveyApp/assets/1404346/32be20b5-0776-4796-8d84-f3793d3d806f">
+
 
 
 
