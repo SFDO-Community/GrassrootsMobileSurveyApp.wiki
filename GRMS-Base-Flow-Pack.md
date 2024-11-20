@@ -1,10 +1,3 @@
----
-layout: default
-title: GRMS Base Flow Pack
-parent: Further Customization
-nav_order: 1
-has_children: false
----
 When you install GRMS from Salesforce.org's [MetaDeploy page](https://install.salesforce.org/products/grms/latest), you have the option of installing a set of flows to help streamline your work with the app. The flows included are detailed below.
 
 ## Create Relationships from List View Flow
