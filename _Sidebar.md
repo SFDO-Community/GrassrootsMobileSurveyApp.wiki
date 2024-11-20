@@ -12,7 +12,7 @@
   - [GRMS Guide for Field Workers](./GRMS-Guide-for-Field-Workers)
 - Further Customization
   - [Language Translation (Localization)](./Localization)
-  - [GRMS Base Flow Pack](./Automations-for-Grassroots-Mobile-Survey-App)
+  - [GRMS Base Flow Pack](./GRMS-Base-Flow-Pack)
 - Contributing as a Developer to This Project
   - [Contribution Guideline](./Contribution-Guideline)
   - [Development Environment Setup](./Development-Environment-Setup)
